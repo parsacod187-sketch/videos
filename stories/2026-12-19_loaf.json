@@ -1,0 +1,357 @@
+{
+ "title": "The Last Loaf of Winterfall (1352) #shorts",
+ "description": "Forty people. One loaf. A baker who could not lie. Who should get it? Comment CHILD or HEALER.\n\nOriginal fictional story, AI-generated. #shorts #darkhistory #medieval #storytime",
+ "tags": [
+  "shorts",
+  "medieval",
+  "dark history",
+  "story",
+  "moral choice",
+  "animation"
+ ],
+ "ig_caption": "Forty people. One loaf. 🍞 Who gets it: the CHILD or the HEALER? Comment below 👇 #darkhistory #medieval #storytime #moralchoice #animation",
+ "topic": "Famine village, one loaf, baker chooses between child and healer (fictional, moral choice)",
+ "beats": [
+  {
+   "line": "In the winter of 1352, the village of Winterfall had one loaf left.",
+   "energy": 0,
+   "shots": [
+    {
+     "type": "street",
+     "w": 0.55,
+     "grade": "night",
+     "moon": true,
+     "pan": [
+      2400,
+      1500
+     ],
+     "people": [
+      [
+       "woman",
+       700,
+       2
+      ]
+     ],
+     "mood": "tired"
+    },
+    {
+     "type": "face",
+     "w": 0.45,
+     "char": "woman",
+     "mood": "tired",
+     "grade": "night",
+     "bgx": 2000,
+     "scale": 3.4
+    }
+   ]
+  },
+  {
+   "line": "Forty people. One loaf. And a baker who would not lie.",
+   "energy": 1,
+   "shots": [
+    {
+     "type": "crowd",
+     "w": 1,
+     "grade": "night",
+     "mood": "tired",
+     "bgx": 1600,
+     "people": [
+      [
+       "man2",
+       140,
+       0
+      ],
+      [
+       "priest2",
+       950,
+       0
+      ],
+      [
+       "man",
+       330,
+       1
+      ],
+      [
+       "woman",
+       760,
+       1
+      ],
+      [
+       "woman2",
+       540,
+       2
+      ]
+     ],
+     "banner": [
+      "FORTY PEOPLE.",
+      "ONE LOAF."
+     ]
+    }
+   ]
+  },
+  {
+   "line": "A child was starving. An old healer was dying.",
+   "energy": 2,
+   "shots": [
+    {
+     "type": "face",
+     "w": 0.5,
+     "char": "man2",
+     "head": "alt",
+     "mood": "tired",
+     "grade": "dusk",
+     "bgx": 1700,
+     "scale": 3.5
+    },
+    {
+     "type": "face",
+     "w": 0.5,
+     "char": "doctor2",
+     "head": "calm",
+     "mood": "tired",
+     "bg": "belfry",
+     "grade": "dusk",
+     "scale": 3.4
+    }
+   ]
+  },
+  {
+   "line": "The healer had cured half the village.",
+   "energy": 1,
+   "shots": [
+    {
+     "type": "street",
+     "w": 1,
+     "grade": "day",
+     "pan": [
+      1000,
+      1300
+     ],
+     "people": [
+      [
+       "doctor2",
+       300,
+       1
+      ],
+      [
+       "woman",
+       600,
+       1
+      ],
+      [
+       "man",
+       850,
+       1
+      ]
+     ],
+     "mood": "stand"
+    }
+   ]
+  },
+  {
+   "line": "The child had never done anything but smile.",
+   "energy": 1,
+   "shots": [
+    {
+     "type": "face",
+     "w": 1,
+     "char": "woman2",
+     "head": "alt",
+     "mood": "stand",
+     "grade": "day",
+     "bgx": 1900,
+     "scale": 3.5
+    }
+   ]
+  },
+  {
+   "line": "The council argued until midnight.",
+   "energy": 2,
+   "shots": [
+    {
+     "type": "council",
+     "w": 1,
+     "grade": "night",
+     "mood": "gasp",
+     "elders": [
+      [
+       "priest",
+       230,
+       940,
+       "alt",
+       0
+      ],
+      [
+       "man2",
+       540,
+       900,
+       "alt",
+       1
+      ],
+      [
+       "doctor",
+       850,
+       900,
+       "alt",
+       2
+      ]
+     ],
+     "banner": [
+      "THE COUNCIL",
+      "ARGUED"
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Some wanted a vote. Some wanted a lottery.",
+   "energy": 2,
+   "shots": [
+    {
+     "type": "crowd",
+     "w": 1,
+     "grade": "dusk",
+     "mood": "gasp",
+     "head": "alt",
+     "bgx": 1500,
+     "people": [
+      [
+       "man",
+       150,
+       0
+      ],
+      [
+       "woman2",
+       930,
+       0
+      ],
+      [
+       "woman",
+       330,
+       1
+      ],
+      [
+       "man2",
+       760,
+       1
+      ],
+      [
+       "priest",
+       540,
+       2
+      ]
+     ],
+     "shake": 3
+    }
+   ]
+  },
+  {
+   "line": "The baker said nothing. He broke the loaf in two.",
+   "energy": 3,
+   "shots": [
+    {
+     "type": "face",
+     "w": 1,
+     "char": "man",
+     "mood": "tired",
+     "fx": "sweat",
+     "grade": "night",
+     "bg": "belfry",
+     "scale": 3.6,
+     "banner": [
+      "HE BROKE",
+      "THE LOAF"
+     ],
+     "banner_col": [
+      1,
+      0.85,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Half for the child. Half for the healer. And nothing for the rest.",
+   "energy": 2,
+   "shots": [
+    {
+     "type": "street",
+     "w": 0.6,
+     "grade": "dusk",
+     "pan": [
+      1300,
+      1100
+     ],
+     "people": [
+      [
+       "woman2",
+       300,
+       1
+      ],
+      [
+       "doctor2",
+       800,
+       1
+      ]
+     ],
+     "mood": "stand"
+    },
+    {
+     "type": "crowd",
+     "w": 0.4,
+     "grade": "night",
+     "mood": "tired",
+     "bgx": 2300,
+     "people": [
+      [
+       "man2",
+       140,
+       0
+      ],
+      [
+       "priest2",
+       950,
+       0
+      ],
+      [
+       "man",
+       330,
+       1
+      ],
+      [
+       "woman",
+       760,
+       1
+      ],
+      [
+       "woman2",
+       540,
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Did he choose well? Comment child, or healer.",
+   "energy": 1,
+   "shots": [
+    {
+     "type": "choice",
+     "w": 1,
+     "a": [
+      "CHILD",
+      "half to the young"
+     ],
+     "b": [
+      "HEALER",
+      "half to the wise"
+     ],
+     "question": "CHILD OR HEALER?",
+     "bg": "street",
+     "char": "man"
+    }
+   ]
+  }
+ ]
+}

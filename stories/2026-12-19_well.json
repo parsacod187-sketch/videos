@@ -1,0 +1,358 @@
+{
+ "title": "The Well That Granted Wishes (1463) #shorts",
+ "description": "A village well began to grant wishes. But every wish was taken from someone else. Would you make one last wish? Comment WISH or SEAL.\n\nOriginal fictional story, AI-generated. #shorts #darkhistory #medieval #storytime",
+ "tags": [
+  "shorts",
+  "medieval",
+  "dark history",
+  "story",
+  "moral choice",
+  "animation"
+ ],
+ "ig_caption": "The well granted every wish. But someone paid for each one. 🪣 WISH or SEAL? Comment below 👇 #darkhistory #medieval #storytime #moralchoice #animation",
+ "topic": "Wishing well takes every wish from someone else (fictional, moral choice)",
+ "beats": [
+  {
+   "line": "In 1463, a village well began to grant wishes.",
+   "energy": 0,
+   "shots": [
+    {
+     "type": "street",
+     "w": 0.6,
+     "grade": "dawn",
+     "pan": [
+      1500,
+      1800
+     ],
+     "people": [
+      [
+       "woman",
+       300,
+       1
+      ],
+      [
+       "man",
+       600,
+       1
+      ],
+      [
+       "woman2",
+       850,
+       1
+      ]
+     ],
+     "mood": "gasp",
+     "head": "alt"
+    },
+    {
+     "type": "face",
+     "w": 0.4,
+     "char": "woman2",
+     "head": "alt",
+     "mood": "stand",
+     "grade": "dawn",
+     "bgx": 1600,
+     "scale": 3.4
+    }
+   ]
+  },
+  {
+   "line": "A farmer wished for rain, and the sky opened.",
+   "energy": 1,
+   "shots": [
+    {
+     "type": "flood",
+     "w": 1,
+     "grade": "dusk",
+     "water": [
+      1900,
+      1500
+     ],
+     "mood": "gasp",
+     "people": [
+      [
+       "man",
+       250,
+       1
+      ],
+      [
+       "woman",
+       800,
+       1
+      ],
+      [
+       "man2",
+       540,
+       2
+      ]
+     ],
+     "alpha": 0.5
+    }
+   ]
+  },
+  {
+   "line": "A widow wished to hear her husband's laugh again, and she heard it in the walls.",
+   "energy": 1,
+   "shots": [
+    {
+     "type": "face",
+     "w": 1,
+     "char": "woman",
+     "mood": "tired",
+     "fx": "tear",
+     "grade": "night",
+     "bg": "belfry",
+     "scale": 3.6
+    }
+   ]
+  },
+  {
+   "line": "The whole village lined up. Everyone wished, and everyone smiled.",
+   "energy": 2,
+   "shots": [
+    {
+     "type": "crowd",
+     "w": 1,
+     "grade": "day",
+     "mood": "dance",
+     "head": "alt",
+     "bgx": 1500,
+     "people": [
+      [
+       "man",
+       150,
+       0
+      ],
+      [
+       "woman2",
+       930,
+       0
+      ],
+      [
+       "woman",
+       330,
+       1
+      ],
+      [
+       "man2",
+       760,
+       1
+      ],
+      [
+       "priest",
+       540,
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "line": "But the well had a rule. Every wish was taken from someone else.",
+   "energy": 3,
+   "shots": [
+    {
+     "type": "council",
+     "w": 1,
+     "grade": "night",
+     "mood": "gasp",
+     "elders": [
+      [
+       "priest2",
+       540,
+       960,
+       "alt",
+       0
+      ],
+      [
+       "woman2",
+       200,
+       900,
+       "alt",
+       1
+      ],
+      [
+       "man",
+       880,
+       900,
+       "alt",
+       2
+      ]
+     ],
+     "banner": [
+      "TAKEN FROM",
+      "SOMEONE ELSE"
+     ],
+     "banner_col": [
+      1,
+      0.85,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "line": "The rain came from the next valley. The laughter was stolen from a stranger.",
+   "energy": 2,
+   "shots": [
+    {
+     "type": "walk",
+     "w": 0.5,
+     "grade": "dusk",
+     "people": [
+      [
+       "man2",
+       100,
+       1
+      ],
+      [
+       "woman",
+       350,
+       1
+      ],
+      [
+       "priest",
+       150,
+       2
+      ]
+     ]
+    },
+    {
+     "type": "street",
+     "w": 0.5,
+     "grade": "night",
+     "moon": true,
+     "pan": [
+      2200,
+      1600
+     ],
+     "people": [
+      [
+       "doctor",
+       700,
+       2
+      ]
+     ],
+     "mood": "stand"
+    }
+   ]
+  },
+  {
+   "line": "Nobody knew whose life they were spending.",
+   "energy": 2,
+   "shots": [
+    {
+     "type": "face",
+     "w": 1,
+     "char": "man2",
+     "mood": "tired",
+     "fx": "sweat",
+     "grade": "dusk",
+     "bgx": 1400,
+     "scale": 3.5
+    }
+   ]
+  },
+  {
+   "line": "The elder offered to seal the well forever.",
+   "energy": 2,
+   "shots": [
+    {
+     "type": "council",
+     "w": 1,
+     "grade": "day",
+     "mood": "stand",
+     "elders": [
+      [
+       "priest",
+       540,
+       960,
+       "calm",
+       0
+      ],
+      [
+       "man",
+       200,
+       900,
+       "calm",
+       1
+      ],
+      [
+       "woman",
+       880,
+       900,
+       "calm",
+       2
+      ]
+     ],
+     "banner": [
+      "SEAL THE WELL",
+      "FOREVER?"
+     ]
+    }
+   ]
+  },
+  {
+   "line": "But one more wish was still left in everyone.",
+   "energy": 3,
+   "shots": [
+    {
+     "type": "crowd",
+     "w": 1,
+     "grade": "night",
+     "mood": "ears",
+     "bgx": 2200,
+     "people": [
+      [
+       "man2",
+       140,
+       0
+      ],
+      [
+       "priest2",
+       950,
+       0
+      ],
+      [
+       "man",
+       330,
+       1
+      ],
+      [
+       "woman",
+       760,
+       1
+      ],
+      [
+       "woman2",
+       540,
+       2
+      ]
+     ],
+     "shake": 2
+    }
+   ]
+  },
+  {
+   "line": "Would you make one last wish? Comment wish, or seal.",
+   "energy": 1,
+   "shots": [
+    {
+     "type": "choice",
+     "w": 1,
+     "a": [
+      "WISH",
+      "one last time"
+     ],
+     "b": [
+      "SEAL",
+      "close the well"
+     ],
+     "question": "WISH OR SEAL?",
+     "bg": "street",
+     "char": "woman2"
+    }
+   ]
+  }
+ ]
+}
