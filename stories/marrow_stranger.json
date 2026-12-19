@@ -1,0 +1,39 @@
+{
+  "title": "The Stranger Who Paid Every Debt (1427) #shorts",
+  "description": "A stranger pays every debt in the village of Marrow. On day seven he asks for one thing in return. Would you accept? Comment ACCEPT or REFUSE.\n\nOriginal fictional story, AI-generated. #shorts #darkhistory #medieval #storytime",
+  "tags": ["shorts", "medieval", "dark history", "story", "moral choice", "animation"],
+  "ig_caption": "He paid every debt in the village. Then he named his price. 🕯️ Would you ACCEPT or REFUSE? Comment below 👇 #darkhistory #medieval #storytime #moralchoice #animation",
+  "topic": "Stranger pays every debt in village of Marrow, asks each person to forget one loved name (fictional, moral choice)",
+  "beats": [
+    {"line": "In 1427, a stranger rode into the village of Marrow.", "energy": 0, "shots": [
+      {"type": "street", "w": 0.55, "grade": "night", "moon": true, "pan": [300, 1700], "people": [["doctor", 760, 2]], "mood": "march", "zoom": [1.0, 1.05]},
+      {"type": "face", "w": 0.45, "char": "doctor", "head": "alt", "mood": "stand", "grade": "night", "bgx": 2200, "scale": 3.3}]},
+    {"line": "He paid every debt in the village. All of them.", "energy": 1, "banner": null, "shots": [
+      {"type": "crowd", "w": 0.6, "grade": "day", "mood": "gasp", "head": "alt", "bgx": 1700, "people": [["man", 150, 0], ["woman2", 930, 0], ["woman", 330, 1], ["man2", 760, 1], ["priest", 540, 2]]},
+      {"type": "street", "w": 0.4, "grade": "day", "pan": [1700, 1900], "people": [["doctor", 540, 2]], "mood": "stand", "banner": ["EVERY DEBT.", "PAID."], "zoom": [1.0, 1.1]}]},
+    {"line": "People cried. People kissed his hands.", "energy": 2, "shots": [
+      {"type": "face", "w": 0.5, "char": "woman", "mood": "tired", "fx": "tear", "grade": "day", "bgx": 1900, "scale": 3.6},
+      {"type": "crowd", "w": 0.5, "grade": "day", "mood": "dance", "head": "alt", "bgx": 1500, "people": [["man", 150, 0], ["priest", 930, 0], ["woman2", 330, 1], ["man2", 760, 1], ["woman", 540, 2]]}]},
+    {"line": "But the village elder asked him one question. Why?", "energy": 2, "shots": [
+      {"type": "council", "w": 1, "grade": "day", "mood": "stand", "elders": [["priest", 230, 940, "calm", 0], ["man2", 540, 900, "calm", 1], ["woman", 850, 900, "calm", 2]], "banner": ["THE ELDER", "ASKED WHY"]}]},
+    {"line": "The stranger smiled. In seven days, I will ask one thing from each of you.", "energy": 2, "shots": [
+      {"type": "face", "w": 0.5, "char": "doctor", "head": "alt", "mood": "stand", "bg": "belfry", "grade": "night", "scale": 3.4},
+      {"type": "council", "w": 0.5, "grade": "day", "mood": "gasp", "elders": [["priest", 230, 940, "alt", 0], ["man2", 540, 900, "alt", 1], ["woman", 850, 900, "alt", 2]], "banner": ["ONE THING.", "SEVEN DAYS."], "banner_col": [1, 0.85, 0.2], "zoom": [1.2, 1.35]}]},
+    {"line": "Nobody knew what it would be.", "energy": 1, "shots": [
+      {"type": "crowd", "w": 1, "grade": "dusk", "mood": "tired", "bgx": 2100, "people": [["man", 140, 0], ["woman2", 950, 0], ["woman", 330, 1], ["man2", 760, 1], ["priest2", 540, 2]]}]},
+    {"line": "Day three, whispers. Day five, fear.", "energy": 2, "shots": [
+      {"type": "street", "w": 0.5, "grade": "dusk", "pan": [900, 1100], "people": [["man", 200, 1], ["woman2", 820, 1]], "mood": "ears", "daycard": "DAY 3", "zoom": [1.0, 1.08]},
+      {"type": "crowd", "w": 0.5, "grade": "night", "mood": "gasp", "head": "alt", "bgx": 2300, "people": [["man2", 200, 0], ["woman", 900, 0], ["man", 360, 1], ["woman2", 740, 1], ["priest", 540, 2]], "daycard": "DAY 5"}]},
+    {"line": "Some tried to run. But the stranger was waiting at every gate.", "energy": 3, "shots": [
+      {"type": "march", "w": 0.5, "weapon": "none", "banner": ["THEY TRIED", "TO RUN"]},
+      {"type": "face", "w": 0.5, "char": "doctor", "head": "alt", "mood": "stand", "grade": "dusk", "bgx": 1000, "scale": 3.6}]},
+    {"line": "On day seven, he asked for one thing. Each person must forget one name they love.", "energy": 3, "shots": [
+      {"type": "council", "w": 0.5, "grade": "night", "mood": "gasp", "elders": [["doctor", 540, 960, "alt", 0], ["priest", 220, 900, "alt", 1], ["man2", 860, 900, "alt", 2]], "banner": ["FORGET ONE", "NAME YOU LOVE"], "banner_col": [1, 0.85, 0.2]},
+      {"type": "face", "w": 0.5, "char": "man", "mood": "tired", "fx": "sweat", "head": "calm", "grade": "night", "bgx": 1800, "scale": 3.5}]},
+    {"line": "Debt free for life. Or keep your memories, and your debts.", "energy": 2, "shots": [
+      {"type": "crowd", "w": 0.5, "grade": "day", "mood": "stand", "bgx": 1600, "people": [["man", 150, 0], ["woman2", 930, 0], ["woman", 330, 1], ["man2", 760, 1], ["priest", 540, 2]]},
+      {"type": "flood", "w": 0.5, "grade": "night", "water": [1900, 1900], "mood": "stand", "people": [["man", 200, 1], ["woman", 820, 1]]}]},
+    {"line": "Would you accept? Comment accept, or refuse.", "energy": 1, "shots": [
+      {"type": "choice", "w": 1, "a": ["ACCEPT", "forget one name"], "b": ["REFUSE", "keep your debt"], "question": "ACCEPT OR REFUSE?", "qsize": 112, "char": "man"}]}
+  ]
+}
