@@ -5,6 +5,12 @@
       "pending": 0,
       "uploaded": 0,
       "failed": 0
+    },
+    {
+      "t": "2026-12-19T03:25:47Z",
+      "pending": 1,
+      "uploaded": 1,
+      "failed": 0
     }
   ],
   "events": [
@@ -12,6 +18,11 @@
       "t": "2026-12-19T02:55:00Z",
       "level": "ok",
       "msg": "hochgeladen: bell_of_ashvale.mp4 -> DrzBo0OWMCA"
+    },
+    {
+      "t": "2026-12-19T03:25:47Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-19_marrow_stranger.mp4 -> 2MWknbKnFBo"
     }
   ]
 }
