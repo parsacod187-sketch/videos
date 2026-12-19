@@ -1,3 +1,25 @@
 [
-  {"date": "2026-12-19", "topic": "Bell of Ashvale (fictional 1409 village, moral choice: cut or keep the rope)", "format": "short", "tags": ["medieval", "mass-hysteria", "moral-choice"]}
+  {
+    "date": "2026-12-19",
+    "topic": "Bell of Ashvale (fictional 1409 village, moral choice: cut or keep the rope)",
+    "format": "short",
+    "tags": [
+      "medieval",
+      "mass-hysteria",
+      "moral-choice"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "topic": "Stranger pays every debt in village of Marrow, asks each person to forget one loved name (fictional, moral choice)",
+    "format": "short",
+    "tags": [
+      "shorts",
+      "medieval",
+      "dark history",
+      "story",
+      "moral choice",
+      "animation"
+    ]
+  }
 ]
