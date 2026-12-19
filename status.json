@@ -17,6 +17,12 @@
       "pending": 0,
       "uploaded": 0,
       "failed": 0
+    },
+    {
+      "t": "2026-12-19T10:59:57Z",
+      "pending": 3,
+      "uploaded": 3,
+      "failed": 0
     }
   ],
   "events": [
@@ -29,6 +35,21 @@
       "t": "2026-12-19T03:25:47Z",
       "level": "ok",
       "msg": "hochgeladen: media/2026-12-19_marrow_stranger.mp4 -> 2MWknbKnFBo"
+    },
+    {
+      "t": "2026-12-19T10:59:57Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-19_2026-12-19_toll.mp4 -> XMCyqahsOlA"
+    },
+    {
+      "t": "2026-12-19T10:59:57Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-19_2026-12-19_loaf.mp4 -> qWAeNKUaxDc"
+    },
+    {
+      "t": "2026-12-19T10:59:57Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-19_2026-12-19_well.mp4 -> uQ5bjNMfl38"
     }
   ]
 }
