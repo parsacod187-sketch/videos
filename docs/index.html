@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>History & More: Status</title>
+<style>body{font-family:system-ui;background:#0f1522;color:#eee;max-width:760px;margin:20px auto;padding:0 14px}h1{color:#f5c242}.c{background:#1b2436;border-radius:10px;padding:12px 16px;margin:12px 0}.ok{color:#6fd98a}.error{color:#ff7a7a}.warn{color:#ffc266}.info{color:#9ab}table{width:100%;border-collapse:collapse}td,th{padding:4px 6px;text-align:left;border-bottom:1px solid #2a3550;font-size:14px}</style></head><body>
+<h1>History &amp; More: Status</h1><div class="c" id="sum">lade...</div><div class="c"><b>Warteschlange</b><table id="q"></table></div><div class="c"><b>Letzte Ereignisse</b><table id="e"></table></div>
+<script>
+const base="https://raw.githubusercontent.com/parsacod187-sketch/videos/main/";
+Promise.all([fetch(base+"queue.json").then(r=>r.json()),fetch(base+"status.json").then(r=>r.json())]).then(([q,s])=>{
+const today=new Date().toISOString().slice(0,10),up=q.filter(i=>i.uploaded),pen=q.filter(i=>!i.uploaded&&!i.failed),fail=q.filter(i=>i.failed);
+document.getElementById("sum").innerHTML=`Heute hochgeladen: <b>${up.filter(i=>(i.uploaded_at||"").startsWith(today)).length}</b> &middot; Geplant: <b>${pen.length}</b> &middot; Fehlgeschlagen: <b class="${fail.length?'error':''}">${fail.length}</b> &middot; Gesamt hochgeladen: <b>${up.length}</b>`;
+document.getElementById("q").innerHTML="<tr><th>Datei</th><th>Titel</th><th>Status</th></tr>"+q.map(i=>`<tr><td>${i.file}</td><td>${i.title}</td><td class="${i.uploaded?'ok':i.failed?'error':'warn'}">${i.uploaded?'online ('+(i.video_id||'')+')':i.failed?'Fehler: '+i.failed:'wartet'}</td></tr>`).join("");
+document.getElementById("e").innerHTML=s.events.slice(-20).reverse().map(e=>`<tr><td>${e.t.replace('T',' ').slice(0,16)}</td><td class="${e.level}">${e.level}</td><td>${e.msg}</td></tr>`).join("");
+}).catch(e=>document.getElementById("sum").textContent="Fehler beim Laden: "+e);
+</script></body></html>

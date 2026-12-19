@@ -1,0 +1,14 @@
+{
+  "limits": {
+    "max_youtube_uploads_per_day": 6,
+    "max_paid_image_credits_per_day": 0,
+    "max_monthly_spend_eur": 0,
+    "note": "Nichts Kostenpflichtiges ohne ausdrueckliche Freigabe. 0 = kein neuer Bildeinkauf."
+  },
+  "qc": {
+    "shorts": {"width": 1080, "height": 1920, "min_s": 15, "max_s": 180},
+    "long": {"width": 1920, "height": 1080, "min_s": 600, "max_s": 1500},
+    "max_black_s": 0.8,
+    "min_mean_volume_db": -45
+  }
+}
