@@ -31,7 +31,8 @@ if pending:
 for item in pending:
     if done_today + uploaded >= limit:
         log("info", "Tageslimit erreicht"); break
-    errs = check(item["file"], item.get("kind", "shorts"))
+    try: errs = check(item["file"], item.get("kind", "shorts"))
+    except Exception as e: log("error", f"QC-Pruefung nicht moeglich: {e}"); failures += 1; continue
     if errs:
         item["failed"] = "QC: " + "; ".join(errs); failures += 1; log("error", f"{item['file']} abgelehnt: {item['failed']}"); continue
     body = {"snippet": {"title": item["title"][:100], "description": item.get("description", ""), "tags": item.get("tags", []), "categoryId": "22"},
