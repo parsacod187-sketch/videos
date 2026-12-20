@@ -38,3 +38,9 @@
 - TikTok-Profil: Avatar `/home/claude/profile/avatar_1080.png` (Kerze, "HISTORY & MORE") und Bio wurden vorgeschlagen, nicht eingerichtet. Bio: `Dark medieval tales 🕯️ You decide the ending. New story daily. AI-made fiction`
 - Mögliche Verbesserung: Szenentyp `bell_close`/`belfry` zeigt eine Glocke, passt nicht zu Kerzen-Geschichten. Für Kerzen o. ä. besser Gesichter/Council nutzen.
 - Trendrecherche per WebSearch lieferte kaum Konkretes, Themenwahl lief über eigene Muster (Moral-Dilemma, Wendung, Frage am Ende).
+
+
+## Update 2026-12-20 (mittags): Laenge + neuer Stil
+- Shorts muessen 60-150 s lang sein (Ziel 90-120 s). QC (`system/config.json`) und Task-Prompt wurden angepasst; die ersten 8 Videos (19.+20.12.) waren nur ca. 50 s lang und sind unveraendert online.
+- Neuer Bildstil (Engine2) wird ab sofort fuer alle neuen Videos benutzt: `python3 engine2/gen2.py stories/<slug>.json`, Doku in `engine2/README.md`, Vorlage `stories/vorlage_v2.json`.
+- Musik ist selbst synthetisiert (aehnlich den Referenz-TikToks, aber keine fremde Tonspur).

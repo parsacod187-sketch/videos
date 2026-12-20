@@ -1,3 +1,5 @@
+**VERALTET seit 2026-12-20: neue Videos immer mit `engine2/` (siehe engine2/README.md). Diese alte Engine nur noch fuer alte Stories.**
+
 # Video-Generator
 
 `python engine/gen.py stories/<name>.json` erzeugt `out/<name>.mp4` (1080x1920, 60-150 s, Ziel ca. 90-120 s = ca. 20-26 beats). Dauer: ca. 15-25 Minuten auf 2 Kernen.

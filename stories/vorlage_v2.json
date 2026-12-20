@@ -1,0 +1,451 @@
+{
+ "title": "The Candle That Drank Years (1391) #shorts",
+ "pill": "The Candle That Drank Years",
+ "pill_sub": "a medieval legend (fiction)",
+ "description": "A candle in a chapel never burns down. But every morning, a villager wakes a year older. Would you snuff it out? Comment SNUFF or BURN.\n\nOriginal fictional story, AI-generated. #shorts #darkhistory #medieval #storytime",
+ "tags": [
+  "shorts",
+  "medieval",
+  "dark history",
+  "story",
+  "moral choice",
+  "animation"
+ ],
+ "ig_caption": "The candle never burned down. But someone paid for every night. 🕯️ SNUFF or BURN? Comment below 👇 #darkhistory #medieval #storytime #moralchoice #animation",
+ "topic": "Chapel candle of Harrowdeen drinks years from villagers, heals the sick (fictional, moral choice)",
+ "seed": 3,
+ "music": "Bm",
+ "voice": "am_michael",
+ "beats": [
+  {
+   "line": "In 1391, a candle appeared in the chapel of Harrowdeen.",
+   "keys": [
+    "1391",
+    "candle"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "chapel",
+     "light": "candle",
+     "obj": "candle",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Nobody knew who had lit it.",
+   "keys": [
+    "nobody",
+    "lit"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "monk",
+     "emotion": "worry",
+     "gaze": [
+      "left",
+      "right"
+     ],
+     "light": "candle",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "line": "It burned for forty nights and never grew shorter.",
+   "keys": [
+    "forty",
+    "nights",
+    "never"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "candle",
+     "env": "chapel",
+     "tally": 40,
+     "light": "candle"
+    }
+   ],
+   "banner": "40 nights. Never shorter.",
+   "banner_color": "blue"
+  },
+  {
+   "line": "The village called it a miracle.",
+   "keys": [
+    "miracle"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "chapel",
+     "light": "candle",
+     "cam": "left"
+    }
+   ]
+  },
+  {
+   "line": "Pilgrims came from three valleys to see it.",
+   "keys": [
+    "pilgrims",
+    "three",
+    "valleys"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "street",
+     "time": "dusk",
+     "light": "torch",
+     "obj": null,
+     "focus": [
+      540,
+      1180
+     ],
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "They knelt on the cold stone and prayed for the sick.",
+   "keys": [
+    "knelt",
+    "prayed",
+    "sick"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "chapel",
+     "light": "candle",
+     "cam": "right",
+     "density": 1.3
+    }
+   ]
+  },
+  {
+   "line": "And the sick began to get well.",
+   "keys": [
+    "well"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "woman",
+     "emotion": "smile",
+     "gaze": "up",
+     "light": "dawn",
+     "side": "left",
+     "env": "chapel",
+     "time": "dawn"
+    }
+   ]
+  },
+  {
+   "line": "A fever broke in a single night.",
+   "keys": [
+    "fever",
+    "night"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "man",
+     "emotion": "awe",
+     "gaze": [
+      "down",
+      "center"
+     ],
+     "light": "candle",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "line": "A blind miller saw his daughter's face.",
+   "keys": [
+    "blind",
+    "miller",
+    "daughter's"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "farmer",
+     "emotion": "awe",
+     "gaze": [
+      "left",
+      "center"
+     ],
+     "light": "dawn",
+     "side": "left",
+     "time": "dawn",
+     "env": "street"
+    }
+   ]
+  },
+  {
+   "line": "The whole village was overjoyed.",
+   "keys": [
+    "overjoyed"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "street",
+     "time": "dusk",
+     "light": "torch",
+     "cam": "pull",
+     "focus": [
+      540,
+      1250
+     ]
+    }
+   ]
+  },
+  {
+   "line": "But the old priest noticed something strange.",
+   "keys": [
+    "priest",
+    "strange"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "priest",
+     "emotion": "worry",
+     "gaze": [
+      "left",
+      "right"
+     ],
+     "light": "candle",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "line": "Each morning, one villager woke up a year older.",
+   "keys": [
+    "morning",
+    "year",
+    "older"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "woman",
+     "emotion": "fear",
+     "gaze": "center",
+     "age": [
+      0.05,
+      0.95
+     ],
+     "light": "dawn",
+     "side": "left",
+     "time": "dawn",
+     "env": "chapel"
+    }
+   ],
+   "banner": "+1 year every morning",
+   "banner_color": "red"
+  },
+  {
+   "line": "The baker's hands turned gray and shook.",
+   "keys": [
+    "baker's",
+    "gray"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "loaf",
+     "env": "hall",
+     "light": "torch",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "The shepherd could no longer climb the hill.",
+   "keys": [
+    "shepherd",
+    "hill"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "forest",
+     "time": "night",
+     "light": "moon",
+     "focus": [
+      540,
+      1300
+     ],
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Every healing was paid for with someone else's years.",
+   "keys": [
+    "healing",
+    "paid",
+    "years"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "elder",
+     "emotion": "sad",
+     "gaze": "down",
+     "light": "candle",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "line": "The priest counted forty nights and forty stolen years.",
+   "keys": [
+    "forty",
+    "stolen",
+    "years"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "candle",
+     "env": "hall",
+     "light": "candle",
+     "cam": "slow"
+    }
+   ],
+   "banner": "40 nights = 40 years",
+   "banner_color": "amber"
+  },
+  {
+   "line": "Then he found a note hidden beneath the altar.",
+   "keys": [
+    "note",
+    "hidden",
+    "altar"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "letter",
+     "env": "chapel",
+     "light": "candle",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "It said: the flame feeds on those who need it most.",
+   "keys": [
+    "flame",
+    "feeds"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "priest",
+     "emotion": "fear",
+     "gaze": "down",
+     "light": "candle",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "line": "If he snuffed it out, every healed person would fall ill again.",
+   "keys": [
+    "snuffed",
+    "ill"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "chapel",
+     "light": "candle",
+     "obj": "candle",
+     "cam": "pull"
+    }
+   ]
+  },
+  {
+   "line": "If he let it burn, the village would slowly grow old.",
+   "keys": [
+    "burn",
+    "old"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "chapel",
+     "light": "candle",
+     "cam": "left",
+     "density": 1.2
+    }
+   ]
+  },
+  {
+   "line": "The villagers begged him to let it burn.",
+   "keys": [
+    "begged",
+    "burn"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "farmer",
+     "emotion": "fear",
+     "gaze": [
+      "right",
+      "center"
+     ],
+     "light": "fire",
+     "side": "left",
+     "env": "street"
+    }
+   ]
+  },
+  {
+   "line": "The priest raised the snuffer over the flame.",
+   "keys": [
+    "priest",
+    "snuffer",
+    "flame"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "candle",
+     "env": "chapel",
+     "light": "candle",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Would you snuff it out?",
+   "keys": [],
+   "shots": [
+    {
+     "type": "choice",
+     "env": "chapel",
+     "a": [
+      "SNUFF",
+      "Save the years. The sick fall ill again."
+     ],
+     "b": [
+      "BURN",
+      "Keep the miracle. The village ages."
+     ],
+     "question": "Would you snuff it out?"
+    }
+   ]
+  }
+ ]
+}
