@@ -344,10 +344,13 @@ class Movie:
         s.spans = []; s.beat_spans = []
         n = len(s.starts)
         for i in range(n):
-            a = 0.0 if i == 0 else s.starts[i] - 0.55; b = s.total if i == n - 1 else s.starts[i + 1] - 0.55
-            s.beat_spans.append((a, b)); shots = story['beats'][i]['shots']; ws = [x.get('w', 1.0) for x in shots]; tot = sum(ws); acc = 0
-            for sh, w in zip(shots, ws):
-                sa = a + (b - a) * acc / tot; acc += w; sb = a + (b - a) * acc / tot; s.spans.append((sa, sb, i, sh))
+            cuts = tl.get('cuts'); P = tl.get('beat') if cuts else None
+            a = 0.0 if i == 0 else (cuts[i] if cuts else s.starts[i] - 0.55); b = s.total if i == n - 1 else (cuts[i + 1] if cuts else s.starts[i + 1] - 0.55)
+            s.beat_spans.append((a, b)); shots = story['beats'][i]['shots']; ws = [x.get('w', 1.0) for x in shots]; tot = sum(ws); acc = 0; prev = a
+            for j, (sh, w) in enumerate(zip(shots, ws)):
+                acc += w; sb = b if j == len(shots) - 1 else a + (b - a) * acc / tot
+                if P and j < len(shots) - 1: sb = round(sb / P) * P   # Schnitte auf den Beat
+                s.spans.append((prev, sb, i, sh)); prev = sb
         s.objs = {}
         s.caps = [layout_caption(story['beats'][i]['line'], story['beats'][i].get('keys', []), s.starts[i], s.ends[i]) for i in range(n)]
         s.seed = story.get('seed', 3)
@@ -364,6 +367,26 @@ class Movie:
             if a <= T < b: idx = i
         return idx
 
+    def pulse(s, img, T):
+        fx = s.tl.get('fx')
+        if not fx: return img
+        P = fx['P']; ph = (T / P) % 1.0; bi_ = int(T / P); z = 0.0; fl = 0.0
+        down = 1.0 if bi_ % 4 == 0 else 0.45
+        en = fx['energy'][bi_] if bi_ < len(fx['energy']) else 0.0
+        z += (0.006 + 0.010 * en) * down * math.exp(-ph * 5.5)              # Kick auf jedem Beat, staerker bei lauter Musik
+        for hb, nm, lead in fx['hits']:
+            d = T - hb
+            if -lead <= d < 0:   # Aufbau: Bild zieht sich langsam zusammen, Helligkeit steigt
+                u = (d + lead) / lead; z += 0.035 * u * u; fl += 0.10 * u * u
+            elif 0 <= d < 1.2:   # Drop: Zoom-Schlag + Lichtblitz
+                big = 1.0 if nm in ('turn', 'climax') else 0.7
+                z += 0.05 * big * math.exp(-d * 4.0); fl += 0.55 * big * math.exp(-d * 7.0)
+        if z > 1e-4:
+            h, w = img.shape[:2]; M = cv2.getRotationMatrix2D((w / 2, h * 0.45), 0, 1 + z)
+            img = cv2.warpAffine(img, M, (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+        if fl > 0.01: img = cv2.addWeighted(img, 1.0, np.full_like(img, (235, 235, 255)), min(fl, 0.6), 0)
+        return img
+
     def render(s, T, k):
         idx = s.idx_at(T); a, b, bi, P = s.spans[idx]
         f, add = s.shot(idx).frame(T - a)
@@ -372,6 +395,7 @@ class Movie:
             f2, add2 = s.shot(idx + 1).frame((T - (b - XF)) * 0.5)
             f = cv2.addWeighted(f, 1 - u, f2, u, 0); add = cv2.addWeighted(add, 1 - u, add2, u, 0)
         img = post(f, add, k); st = s.story
+        img = s.pulse(img, T)
         if T < 5.2:
             fade = 1.0 if T < 4.6 else max(0, (5.2 - T) / 0.6); tmp = img.copy()
             pill(tmp, st.get('pill', st['title'].split('(')[0].replace('#shorts', '').strip()).upper(), 540, 250, 0.5, T, size=50, sub=st.get('pill_sub', 'a medieval legend (fiction)'))

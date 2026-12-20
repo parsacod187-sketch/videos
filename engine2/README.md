@@ -40,3 +40,10 @@ Zeit `time`: night | dusk | dawn | day. Licht `light`: candle | torch | fire | m
 - Kerzen/Glocken nur, wenn sie in der Geschichte vorkommen. Gesichter wirken am besten bei Emotion + Blickrichtung.
 - Alles Englisch (Sprechertext, Banner, Karten). Keine echten Personen, jugendfrei.
 - Ausgabe sollte unter 100 MB bleiben (Bitrate ist auf 3,8 Mbit/s begrenzt; 150 s = ca. 70 MB).
+
+## Musik-Synchronisation (ref_a / ref_b)
+Die Musik wird nicht geloopt, sondern passend zur Story arrangiert:
+- Sprechzeilen werden auf ein 2-Beat-Raster der Musik gelegt (Tempo der Story = Tempo der Musik), Schnitte liegen genau 1 Beat vor dem Sprechbeginn und Shot-Wechsel innerhalb eines Beats auf dem Beat.
+- Story-JSON: `"turn": <Beat-Index>` = Wendepunkt (erster Beat mit der Wendung, z. B. "But ..."), `"climax": <Beat-Index>` = Hoehepunkt/Zuspitzung (meist vorletzter oder drittletzter Beat). Defaults: ca. 42 % bzw. Beats-6. Dort baut die Musik einen Riser auf und setzt mit einem Drop ein; die Schlussfrage (choice) bekommt den Schluss-Treffer.
+- Im Bild: Zoom-Kick auf jedem Beat (stark auf Downbeats), Zusammenziehen waehrend des Risers, Zoom-Schlag + Lichtblitz beim Drop.
+- Musik liegt ca. 6 dB unter der Stimme (lauter als vorher).
