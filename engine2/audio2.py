@@ -78,7 +78,7 @@ def arrange(name, ev_beats, total_beats):
         out[start_s:start_s + len(seg)] += seg
         for q in range(int(ob), int(ob) + (b - a)):
             if q < len(energy) and a + (q - int(ob)) < len(rms_b): energy[q] = rms_b[a + (q - int(ob))]
-    energy = np.clip((energy - 0.03) / 0.09, 0, 1)
+    energy = np.clip((energy - 0.03) / 0.16, 0, 1)
     hits = [(ev_beats[k], k, m[k]['lead'][1] - m[k]['lead'][0]) for k in names if m[k]['lead'][1] > m[k]['lead'][0]]
     return out, energy, hits
 

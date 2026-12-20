@@ -372,7 +372,7 @@ class Movie:
         if not fx: return img
         P = fx['P']; ph = (T / P) % 1.0; bi_ = int(T / P); z = 0.0; fl = 0.0; dy = 0.0
         down = 1.0 if bi_ % 4 == 0 else 0.45
-        en = fx['energy'][bi_] if bi_ < len(fx['energy']) else 0.0
+        en = (fx['energy'][bi_] if bi_ < len(fx['energy']) else 0.0) * 1.0
         z += (0.016 + 0.020 * en) * down * math.exp(-ph * 6.0)              # deutlicher Bounce auf jedem Beat
         dy = -(10 + 16 * en) * down * math.exp(-ph * 7.0)
         for hb, nm, lead in fx['hits']:
