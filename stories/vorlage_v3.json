@@ -16,7 +16,7 @@
  "topic": "Wrenfall lantern saves travelers at the cost of villagers' years; ledger twist (fictional, moral choice)",
  "seed": 5,
  "music": "ref_b",
- "voice": "am_michael",
+ "voice": "af_heart",
  "turn": 12,
  "climax": 19,
  "beats": [
@@ -459,5 +459,6 @@
     }
    ]
   }
- ]
+ ],
+ "speed": 0.88
 }

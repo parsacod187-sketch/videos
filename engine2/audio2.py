@@ -11,7 +11,7 @@ REF = {
     # Beat b der Quelle liegt bei t0 + b*period. Jeder Abschnitt: lead = Aufbau (dip/riser) vor dem Treffer, hit = Beat des Drops,
     # after = einmal spielen, loop = reiner Steady-Bereich (OHNE Treffer/Dip) zum Strecken, xb = Ueberblendung in Beats.
     'ref_b': dict(file='ref_b.m4a', period=0.44234, t0=0.3104, filler=(0, 6),
-                  open=dict(lead=(6, 11), hit=11, after=(11, 64), loop=(16, 64), xb=4),
+                  open=dict(lead=(0, 0), hit=0, after=(16, 64), loop=(16, 64), xb=4),
                   turn=dict(lead=(72, 80), hit=80, after=(80, 104), loop=(84, 104), xb=4),
                   climax=dict(lead=(104, 120), hit=120, after=(120, 143), loop=(124, 142), xb=4),
                   final=dict(lead=(143, 148), hit=148, after=(148, 154), loop=None, xb=2)),
@@ -48,13 +48,10 @@ def arrange(name, ev_beats, total_beats):
     for idx, k in enumerate(names):
         e = m[k]; nE = ev_beats[k]; la, lb = e['lead']; lead_len = lb - la
         start = nE - lead_len
+        if start < 0: la += -start; start = 0   # Intro kuerzen, falls der erste Treffer frueh kommt
         if k == 'open' and lead_len == 0:
             add(0, e['after'][0], e['after'][1], 0); prev_end = e['after'][1] - e['after'][0]; loop_region = (e['loop'], e['xb']); continue
-        if k == 'open':
-            start = max(start, 0); fa, fb = m['filler']; pos = 0
-            while pos < start and fb > fa:
-                add(pos, fa, fb, 0 if pos == 0 else int(4 * P * SR)); pos += (fb - fa) - 4
-        elif loop_region is not None and prev_end is not None:
+        if k != 'open' and loop_region is not None and prev_end is not None:
             (ra, rb), xb = loop_region; pos = prev_end - xb
             while pos < start and (rb - ra) > xb:
                 add(pos, ra, rb, int(xb * P * SR)); pos += (rb - ra) - xb
@@ -91,32 +88,41 @@ def build(story, outdir, min_s=60, max_s=150):
     voice_id = story.get('voice', 'am_michael'); rng = np.random.default_rng(story.get('seed', 7)); bed = story.get('music')
     grid = bed in REF; P = REF[bed]['period'] if grid else 0.43; sp0 = story.get('speed', 0.93)
     synth = lambda t, sp: resample_poly(np.asarray(k.create(t, voice=voice_id, speed=sp, lang='en-us')[0], np.float32), SR, 24000).astype(np.float32)
-    auds = []; slots = []
-    for t in LINES:
-        a = synth(t, sp0); d = len(a) / SR
-        if grid:   # Zeile auf ein 2-Beat-Raster einpassen (Tempo der Story = Tempo der Musik)
-            slot = max(2, round((d + 0.45) / (2 * P))) * 2 * P; tgt = slot - 0.45
-            sp = float(np.clip(sp0 * d / tgt, 0.88, 1.08))
-            if abs(sp - sp0) > 0.012:
-                a2 = synth(t, sp)
-                if len(a2) / SR <= slot - 0.2: a = a2
-            d = len(a) / SR
-            while d > slot - 0.2: slot += 2 * P
-        else:
-            slot = d + 0.55
-        auds.append(a); slots.append(slot)
+    voiced = set(story.get('voiced', [0])); auds = []; slots = []; reads = []
+    style = None
+    vv = story.get('voice', 'af_heart')
+    if '+' in vv:   # Mischung, z. B. "af_heart+bf_emma:0.6" (Anteil der ersten Stimme)
+        names, _, w = vv.partition(':'); n1, n2 = names.split('+'); w = float(w or 0.5)
+        style = k.get_voice_style(n1) * w + k.get_voice_style(n2) * (1 - w)
+    synth = lambda t, sp: resample_poly(np.asarray(k.create(t, voice=style if style is not None else vv, speed=sp, lang='en-us')[0], np.float32), SR, 24000).astype(np.float32)
+    sp0 = story.get('speed', 0.88)
+    for i, t in enumerate(LINES):
+        nwords = len(t.split())
+        if i in voiced:
+            a = synth(t, sp0); d = len(a) / SR
+            if grid:
+                slot = max(2, math.ceil((d + 0.7) / (2 * P))) * 2 * P
+            else: slot = d + 0.7
+            auds.append(a); reads.append(d)
+        else:   # wird nicht gesprochen: Lesezeit fuer die Untertitel
+            a = None; d = 0.35 * nwords + 0.7 if beats[i]['shots'][0].get('type') != 'choice' else 3.0
+            slot = max(2, math.ceil(d / (2 * P))) * 2 * P if grid else d + 0.3
+            auds.append(None); reads.append(max(1.2, 0.33 * nwords))
+        slots.append(slot)
     t = (3 * P) if grid else 1.2; starts = []; ends = []
-    for i, a in enumerate(auds):
-        d = len(a) / SR; starts.append(t); ends.append(t + d); t += slots[i]
+    for i in range(len(auds)):
+        starts.append(t); ends.append(t + reads[i]); t += slots[i]
     last_choice = beats[-1]['shots'][0].get('type') == 'choice'
     total = ends[-1] + (3.6 if last_choice else 1.2)
     if not (min_s <= total <= max_s):
         raise SystemExit(f'LAENGE {total:.0f}s ausserhalb {min_s}-{max_s}s: ' + ('Beats ergaenzen (je ca. 4,5 s)' if total < min_s else 'Beats kuerzen'))
     n = int(total * SR); tt = np.arange(n) / SR
     voice = np.zeros(n, np.float32)
-    for a, s in zip(auds, starts): i = int(s * SR); voice[i:i + len(a)] += a[:max(0, n - i)]
+    for a, s in zip(auds, starts):
+        if a is None: continue
+        i = int(s * SR); voice[i:i + len(a)] += a[:max(0, n - i)]
     # Schnitte: genau 1 Beat vor dem Sprechbeginn (bei ref-Betten auf dem Raster)
-    cuts = [0.0] + [starts[i] - (P if grid else 0.55) for i in range(1, nB)]
+    cuts = [0.0] + [starts[i] - ((P if grid else 0.55) if i in voiced else 0.0) for i in range(1, nB)]
     if grid: cuts = [round(c / P) * P for c in cuts]
 
     def reverb(sig, decay=2.4, mix=0.3, hp=150):
