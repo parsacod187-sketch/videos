@@ -460,5 +460,8 @@
    ]
   }
  ],
- "speed": 0.88
+ "speed": 0.88,
+ "voice_files": {
+  "0": "voice/lantern_intro.mp3"
+ }
 }

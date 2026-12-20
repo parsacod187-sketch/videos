@@ -99,7 +99,14 @@ def build(story, outdir, min_s=60, max_s=150):
     for i, t in enumerate(LINES):
         nwords = len(t.split())
         if i in voiced:
-            a = synth(t, sp0); d = len(a) / SR
+            vf = story.get('voice_files', {}).get(str(i))
+            if vf:   # externe Sprachdatei (ElevenLabs), Stille vorn/hinten abschneiden
+                import subprocess
+                raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', os.path.join(HERE, vf), '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
+                a = np.frombuffer(raw, np.float32).copy(); nz = np.where(np.abs(a) > 0.02 * np.abs(a).max())[0]
+                a = a[max(0, nz[0] - int(0.05 * SR)):nz[-1] + int(0.15 * SR)]
+            else: a = synth(t, sp0)
+            d = len(a) / SR
             if grid:
                 slot = max(2, math.ceil((d + 0.7) / (2 * P))) * 2 * P
             else: slot = d + 0.7
