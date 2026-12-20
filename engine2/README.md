@@ -47,3 +47,12 @@ Die Musik wird nicht geloopt, sondern passend zur Story arrangiert:
 - Story-JSON: `"turn": <Beat-Index>` = Wendepunkt (erster Beat mit der Wendung, z. B. "But ..."), `"climax": <Beat-Index>` = Hoehepunkt/Zuspitzung (meist vorletzter oder drittletzter Beat). Defaults: ca. 42 % bzw. Beats-6. Dort baut die Musik einen Riser auf und setzt mit einem Drop ein; die Schlussfrage (choice) bekommt den Schluss-Treffer.
 - Im Bild: Zoom-Kick auf jedem Beat (stark auf Downbeats), Zusammenziehen waehrend des Risers, Zoom-Schlag + Lichtblitz beim Drop.
 - Musik liegt ca. 6 dB unter der Stimme (lauter als vorher).
+
+## Story-Dramaturgie (PFLICHT, Besitzer-Vorgabe: keine lineare Aufzaehlung)
+Vorlage: `stories/vorlage_v3.json` (24 Beats). Aufbau in 4 Akten, mit `turn` und `climax`:
+1. Beats 0-5 Hook + ruhiger Aufbau (Ort, Regel, Geheimnis). Erster Satz ist ein Hook.
+2. Beats 6-`turn`-1 Eskalation: ein Problem tritt auf und wird mit jedem Beat schlimmer (Zaehler/Banner wie "1 missing", "3 missing", "9 missing"). Ziel: Spannung steigt.
+3. `turn` = PLOT-TWIST, der alles Bisherige umdeutet (die Erklaerung war falsch, der Helfer ist der Preis, der Retter ist die Ursache). Danach Enthuellung in kleinen Schritten.
+4. `climax` = Hoehepunkt (groesste Zuspitzung, Frist/Preis/letzte Leerstelle), danach 2-3 Beats Dilemma, dann choice.
+Keine Beats, die nur Fakten aufzaehlen: jeder Satz muss neue Information oder mehr Druck bringen.
+Musik: Drops liegen automatisch auf turn und climax; Loops spielen nur gleichmaessige Stellen (keine Treffer/Luecken), damit nichts "neu anfaengt".

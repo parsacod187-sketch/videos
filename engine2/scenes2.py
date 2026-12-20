@@ -370,19 +370,20 @@ class Movie:
     def pulse(s, img, T):
         fx = s.tl.get('fx')
         if not fx: return img
-        P = fx['P']; ph = (T / P) % 1.0; bi_ = int(T / P); z = 0.0; fl = 0.0
+        P = fx['P']; ph = (T / P) % 1.0; bi_ = int(T / P); z = 0.0; fl = 0.0; dy = 0.0
         down = 1.0 if bi_ % 4 == 0 else 0.45
         en = fx['energy'][bi_] if bi_ < len(fx['energy']) else 0.0
-        z += (0.006 + 0.010 * en) * down * math.exp(-ph * 5.5)              # Kick auf jedem Beat, staerker bei lauter Musik
+        z += (0.016 + 0.020 * en) * down * math.exp(-ph * 6.0)              # deutlicher Bounce auf jedem Beat
+        dy = -(10 + 16 * en) * down * math.exp(-ph * 7.0)
         for hb, nm, lead in fx['hits']:
             d = T - hb
             if -lead <= d < 0:   # Aufbau: Bild zieht sich langsam zusammen, Helligkeit steigt
-                u = (d + lead) / lead; z += 0.035 * u * u; fl += 0.10 * u * u
+                u = (d + lead) / lead; z += 0.05 * u * u; fl += 0.12 * u * u; dy += math.sin(u * 40) * 5 * u
             elif 0 <= d < 1.2:   # Drop: Zoom-Schlag + Lichtblitz
                 big = 1.0 if nm in ('turn', 'climax') else 0.7
-                z += 0.05 * big * math.exp(-d * 4.0); fl += 0.55 * big * math.exp(-d * 7.0)
-        if z > 1e-4:
-            h, w = img.shape[:2]; M = cv2.getRotationMatrix2D((w / 2, h * 0.45), 0, 1 + z)
+                z += 0.09 * big * math.exp(-d * 4.0); fl += 0.6 * big * math.exp(-d * 7.0); dy += -40 * big * math.exp(-d * 6.0)
+        if z > 1e-4 or abs(dy) > 0.5:
+            h, w = img.shape[:2]; M = cv2.getRotationMatrix2D((w / 2, h * 0.45), 0, 1 + z); M[1, 2] += dy
             img = cv2.warpAffine(img, M, (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
         if fl > 0.01: img = cv2.addWeighted(img, 1.0, np.full_like(img, (235, 235, 255)), min(fl, 0.6), 0)
         return img

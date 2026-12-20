@@ -8,20 +8,19 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 # Musikbetten aus den Referenz-Videos (Stimme per KI-Trennung entfernt, Erlaubnis des Creators liegt dem Besitzer vor).
 # period/t0 = Puls-Raster in Sekunden; start = fruehester Loop-Start; beats = Loop-Laenge, xf = Ueberblendung in Pulsen.
 REF = {
-    # period/t0: Puls-Raster (s). Beat b der Quelle liegt bei t0 + b*period.
-    # open/turn/climax/final: Abschnitte der Quelle (in Beats). lead = Aufbau vor dem Treffer, hit = Beat des Drops, after = danach einmal spielen, loop = danach wiederholen.
-    'ref_b': dict(file='ref_b.m4a', period=0.44234, t0=0.3104,
-                  filler=(0, 6), open=dict(lead=(6, 11), hit=11, after=(11, 72), loop=(11, 72)),
-                  turn=dict(lead=(72, 80), hit=80, after=(80, 108), loop=(80, 108)),
-                  climax=dict(lead=(108, 120), hit=120, after=(120, 143), loop=(120, 143)),
-                  final=dict(lead=(143, 148), hit=148, after=(148, 154), loop=None)),
-    'ref_a': dict(file='ref_a.m4a', period=0.41966, t0=0.2779,
-                  filler=(4, 52), open=dict(lead=(4, 4), hit=4, after=(4, 52), loop=(8, 52)),
-                  turn=dict(lead=(52, 64), hit=64, after=(64, 126), loop=(64, 126)),
-                  climax=dict(lead=(126, 144), hit=144, after=(144, 156), loop=(64, 126)),
-                  final=dict(lead=(148, 156), hit=156, after=(156, 162), loop=None)),
+    # Beat b der Quelle liegt bei t0 + b*period. Jeder Abschnitt: lead = Aufbau (dip/riser) vor dem Treffer, hit = Beat des Drops,
+    # after = einmal spielen, loop = reiner Steady-Bereich (OHNE Treffer/Dip) zum Strecken, xb = Ueberblendung in Beats.
+    'ref_b': dict(file='ref_b.m4a', period=0.44234, t0=0.3104, filler=(0, 6),
+                  open=dict(lead=(6, 11), hit=11, after=(11, 64), loop=(16, 64), xb=4),
+                  turn=dict(lead=(72, 80), hit=80, after=(80, 104), loop=(84, 104), xb=4),
+                  climax=dict(lead=(104, 120), hit=120, after=(120, 143), loop=(124, 142), xb=4),
+                  final=dict(lead=(143, 148), hit=148, after=(148, 154), loop=None, xb=2)),
+    'ref_a': dict(file='ref_a.m4a', period=0.41966, t0=0.2779, filler=(0, 0),
+                  open=dict(lead=(0, 0), hit=0, after=(0, 56), loop=(28, 52), xb=4),
+                  turn=dict(lead=(56, 64), hit=64, after=(64, 126), loop=(72, 120), xb=4),
+                  climax=dict(lead=(127, 146), hit=146, after=(146, 159), loop=(150, 158), xb=2),
+                  final=dict(lead=(152, 159), hit=159, after=(159, 163), loop=None, xb=2)),
 }
-XB = 2  # Ueberblendung bei Loops in Beats
 PRE = 0.03  # Vorlauf in s vor jedem Schnitt (Klickschutz)
 
 
@@ -41,31 +40,26 @@ def arrange(name, ev_beats, total_beats):
     n_out = int(round((total_beats + 8) * P * SR)); out = np.zeros(n_out + SR * 20, np.float32)
     energy = np.zeros(total_beats + 8)
     pieces = []   # (out_beat, a_beat, b_beat, fin_samples)
-    fin_short = int(0.06 * SR); fin_loop = int(XB * P * SR)
+    fin_short = int(0.06 * SR)
     def add(out_beat, a, b, fin):
         if b > a: pieces.append([out_beat, a, b, fin])
     names = [k for k in ('open', 'turn', 'climax', 'final') if k in ev_beats]
-    prev_end = None  # Ausgabe-Beat, an dem der letzte Block endet
-    loop_region = None
+    prev_end = None; loop_region = None
     for idx, k in enumerate(names):
         e = m[k]; nE = ev_beats[k]; la, lb = e['lead']; lead_len = lb - la
         start = nE - lead_len
         if k == 'open' and lead_len == 0:
-            add(0, e['after'][0], e['after'][1], 0); prev_end = e['after'][1] - e['after'][0]; loop_region = e['loop']; continue
+            add(0, e['after'][0], e['after'][1], 0); prev_end = e['after'][1] - e['after'][0]; loop_region = (e['loop'], e['xb']); continue
         if k == 'open':
-            start = max(start, 0)
-            # Fueller vor dem Aufbau (leise Einleitung), falls der erste Treffer spaet kommt
-            fa, fb = m['filler']; pos = 0
+            start = max(start, 0); fa, fb = m['filler']; pos = 0
             while pos < start and fb > fa:
-                add(pos, fa, fb, 0 if pos == 0 else fin_loop); pos += (fb - fa) - XB
-        else:
-            # vorherigen Abschnitt bis zum Aufbau-Start wiederholen
-            if loop_region is not None and prev_end is not None:
-                ra, rb = loop_region; pos = prev_end - XB
-                while pos < start - 0 and (rb - ra) > XB:
-                    add(pos, ra, rb, fin_loop); pos += (rb - ra) - XB
-        add(start, la, e['after'][1], fin_short if idx else 0)
-        prev_end = start + (e['after'][1] - la); loop_region = e['loop']
+                add(pos, fa, fb, 0 if pos == 0 else int(4 * P * SR)); pos += (fb - fa) - 4
+        elif loop_region is not None and prev_end is not None:
+            (ra, rb), xb = loop_region; pos = prev_end - xb
+            while pos < start and (rb - ra) > xb:
+                add(pos, ra, rb, int(xb * P * SR)); pos += (rb - ra) - xb
+        add(start, la, e['after'][1], int(0.06 * SR) if idx else 0)
+        prev_end = start + (e['after'][1] - la); loop_region = (e['loop'], e['xb']) if e['loop'] else None
     # Ausgabe zusammensetzen (Overlap-Add, naechstes Stueck blendet das vorige aus)
     pieces.sort(key=lambda p: p[0])
     for j, (ob, a, b, fin) in enumerate(pieces):

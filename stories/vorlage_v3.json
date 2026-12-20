@@ -1,0 +1,463 @@
+{
+ "title": "The Lantern Nobody Tended (1473) #shorts",
+ "pill": "The Lantern Nobody Tended",
+ "pill_sub": "a medieval legend (fiction)",
+ "description": "A lantern guides travelers through the forest for sixty years. Then it goes dark, and a girl finds the ledger that explains why. Would you sign? Comment SIGN or REFUSE.\n\nOriginal fictional story, AI-generated. #shorts #darkhistory #medieval #storytime",
+ "tags": [
+  "shorts",
+  "medieval",
+  "dark history",
+  "story",
+  "moral choice",
+  "animation",
+  "plot twist"
+ ],
+ "ig_caption": "The lantern saved every traveler. But someone paid for every rescue. SIGN or REFUSE? Comment below #darkhistory #medieval #storytime #moralchoice #plottwist #animation",
+ "topic": "Wrenfall lantern saves travelers at the cost of villagers' years; ledger twist (fictional, moral choice)",
+ "seed": 5,
+ "music": "ref_b",
+ "voice": "am_michael",
+ "turn": 12,
+ "climax": 19,
+ "beats": [
+  {
+   "line": "For sixty years, a lantern lit itself on the Wrenfall road.",
+   "keys": [
+    "sixty",
+    "lantern"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "forest",
+     "light": "moon",
+     "cam": "push",
+     "time": "night",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "No traveler who followed it was ever lost.",
+   "keys": [
+    "ever",
+    "lost"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "street",
+     "light": "torch",
+     "density": 0.8,
+     "time": "dusk"
+    }
+   ]
+  },
+  {
+   "line": "Every dusk, the villagers left bread at the keeper's door.",
+   "keys": [
+    "bread",
+    "keeper"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "loaf",
+     "env": "street",
+     "light": "torch",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "And every dawn, the bread was gone.",
+   "keys": [
+    "dawn",
+    "gone"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "street",
+     "light": "dawn",
+     "cam": "pull",
+     "time": "dawn"
+    }
+   ]
+  },
+  {
+   "line": "Nobody had ever seen the keeper.",
+   "keys": [
+    "nobody",
+    "seen"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "farmer",
+     "emotion": "worry",
+     "gaze": [
+      "left",
+      "right"
+     ],
+     "light": "torch",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "line": "They only knew the light never failed.",
+   "keys": [
+    "never",
+    "failed"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "forest",
+     "light": "moon",
+     "cam": "slow",
+     "time": "night"
+    }
+   ],
+   "banner": "21,900 nights. Never failed.",
+   "banner_color": "blue"
+  },
+  {
+   "line": "Until the winter of 1473.",
+   "keys": [
+    "1473"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "bell",
+     "env": "street",
+     "light": "torch",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "The lantern went dark.",
+   "keys": [
+    "dark"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "forest",
+     "light": "moon",
+     "cam": "still",
+     "time": "night",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "That night, a merchant rode into the forest and never came out.",
+   "keys": [
+    "merchant",
+    "never"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "forest",
+     "light": "moon",
+     "cam": "left",
+     "time": "night"
+    },
+    {
+     "type": "wide",
+     "env": "forest",
+     "light": "moon",
+     "cam": "right",
+     "time": "night"
+    }
+   ],
+   "banner": "1 missing",
+   "banner_color": "red"
+  },
+  {
+   "line": "The next night, two more vanished.",
+   "keys": [
+    "two",
+    "vanished"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "street",
+     "light": "torch",
+     "density": 1.1,
+     "time": "night"
+    }
+   ],
+   "banner": "3 missing",
+   "banner_color": "red"
+  },
+  {
+   "line": "By the fifth night, nine travelers were gone.",
+   "keys": [
+    "fifth",
+    "nine"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "coins",
+     "env": "hall",
+     "light": "torch",
+     "cam": "push"
+    }
+   ],
+   "banner": "9 missing",
+   "banner_color": "red"
+  },
+  {
+   "line": "The village blamed the keeper, and the keeper stayed silent.",
+   "keys": [
+    "blamed",
+    "silent"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "man",
+     "emotion": "angry",
+     "gaze": "center",
+     "light": "torch",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "line": "Then young Wren forced open the keeper's door.",
+   "keys": [
+    "Wren",
+    "door"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "key",
+     "env": "forest",
+     "light": "moon",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "There was no keeper. No bed. No fire.",
+   "keys": [
+    "no",
+    "keeper"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "hall",
+     "light": "candle",
+     "cam": "pull",
+     "time": "night",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Only a ledger, filled with names.",
+   "keys": [
+    "ledger",
+    "names"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "letter",
+     "env": "hall",
+     "light": "candle",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Every traveler the light had ever saved.",
+   "keys": [
+    "traveler",
+    "saved"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "elder",
+     "emotion": "awe",
+     "gaze": "down",
+     "light": "candle",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "line": "Beside each name was the name of a villager.",
+   "keys": [
+    "villager"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "hall",
+     "light": "candle",
+     "cam": "slow",
+     "time": "night"
+    },
+    {
+     "type": "prop",
+     "prop": "letter",
+     "env": "hall",
+     "light": "candle",
+     "cam": "slow"
+    }
+   ]
+  },
+  {
+   "line": "Each rescue had cost that villager one year of life.",
+   "keys": [
+    "cost",
+    "year"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "old_woman",
+     "emotion": "fear",
+     "gaze": "up",
+     "age": [
+      0.3,
+      1.0
+     ],
+     "light": "candle",
+     "side": "right"
+    }
+   ],
+   "banner": "1 rescue = 1 year",
+   "banner_color": "purple"
+  },
+  {
+   "line": "The bread was never a gift. It was a contract.",
+   "keys": [
+    "never",
+    "contract"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "loaf",
+     "env": "hall",
+     "light": "candle",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Tonight, the ledger showed one empty line, waiting for Wren's name.",
+   "keys": [
+    "empty",
+    "Wren"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "hall",
+     "light": "torch",
+     "density": 1.4
+    },
+    {
+     "type": "prop",
+     "prop": "letter",
+     "env": "hall",
+     "light": "candle",
+     "cam": "push"
+    }
+   ],
+   "banner": "1 empty line",
+   "banner_color": "red"
+  },
+  {
+   "line": "If she signed, the light would burn again, and nine travelers would be found.",
+   "keys": [
+    "signed",
+    "nine"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "forest",
+     "light": "moon",
+     "cam": "pull",
+     "time": "night"
+    },
+    {
+     "type": "face",
+     "char": "woman",
+     "emotion": "worry",
+     "gaze": "left",
+     "light": "moon",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "line": "If she refused, the light would die forever.",
+   "keys": [
+    "refused",
+    "die"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "hall",
+     "light": "candle",
+     "cam": "still",
+     "time": "night",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Her pen touched the page.",
+   "keys": [
+    "pen",
+    "page"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "candle",
+     "env": "hall",
+     "light": "candle",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Would you sign?",
+   "keys": [],
+   "shots": [
+    {
+     "type": "choice",
+     "env": "hall",
+     "a": [
+      "SIGN",
+      "Save nine strangers. A villager pays a year."
+     ],
+     "b": [
+      "REFUSE",
+      "Keep your village whole. The light dies."
+     ],
+     "question": "Would you sign?"
+    }
+   ]
+  }
+ ]
+}
