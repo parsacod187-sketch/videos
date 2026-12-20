@@ -11,9 +11,9 @@ REF = {
     # Beat b der Quelle liegt bei t0 + b*period. Jeder Abschnitt: lead = Aufbau (dip/riser) vor dem Treffer, hit = Beat des Drops,
     # after = einmal spielen, loop = reiner Steady-Bereich (OHNE Treffer/Dip) zum Strecken, xb = Ueberblendung in Beats.
     'ref_b': dict(file='ref_b.m4a', period=0.44234, t0=0.3104, filler=(0, 6),
-                  open=dict(lead=(0, 0), hit=0, after=(16, 64), loop=(16, 64), xb=4),
-                  turn=dict(lead=(72, 80), hit=80, after=(80, 104), loop=(84, 104), xb=4),
-                  climax=dict(lead=(104, 120), hit=120, after=(120, 143), loop=(124, 142), xb=4),
+                  open=dict(lead=(0, 0), hit=0, after=(16, 64), loop=(16, 48), xb=4),
+                  turn=dict(lead=(72, 80), hit=80, after=(80, 104), loop=(84, 100), xb=4),
+                  climax=dict(lead=(104, 120), hit=120, after=(120, 143), loop=(124, 140), xb=4),
                   final=dict(lead=(143, 148), hit=148, after=(148, 154), loop=None, xb=2)),
     'ref_a': dict(file='ref_a.m4a', period=0.41966, t0=0.2779, filler=(0, 0),
                   open=dict(lead=(0, 0), hit=0, after=(0, 56), loop=(28, 52), xb=4),
@@ -55,7 +55,7 @@ def arrange(name, ev_beats, total_beats):
             (ra, rb), xb = loop_region; pos = prev_end - xb
             while pos < start and (rb - ra) > xb:
                 add(pos, ra, rb, int(xb * P * SR)); pos += (rb - ra) - xb
-        add(start, la, e['after'][1], int(0.06 * SR) if idx else 0)
+        add(start, la, e['after'][1], int(4 * P * SR) if idx else 0)
         prev_end = start + (e['after'][1] - la); loop_region = (e['loop'], e['xb']) if e['loop'] else None
     # Ausgabe zusammensetzen (Overlap-Add, naechstes Stueck blendet das vorige aus)
     pieces.sort(key=lambda p: p[0])
