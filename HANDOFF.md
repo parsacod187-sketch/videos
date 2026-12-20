@@ -44,3 +44,4 @@
 - Shorts muessen 60-150 s lang sein (Ziel 90-120 s). QC (`system/config.json`) und Task-Prompt wurden angepasst; die ersten 8 Videos (19.+20.12.) waren nur ca. 50 s lang und sind unveraendert online.
 - Neuer Bildstil (Engine2) wird ab sofort fuer alle neuen Videos benutzt: `python3 engine2/gen2.py stories/<slug>.json`, Doku in `engine2/README.md`, Vorlage `stories/vorlage_v2.json`.
 - Musik ist selbst synthetisiert (aehnlich den Referenz-TikToks, aber keine fremde Tonspur).
+- Musik (13:20): Beide Referenz-Tracks wurden mit UVR-MDX-NET-Inst_HQ_3 (audio-separator) in Musik/Stimme getrennt; die Musikbetten liegen als `engine2/music/ref_a.m4a` und `ref_b.m4a`. Story-Feld `music`: `ref_b` (Standard) oder `ref_a`. Puls ca. 0,44 s (B) bzw. 0,42 s (A), Loop beat-genau.

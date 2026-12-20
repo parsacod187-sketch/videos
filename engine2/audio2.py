@@ -5,6 +5,28 @@ from scipy.signal import fftconvolve, butter, sosfilt, resample_poly
 SR = 44100
 ROOTS = {'Bm': 59, 'Dm': 50, 'Am': 57, 'Em': 52, 'F#m': 54, 'Gm': 55, 'Cm': 48, 'Fm': 53}
 HERE = os.path.dirname(os.path.abspath(__file__))
+# Musikbetten aus den Referenz-Videos (Stimme per KI-Trennung entfernt, Erlaubnis des Creators liegt dem Besitzer vor).
+# period/t0 = Puls-Raster in Sekunden; start = fruehester Loop-Start; beats = Loop-Laenge, xf = Ueberblendung in Pulsen.
+REF = {'ref_a': dict(file='ref_a.m4a', period=0.41966, t0=0.2779, start=1.0, beats=118, xf=8),
+       'ref_b': dict(file='ref_b.m4a', period=0.44234, t0=0.3104, start=5.3, beats=120, xf=8)}
+
+
+def ref_bed(name, total, n):
+    import subprocess
+    m = REF[name]; p = os.path.join(HERE, 'music', m['file'])
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', p, '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
+    src = np.frombuffer(raw, np.float32); P = m['period']
+    s0 = m['t0'] + math.ceil((m['start'] - m['t0']) / P) * P
+    Ls = int(round(m['beats'] * P * SR)); Xs = int(round(m['xf'] * P * SR))
+    assert s0 * SR + Ls + Xs < len(src) - 2 * SR, 'Loop zu lang fuer Quelle'
+    out = np.zeros(n + Ls + Xs, np.float32); u = np.linspace(0, 1, Xs); fin = np.sin(0.5 * np.pi * u); fout = np.cos(0.5 * np.pi * u)
+    k = 0; i0 = int(round(s0 * SR))
+    while k * Ls < n:
+        seg = src[i0:i0 + Ls + Xs].copy()
+        if k > 0: seg[:Xs] *= fin
+        seg[-Xs:] *= fout
+        out[k * Ls:k * Ls + len(seg)] += seg; k += 1
+    return out[:n]
 
 
 def build(story, outdir, min_s=60, max_s=150):
@@ -70,10 +92,14 @@ def build(story, outdir, min_s=60, max_s=150):
         y = sosfilt(butter(2, [300, 3500], 'bandpass', fs=SR, output='sos'), rng.standard_normal(Lw)) * np.sin(np.pi * np.clip(xw / 0.6, 0, 1)) ** 2 * 0.10
         i = int((starts[si] - 0.45) * SR)
         if 0 < i and i + Lw < n: whoosh[i:i + Lw] += y
-    music = drone * 0.30 + pad * 0.75 + pulse * 0.60 + tick + shim + whoosh
-    music *= np.minimum(1, tt / 1.2) * np.minimum(1, (total - tt) / 1.4)
+    if story.get('music') in REF: music = ref_bed(story['music'], total, n).astype(np.float64)
+    else: music = drone * 0.30 + pad * 0.75 + pulse * 0.60 + tick + shim + whoosh
+    music *= np.minimum(1, tt / 1.2) * np.minimum(1, (total - tt) / 2.2)
     env = np.abs(voice); env = sosfilt(butter(2, 6, 'lowpass', fs=SR, output='sos'), env); env = np.clip(env / (env.max() + 1e-9) * 3.0, 0, 1)
-    music *= (1 - 0.42 * env); music = music / (np.abs(music).max() + 1e-9) * 0.62
+    music *= (1 - (0.55 if story.get('music') in REF else 0.42) * env); music = music / (np.abs(music).max() + 1e-9) * 0.62
+    if story.get('music') in REF:  # Pegel: Musik ca. 10 dB unter der Stimme, solange gesprochen wird
+        sp = env > 0.5
+        if sp.sum() > SR: music *= 0.33 * np.sqrt((voice_fx[sp] ** 2).mean()) / (np.sqrt((music[sp] ** 2).mean()) + 1e-9) / 0.9
     mix = music * 0.9 + voice_fx; mix = np.tanh(mix * 1.15) / np.tanh(1.15); mix = mix / np.abs(mix).max() * 0.92
     sf.write(os.path.join(outdir, 'mix.wav'), mix.astype(np.float32), SR)
     json.dump(dict(starts=starts, ends=ends, lines=LINES, total=total, beat=BEAT), open(os.path.join(outdir, 'timeline.json'), 'w'))

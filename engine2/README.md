@@ -2,7 +2,7 @@
 
 Beleuchtetes 2,5D im Look der Referenz-Shorts: Kerzen-/Mondlicht mit Licht-Map, Parallax-Kamerafahrten, Staub, Bokeh, Bloom, Filmkorn,
 grosse Wort-fuer-Wort-Untertitel mit farbigen Schluesselwoertern, Titel- und Info-Pills, Entscheidungskarten am Ende.
-Musik wird selbst synthetisiert (Dark Ambient, Puls 0,43 s, Sub-Bass, Pad, Glas-Schimmer). Keine fremde Musik, keine Bild-Downloads, keine Kosten.
+Musik: Standard sind die Musikbetten aus den beiden Referenz-TikToks (Stimme per KI-Trennung entfernt, Dateien in `engine2/music/`, Erlaubnis des Creators liegt dem Besitzer vor). Sie werden auf Puls-Raster geloopt und unter der Stimme abgesenkt. Alternativ gibt es einen selbst synthetisierten Dark-Ambient-Sound. Keine Bild-Downloads, keine Kosten.
 
 ## Aufruf
 ```
@@ -16,7 +16,7 @@ Vorlage: `stories/vorlage_v2.json` (23 Beats, alle Szenentypen).
 
 ## Story-JSON
 Felder wie bisher fuer die Veroeffentlichung: `title` (endet auf `#shorts`), `description`, `tags`, `ig_caption`, `topic`.
-Zusatz: `pill` (Titel oben, erste 5 s), `pill_sub`, `seed`, `music` (Bm Dm Am Em F#m Gm Cm Fm), `voice` (Kokoro, Standard am_michael), `speed` (0.93).
+Zusatz: `pill` (Titel oben, erste 5 s), `pill_sub`, `seed`, `music` (`ref_b` = Pad-Bett aus Referenz B, ruhig-dunkel, Standard fuer Geschichten; `ref_a` = rhythmisches Sound-Design-Bett aus Referenz A, fuer unheimliche/spannende Geschichten; oder synthetisch: Bm Dm Am Em F#m Gm Cm Fm), `voice` (Kokoro, Standard am_michael), `speed` (0.93).
 `beats`: Liste, je Beat ein Satz Sprechertext:
 ```
 {"line": "...", "keys": ["Schluesselwoerter","gelb"], "banner": "40 nights. Never shorter.", "banner_color": "blue|red|amber|green|purple",
