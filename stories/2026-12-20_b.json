@@ -1,0 +1,412 @@
+{
+ "title": "The Silent Week of Hollowmere (1366) #shorts",
+ "description": "A village loses its voice for six days. Then a shepherd boy warns of something worse. Would you stay silent? Comment SILENT or SPEAK.\n\nOriginal fictional story, AI-generated. #shorts #darkhistory #medieval #storytime",
+ "tags": [
+  "shorts",
+  "medieval",
+  "dark history",
+  "story",
+  "moral choice",
+  "animation"
+ ],
+ "ig_caption": "Six days without a single word. Then a boy spoke. 🤫 SILENT or SPEAK? Comment below 👇 #darkhistory #medieval #storytime #moralchoice #animation",
+ "topic": "Village of Hollowmere loses its voice, boy warns of second silence (fictional, moral choice)",
+ "beats": [
+  {
+   "line": "In 1366, the village of Hollowmere woke up without a voice.",
+   "energy": 0,
+   "shots": [
+    {
+     "type": "street",
+     "w": 0.6,
+     "grade": "dawn",
+     "pan": [
+      1200,
+      2000
+     ],
+     "people": [
+      [
+       "woman2",
+       600,
+       2
+      ]
+     ],
+     "mood": "stand",
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    },
+    {
+     "type": "face",
+     "w": 0.4,
+     "char": "woman2",
+     "head": "alt",
+     "mood": "gasp",
+     "grade": "dawn",
+     "bgx": 1500,
+     "scale": 3.4
+    }
+   ]
+  },
+  {
+   "line": "Not one word. Not a cough. Not a cry.",
+   "energy": 1,
+   "shots": [
+    {
+     "type": "crowd",
+     "w": 1,
+     "grade": "day",
+     "mood": "gasp",
+     "head": "alt",
+     "bgx": 1100,
+     "people": [
+      [
+       "man",
+       150,
+       0
+      ],
+      [
+       "woman2",
+       930,
+       0
+      ],
+      [
+       "woman",
+       330,
+       1
+      ],
+      [
+       "man2",
+       760,
+       1
+      ],
+      [
+       "priest",
+       540,
+       2
+      ]
+     ],
+     "banner": [
+      "NOT ONE",
+      "WORD."
+     ]
+    }
+   ]
+  },
+  {
+   "line": "The silence lasted six days.",
+   "energy": 1,
+   "shots": [
+    {
+     "type": "street",
+     "w": 0.5,
+     "grade": "day",
+     "pan": [
+      400,
+      700
+     ],
+     "people": [
+      [
+       "man",
+       250,
+       1
+      ],
+      [
+       "man2",
+       800,
+       1
+      ]
+     ],
+     "mood": "tired",
+     "daycard": "DAY 2",
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    },
+    {
+     "type": "street",
+     "w": 0.5,
+     "grade": "dusk",
+     "pan": [
+      1500,
+      1700
+     ],
+     "people": [
+      [
+       "woman",
+       300,
+       1
+      ],
+      [
+       "priest",
+       800,
+       1
+      ]
+     ],
+     "mood": "tired",
+     "daycard": "DAY 6"
+    }
+   ]
+  },
+  {
+   "line": "People learned to speak with their hands and their eyes.",
+   "energy": 2,
+   "shots": [
+    {
+     "type": "face",
+     "w": 0.5,
+     "char": "man",
+     "head": "calm",
+     "mood": "stand",
+     "grade": "day",
+     "bgx": 600,
+     "scale": 3.6
+    },
+    {
+     "type": "face",
+     "w": 0.5,
+     "char": "woman",
+     "head": "alt",
+     "mood": "stand",
+     "grade": "day",
+     "bgx": 800,
+     "scale": 3.6
+    }
+   ]
+  },
+  {
+   "line": "Strangely, nobody argued. Nobody lied.",
+   "energy": 1,
+   "shots": [
+    {
+     "type": "crowd",
+     "w": 1,
+     "grade": "day",
+     "mood": "stand",
+     "bgx": 1700,
+     "people": [
+      [
+       "man",
+       150,
+       0
+      ],
+      [
+       "woman2",
+       930,
+       0
+      ],
+      [
+       "woman",
+       330,
+       1
+      ],
+      [
+       "man2",
+       760,
+       1
+      ],
+      [
+       "priest",
+       540,
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "line": "On the seventh morning, a young shepherd boy found his voice.",
+   "energy": 2,
+   "shots": [
+    {
+     "type": "face",
+     "w": 1,
+     "char": "man2",
+     "head": "alt",
+     "mood": "gasp",
+     "grade": "dawn",
+     "bg": "street",
+     "bgx": 2000,
+     "scale": 3.5
+    }
+   ]
+  },
+  {
+   "line": "He warned that a second silence was coming, and it would swallow every name.",
+   "energy": 3,
+   "shots": [
+    {
+     "type": "march",
+     "w": 0.5,
+     "weapon": "none",
+     "banner": [
+      "A SECOND",
+      "SILENCE"
+     ]
+    },
+    {
+     "type": "council",
+     "w": 0.5,
+     "grade": "dusk",
+     "mood": "gasp",
+     "elders": [
+      [
+       "priest",
+       230,
+       940,
+       "alt",
+       0
+      ],
+      [
+       "man2",
+       540,
+       900,
+       "alt",
+       1
+      ],
+      [
+       "woman",
+       850,
+       900,
+       "alt",
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "line": "To stop it, the village must stay silent for one more year.",
+   "energy": 3,
+   "shots": [
+    {
+     "type": "council",
+     "w": 0.5,
+     "grade": "night",
+     "mood": "stand",
+     "elders": [
+      [
+       "priest2",
+       230,
+       940,
+       "calm",
+       0
+      ],
+      [
+       "woman2",
+       540,
+       900,
+       "calm",
+       1
+      ],
+      [
+       "man",
+       850,
+       900,
+       "calm",
+       2
+      ]
+     ],
+     "banner": [
+      "ONE MORE",
+      "YEAR"
+     ],
+     "banner_col": [
+      1,
+      0.85,
+      0.2
+     ]
+    },
+    {
+     "type": "face",
+     "w": 0.5,
+     "char": "priest2",
+     "head": "calm",
+     "mood": "preach",
+     "grade": "night",
+     "bgx": 1300,
+     "scale": 3.4
+    }
+   ]
+  },
+  {
+   "line": "No songs, no prayers, no goodbyes.",
+   "energy": 2,
+   "shots": [
+    {
+     "type": "crowd",
+     "w": 1,
+     "grade": "night",
+     "mood": "tired",
+     "bgx": 2200,
+     "people": [
+      [
+       "man",
+       150,
+       0
+      ],
+      [
+       "woman2",
+       930,
+       0
+      ],
+      [
+       "woman",
+       330,
+       1
+      ],
+      [
+       "man2",
+       760,
+       1
+      ],
+      [
+       "priest",
+       540,
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Or speak now, and trust the boy was only dreaming.",
+   "energy": 2,
+   "shots": [
+    {
+     "type": "face",
+     "w": 1,
+     "char": "woman",
+     "mood": "tired",
+     "fx": "tear",
+     "grade": "night",
+     "bgx": 1800,
+     "scale": 3.6
+    }
+   ]
+  },
+  {
+   "line": "Would you stay silent, or speak? Comment silent, or speak.",
+   "energy": 1,
+   "shots": [
+    {
+     "type": "choice",
+     "w": 1,
+     "a": [
+      "SILENT",
+      "one more year"
+     ],
+     "b": [
+      "SPEAK",
+      "trust the dream"
+     ],
+     "question": "SILENT OR SPEAK?",
+     "qsize": 112,
+     "char": "woman2"
+    }
+   ]
+  }
+ ]
+}

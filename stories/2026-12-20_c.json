@@ -1,0 +1,412 @@
+{
+ "title": "The Sealed Letter of Thornwick (1388) #shorts",
+ "description": "A dying elder leaves a sealed letter that names the village thief. The priest has already read it. Would you open it? Comment OPEN or BURN.\n\nOriginal fictional story, AI-generated. #shorts #darkhistory #medieval #storytime",
+ "tags": [
+  "shorts",
+  "medieval",
+  "dark history",
+  "story",
+  "moral choice",
+  "animation"
+ ],
+ "ig_caption": "The letter named the thief. And the reason. 📜 OPEN or BURN? Comment below 👇 #darkhistory #medieval #storytime #moralchoice #animation",
+ "topic": "Sealed letter of Thornwick names grain thief, a starving child (fictional, moral choice)",
+ "beats": [
+  {
+   "line": "In the winter of 1388, the dying elder of Thornwick left a sealed letter.",
+   "energy": 0,
+   "shots": [
+    {
+     "type": "council",
+     "w": 0.6,
+     "grade": "night",
+     "mood": "stand",
+     "elders": [
+      [
+       "priest",
+       230,
+       940,
+       "calm",
+       0
+      ],
+      [
+       "man2",
+       540,
+       900,
+       "calm",
+       1
+      ],
+      [
+       "woman",
+       850,
+       900,
+       "calm",
+       2
+      ]
+     ]
+    },
+    {
+     "type": "face",
+     "w": 0.4,
+     "char": "priest",
+     "head": "calm",
+     "mood": "stand",
+     "grade": "night",
+     "bgx": 1500,
+     "scale": 3.4
+    }
+   ]
+  },
+  {
+   "line": "It must be opened in spring, he said, and not a day before.",
+   "energy": 1,
+   "shots": [
+    {
+     "type": "street",
+     "w": 1,
+     "grade": "dusk",
+     "pan": [
+      600,
+      1500
+     ],
+     "people": [
+      [
+       "man",
+       500,
+       1
+      ],
+      [
+       "woman2",
+       800,
+       2
+      ]
+     ],
+     "mood": "stand",
+     "banner": [
+      "OPEN IN",
+      "SPRING"
+     ],
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Then the grain store was found half empty.",
+   "energy": 2,
+   "shots": [
+    {
+     "type": "crowd",
+     "w": 1,
+     "grade": "day",
+     "mood": "gasp",
+     "head": "alt",
+     "bgx": 1900,
+     "people": [
+      [
+       "man",
+       150,
+       0
+      ],
+      [
+       "woman2",
+       930,
+       0
+      ],
+      [
+       "woman",
+       330,
+       1
+      ],
+      [
+       "man2",
+       760,
+       1
+      ],
+      [
+       "priest",
+       540,
+       2
+      ]
+     ],
+     "banner": [
+      "GRAIN",
+      "GONE."
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Hunger spread. Neighbors began to watch each other.",
+   "energy": 2,
+   "shots": [
+    {
+     "type": "street",
+     "w": 0.5,
+     "grade": "dusk",
+     "pan": [
+      1000,
+      1200
+     ],
+     "people": [
+      [
+       "man2",
+       250,
+       1
+      ],
+      [
+       "woman",
+       800,
+       1
+      ]
+     ],
+     "mood": "ears",
+     "daycard": "DAY 20",
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    },
+    {
+     "type": "face",
+     "w": 0.5,
+     "char": "man2",
+     "head": "alt",
+     "mood": "stand",
+     "fx": "sweat",
+     "grade": "dusk",
+     "bgx": 1300,
+     "scale": 3.6
+    }
+   ]
+  },
+  {
+   "line": "Someone whispered that the letter named the thief.",
+   "energy": 2,
+   "shots": [
+    {
+     "type": "crowd",
+     "w": 1,
+     "grade": "night",
+     "mood": "ears",
+     "head": "alt",
+     "bgx": 700,
+     "people": [
+      [
+       "man",
+       150,
+       0
+      ],
+      [
+       "woman2",
+       930,
+       0
+      ],
+      [
+       "woman",
+       330,
+       1
+      ],
+      [
+       "man2",
+       760,
+       1
+      ],
+      [
+       "priest",
+       540,
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "line": "A crowd gathered at the elder's door, carrying torches.",
+   "energy": 3,
+   "shots": [
+    {
+     "type": "march",
+     "w": 0.6,
+     "weapon": "none",
+     "banner": [
+      "OPEN THE",
+      "LETTER!"
+     ]
+    },
+    {
+     "type": "face",
+     "w": 0.4,
+     "char": "woman",
+     "head": "alt",
+     "mood": "preach",
+     "grade": "night",
+     "bgx": 1000,
+     "scale": 3.4
+    }
+   ]
+  },
+  {
+   "line": "The village priest held the letter, and his hands were shaking.",
+   "energy": 3,
+   "shots": [
+    {
+     "type": "face",
+     "w": 1,
+     "char": "priest2",
+     "head": "alt",
+     "mood": "tired",
+     "fx": "sweat",
+     "grade": "night",
+     "bgx": 2000,
+     "scale": 3.6
+    }
+   ]
+  },
+  {
+   "line": "He had already read it, weeks ago, in secret.",
+   "energy": 3,
+   "shots": [
+    {
+     "type": "council",
+     "w": 1,
+     "grade": "night",
+     "mood": "gasp",
+     "elders": [
+      [
+       "priest2",
+       230,
+       940,
+       "alt",
+       0
+      ],
+      [
+       "man",
+       540,
+       900,
+       "alt",
+       1
+      ],
+      [
+       "woman2",
+       850,
+       900,
+       "alt",
+       2
+      ]
+     ],
+     "banner": [
+      "HE ALREADY",
+      "KNEW"
+     ],
+     "banner_col": [
+      1,
+      0.85,
+      0.2
+     ]
+    }
+   ]
+  },
+  {
+   "line": "It named the thief, but it also named why. A child had been starving.",
+   "energy": 2,
+   "shots": [
+    {
+     "type": "face",
+     "w": 0.5,
+     "char": "woman2",
+     "mood": "tired",
+     "fx": "tear",
+     "grade": "night",
+     "bgx": 1700,
+     "scale": 3.6
+    },
+    {
+     "type": "crowd",
+     "w": 0.5,
+     "grade": "dawn",
+     "mood": "tired",
+     "bgx": 1500,
+     "people": [
+      [
+       "man",
+       150,
+       0
+      ],
+      [
+       "woman2",
+       930,
+       0
+      ],
+      [
+       "woman",
+       330,
+       1
+      ],
+      [
+       "man2",
+       760,
+       1
+      ],
+      [
+       "priest",
+       540,
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Read it aloud, and a family is cast out in the snow.",
+   "energy": 2,
+   "shots": [
+    {
+     "type": "flood",
+     "w": 1,
+     "grade": "night",
+     "water": [
+      1900,
+      1900
+     ],
+     "mood": "tired",
+     "people": [
+      [
+       "man",
+       200,
+       1
+      ],
+      [
+       "woman",
+       820,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Would you open the letter, or burn it? Comment open, or burn.",
+   "energy": 1,
+   "shots": [
+    {
+     "type": "choice",
+     "w": 1,
+     "a": [
+      "OPEN",
+      "name the thief"
+     ],
+     "b": [
+      "BURN",
+      "protect the child"
+     ],
+     "question": "OPEN OR BURN?",
+     "qsize": 112,
+     "char": "priest"
+    }
+   ]
+  }
+ ]
+}

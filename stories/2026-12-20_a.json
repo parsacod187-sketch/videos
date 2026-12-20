@@ -1,0 +1,433 @@
+{
+ "title": "The Candle That Drank Years (1391) #shorts",
+ "description": "A candle in a chapel never burns down. But every morning, a villager wakes a year older. Would you snuff it out? Comment SNUFF or BURN.\n\nOriginal fictional story, AI-generated. #shorts #darkhistory #medieval #storytime",
+ "tags": [
+  "shorts",
+  "medieval",
+  "dark history",
+  "story",
+  "moral choice",
+  "animation"
+ ],
+ "ig_caption": "The candle never burned down. But someone paid for every night. \ud83d\udd6f\ufe0f SNUFF or BURN? Comment below \ud83d\udc47 #darkhistory #medieval #storytime #moralchoice #animation",
+ "topic": "Chapel candle of Harrowdeen drinks years from villagers, heals the sick (fictional, moral choice)",
+ "beats": [
+  {
+   "line": "In 1391, a candle appeared in the chapel of Harrowdeen.",
+   "energy": 0,
+   "shots": [
+    {
+     "type": "street",
+     "w": 0.6,
+     "grade": "night",
+     "moon": true,
+     "pan": [
+      200,
+      1400
+     ],
+     "people": [
+      [
+       "priest2",
+       700,
+       2
+      ]
+     ],
+     "mood": "march",
+     "zoom": [
+      1.0,
+      1.05
+     ]
+    },
+    {
+     "type": "face",
+     "w": 0.4,
+     "char": "priest2",
+     "head": "calm",
+     "mood": "stand",
+     "bg": "belfry",
+     "grade": "night",
+     "scale": 3.3
+    }
+   ]
+  },
+  {
+   "line": "It burned for forty nights and never grew shorter.",
+   "energy": 1,
+   "shots": [
+    {
+     "type": "crowd",
+     "w": 1,
+     "grade": "night",
+     "mood": "gasp",
+     "head": "alt",
+     "bgx": 1800,
+     "people": [
+      [
+       "man",
+       150,
+       0
+      ],
+      [
+       "woman2",
+       930,
+       0
+      ],
+      [
+       "woman",
+       330,
+       1
+      ],
+      [
+       "man2",
+       760,
+       1
+      ],
+      [
+       "priest",
+       540,
+       2
+      ]
+     ],
+     "banner": [
+      "40 NIGHTS.",
+      "NEVER SHORTER."
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Pilgrims came from three valleys to see the miracle.",
+   "energy": 2,
+   "shots": [
+    {
+     "type": "walk",
+     "w": 0.5,
+     "grade": "dawn",
+     "people": [
+      [
+       "man",
+       100,
+       1
+      ],
+      [
+       "woman",
+       350,
+       1
+      ],
+      [
+       "man2",
+       150,
+       2
+      ]
+     ]
+    },
+    {
+     "type": "crowd",
+     "w": 0.5,
+     "grade": "day",
+     "mood": "dance",
+     "head": "alt",
+     "bgx": 1400,
+     "people": [
+      [
+       "man",
+       150,
+       0
+      ],
+      [
+       "woman2",
+       930,
+       0
+      ],
+      [
+       "woman",
+       330,
+       1
+      ],
+      [
+       "man2",
+       760,
+       1
+      ],
+      [
+       "priest",
+       540,
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "line": "But the old priest noticed something strange.",
+   "energy": 2,
+   "shots": [
+    {
+     "type": "face",
+     "w": 1,
+     "char": "priest",
+     "head": "alt",
+     "mood": "stand",
+     "grade": "dusk",
+     "bgx": 1200,
+     "scale": 3.5
+    }
+   ]
+  },
+  {
+   "line": "Each morning, one villager woke up looking a year older.",
+   "energy": 2,
+   "shots": [
+    {
+     "type": "face",
+     "w": 0.5,
+     "char": "woman2",
+     "mood": "tired",
+     "fx": "tear",
+     "grade": "dawn",
+     "bgx": 1900,
+     "scale": 3.6
+    },
+    {
+     "type": "street",
+     "w": 0.5,
+     "grade": "dawn",
+     "pan": [
+      900,
+      1100
+     ],
+     "people": [
+      [
+       "man",
+       300,
+       1
+      ],
+      [
+       "woman",
+       800,
+       1
+      ]
+     ],
+     "mood": "ears",
+     "daycard": "DAY 41",
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    }
+   ]
+  },
+  {
+   "line": "The candle was drinking their years.",
+   "energy": 3,
+   "shots": [
+    {
+     "type": "bell_close",
+     "w": 0.5,
+     "banner": [
+      "IT DRINKS",
+      "THEIR YEARS"
+     ],
+     "banner_col": [
+      1,
+      0.85,
+      0.2
+     ]
+    },
+    {
+     "type": "face",
+     "w": 0.5,
+     "char": "man2",
+     "head": "alt",
+     "mood": "gasp",
+     "fx": "sweat",
+     "grade": "night",
+     "bgx": 2100,
+     "scale": 3.5
+    }
+   ]
+  },
+  {
+   "line": "The pilgrims begged them to keep it burning. It healed the sick, they said.",
+   "energy": 2,
+   "shots": [
+    {
+     "type": "crowd",
+     "w": 1,
+     "grade": "dusk",
+     "mood": "preach",
+     "bgx": 2300,
+     "people": [
+      [
+       "man",
+       150,
+       0
+      ],
+      [
+       "woman2",
+       930,
+       0
+      ],
+      [
+       "woman",
+       330,
+       1
+      ],
+      [
+       "man2",
+       760,
+       1
+      ],
+      [
+       "priest",
+       540,
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "line": "The elders argued all night long.",
+   "energy": 2,
+   "shots": [
+    {
+     "type": "council",
+     "w": 1,
+     "grade": "night",
+     "mood": "gasp",
+     "elders": [
+      [
+       "priest",
+       230,
+       940,
+       "alt",
+       0
+      ],
+      [
+       "man2",
+       540,
+       900,
+       "calm",
+       1
+      ],
+      [
+       "woman",
+       850,
+       900,
+       "alt",
+       2
+      ]
+     ],
+     "banner": [
+      "KEEP IT",
+      "OR END IT"
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Then the baker's daughter blew gently on the flame.",
+   "energy": 3,
+   "shots": [
+    {
+     "type": "face",
+     "w": 0.5,
+     "char": "woman",
+     "mood": "stand",
+     "head": "calm",
+     "grade": "night",
+     "bg": "belfry",
+     "scale": 3.4
+    },
+    {
+     "type": "belfry",
+     "w": 0.5
+    }
+   ]
+  },
+  {
+   "line": "It did not go out. It only turned blue, and every sick bed in the valley fell silent.",
+   "energy": 3,
+   "shots": [
+    {
+     "type": "flood",
+     "w": 0.5,
+     "grade": "night",
+     "water": [
+      1900,
+      1900
+     ],
+     "mood": "tired",
+     "people": [
+      [
+       "man",
+       200,
+       1
+      ],
+      [
+       "woman",
+       820,
+       1
+      ]
+     ]
+    },
+    {
+     "type": "crowd",
+     "w": 0.5,
+     "grade": "night",
+     "mood": "tired",
+     "bgx": 1000,
+     "people": [
+      [
+       "man",
+       150,
+       0
+      ],
+      [
+       "woman2",
+       930,
+       0
+      ],
+      [
+       "woman",
+       330,
+       1
+      ],
+      [
+       "man2",
+       760,
+       1
+      ],
+      [
+       "priest",
+       540,
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Would you snuff it out, or let it burn? Comment snuff, or burn.",
+   "energy": 1,
+   "shots": [
+    {
+     "type": "choice",
+     "w": 1,
+     "a": [
+      "SNUFF",
+      "end the candle"
+     ],
+     "b": [
+      "BURN",
+      "keep the cure"
+     ],
+     "question": "SNUFF OR BURN?",
+     "qsize": 112,
+     "char": "priest"
+    }
+   ]
+  }
+ ]
+}
