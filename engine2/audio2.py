@@ -8,18 +8,19 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 # Musikbetten aus den Referenz-Videos (Stimme per KI-Trennung entfernt, Erlaubnis des Creators liegt dem Besitzer vor).
 # period/t0 = Puls-Raster in Sekunden; start = fruehester Loop-Start; beats = Loop-Laenge, xf = Ueberblendung in Pulsen.
 REF = {
-    # Beat b der Quelle liegt bei t0 + b*period. Jeder Abschnitt: lead = Aufbau (dip/riser) vor dem Treffer, hit = Beat des Drops,
-    # after = einmal spielen, loop = reiner Steady-Bereich (OHNE Treffer/Dip) zum Strecken, xb = Ueberblendung in Beats.
-    'ref_b': dict(file='ref_b.m4a', period=0.44234, t0=0.3104, filler=(0, 6),
-                  open=dict(lead=(0, 0), hit=0, after=(16, 64), loop=(16, 48), xb=4),
-                  turn=dict(lead=(72, 80), hit=80, after=(80, 104), loop=(84, 100), xb=4),
-                  climax=dict(lead=(104, 120), hit=120, after=(120, 143), loop=(124, 140), xb=4),
-                  final=dict(lead=(143, 148), hit=148, after=(148, 154), loop=None, xb=2)),
+    # Beat b der Quelle liegt bei t0 + b*period. KEINE Aufbau-Luecken aus der Quelle (klingen wie ein Abbruch):
+    # Die Musik laeuft immer durch; Riser und Einschlag werden synthetisch darueber gelegt (vlead = Beats des Risers).
+    # after = einmal spielen, loop = reiner Steady-Bereich in Vielfachen des Zyklus (B: 16 Beats, A: 8), xb = Ueberblendung in Beats.
+    'ref_b': dict(file='ref_b.m4a', period=0.44234, t0=0.3104, filler=(0, 0),
+                  open=dict(lead=(0, 0), vlead=0, hit=0, after=(16, 64), loop=(16, 48), xb=4),
+                  turn=dict(lead=(84, 84), vlead=4, hit=84, after=(84, 104), loop=(84, 100), xb=4),
+                  climax=dict(lead=(124, 124), vlead=8, hit=124, after=(124, 143), loop=(124, 140), xb=4),
+                  final=dict(lead=(148, 148), vlead=2, hit=148, after=(148, 154), loop=None, xb=2)),
     'ref_a': dict(file='ref_a.m4a', period=0.41966, t0=0.2779, filler=(0, 0),
-                  open=dict(lead=(0, 0), hit=0, after=(0, 56), loop=(28, 52), xb=4),
-                  turn=dict(lead=(56, 64), hit=64, after=(64, 126), loop=(72, 120), xb=4),
-                  climax=dict(lead=(127, 146), hit=146, after=(146, 159), loop=(150, 158), xb=2),
-                  final=dict(lead=(152, 159), hit=159, after=(159, 163), loop=None, xb=2)),
+                  open=dict(lead=(0, 0), vlead=0, hit=0, after=(0, 56), loop=(28, 52), xb=4),
+                  turn=dict(lead=(72, 72), vlead=4, hit=72, after=(72, 120), loop=(72, 120), xb=4),
+                  climax=dict(lead=(150, 150), vlead=8, hit=150, after=(150, 158), loop=(150, 158), xb=2),
+                  final=dict(lead=(159, 159), vlead=2, hit=159, after=(159, 163), loop=None, xb=2)),
 }
 PRE = 0.03  # Vorlauf in s vor jedem Schnitt (Klickschutz)
 
@@ -76,7 +77,7 @@ def arrange(name, ev_beats, total_beats):
         for q in range(int(ob), int(ob) + (b - a)):
             if q < len(energy) and a + (q - int(ob)) < len(rms_b): energy[q] = rms_b[a + (q - int(ob))]
     energy = np.clip((energy - 0.03) / 0.16, 0, 1)
-    hits = [(ev_beats[k], k, m[k]['lead'][1] - m[k]['lead'][0]) for k in names if m[k]['lead'][1] > m[k]['lead'][0]]
+    hits = [(ev_beats[k], k, m[k]['vlead']) for k in names if m[k]['vlead'] > 0]
     return out, energy, hits
 
 
@@ -148,6 +149,22 @@ def build(story, outdir, min_s=60, max_s=150):
         ev['final'] = max(nb(fin_i), last + 8)
         arr, energy, hits = arrange(bed, ev, int(total / P) + 2)
         music = np.zeros(n); m_ = arr[:n]; music[:len(m_)] = m_
+        voice_end = max(e_ for e_, a_ in zip(ends, auds) if a_ is not None) if any(a_ is not None for a_ in auds) else 0
+        sfx = np.zeros(n); rr = np.random.default_rng(11)
+        for hb, nm, ld in [(b_, nm_, ld_) for b_, nm_, ld_ in hits]:
+            T0 = hb * P; Lr = ld * P; i0 = int(T0 * SR)
+            if Lr > 0.2:   # Riser: Rauschen mit steigendem Hochpass und Lautstaerke
+                nn = int(Lr * SR); u = np.linspace(0, 1, nn); ns = rr.standard_normal(nn)
+                bl = np.zeros(nn); step = SR // 50
+                for q in range(0, nn, step):
+                    fc = 300 + 7000 * (q / nn) ** 2; seg = ns[q:q + step + 400]
+                    bl[q:q + step] = sosfilt(butter(2, fc, 'highpass', fs=SR, output='sos'), seg)[:min(step, nn - q)]
+                sfx[max(0, i0 - nn):i0] += bl[:min(nn, i0)][-min(nn, i0):] * (u[-min(nn, i0):] ** 2.2) * 0.9
+            L2 = int(1.4 * SR); x2 = np.arange(L2) / SR   # Einschlag: Sub-Boom + Rauschstoss
+            boom = np.sin(2 * np.pi * (46 * x2 + 40 * (1 - np.exp(-9 * x2)) / 9)) * np.exp(-x2 * 3.2)
+            nz = sosfilt(butter(2, 2500, 'highpass', fs=SR, output='sos'), rr.standard_normal(L2)) * np.exp(-x2 * 7)
+            e = min(L2, n - i0)
+            if e > 0: sfx[i0:i0 + e] += (boom * 1.4 + nz * 0.5)[:e]
         fx = dict(P=P, hits=[[b_ * P, nm, ld * P] for b_, nm, ld in hits], energy=[float(v) for v in energy])
     else:
         R = ROOTS.get(bed, 59); mid = lambda m: 440 * 2 ** ((m - 69) / 12); BEAT = 0.43
@@ -172,10 +189,13 @@ def build(story, outdir, min_s=60, max_s=150):
         music = drone * 0.30 + pad * 0.75 + pulse * 0.60
     music *= np.minimum(1, tt / 0.3) * np.minimum(1, (total - tt) / (1.0 if grid else 2.2))
     duck = 0.40 if grid else 0.42
+    if grid and voice_end > 0:   # nach dem gesprochenen Hook-Satz wird die Musik deutlich lauter
+        u = np.clip((tt - voice_end) / 1.2, 0, 1); lift = 0.5 + 0.5 * (u * u * (3 - 2 * u)); music *= lift
     music *= (1 - duck * env); music = music / (np.abs(music).max() + 1e-9) * 0.62
     if grid:  # Musik ca. 6 dB unter der Stimme (vorher 10 dB), solange gesprochen wird
         sp = env > 0.5
         if sp.sum() > SR: music *= 0.50 * np.sqrt((voice_fx[sp] ** 2).mean()) / (np.sqrt((music[sp] ** 2).mean()) + 1e-9)
+    if grid: music = music + sfx * 0.55 * np.minimum(1, (total - tt) / 0.5)
     mix = music * (1.0 if grid else 0.9) + voice_fx; mix = np.tanh(mix * 1.15) / np.tanh(1.15); mix = mix / np.abs(mix).max() * 0.92
     sf.write(os.path.join(outdir, 'mix.wav'), mix.astype(np.float32), SR)
     json.dump(dict(starts=starts, ends=ends, lines=LINES, total=total, beat=P, cuts=cuts, fx=fx), open(os.path.join(outdir, 'timeline.json'), 'w'))
