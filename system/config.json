@@ -6,7 +6,7 @@
     "note": "Nichts Kostenpflichtiges ohne ausdrueckliche Freigabe. 0 = kein neuer Bildeinkauf."
   },
   "qc": {
-    "shorts": {"width": 1080, "height": 1920, "min_s": 15, "max_s": 180},
+    "shorts": {"width": 1080, "height": 1920, "min_s": 60, "max_s": 150},
     "long": {"width": 1920, "height": 1080, "min_s": 600, "max_s": 1500},
     "max_black_s": 0.8,
     "min_mean_volume_db": -45

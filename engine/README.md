@@ -1,6 +1,6 @@
 # Video-Generator
 
-`python engine/gen.py stories/<name>.json` erzeugt `out/<name>.mp4` (1080x1920, ca. 45-60 s). Dauer: ca. 8 Minuten auf 2 Kernen.
+`python engine/gen.py stories/<name>.json` erzeugt `out/<name>.mp4` (1080x1920, 60-150 s, Ziel ca. 90-120 s = ca. 20-26 beats). Dauer: ca. 15-25 Minuten auf 2 Kernen.
 Muster: `stories/marrow_stranger.json`. Vorschau aller Szenen: `python engine/gen.py __preview__ out/<name>_work`.
 
 Aufbau: `beats` = je ein Satz Sprechertext (`line`), `energy` 0-3 (Musikdichte), `shots` mit `type`, `w` (Gewicht der Dauer), optional `banner` (Liste mit 1-2 Zeilen), `banner_col`.
