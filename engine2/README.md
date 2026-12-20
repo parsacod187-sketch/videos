@@ -56,3 +56,9 @@ Vorlage: `stories/vorlage_v3.json` (24 Beats). Aufbau in 4 Akten, mit `turn` und
 4. `climax` = Hoehepunkt (groesste Zuspitzung, Frist/Preis/letzte Leerstelle), danach 2-3 Beats Dilemma, dann choice.
 Keine Beats, die nur Fakten aufzaehlen: jeder Satz muss neue Information oder mehr Druck bringen.
 Musik: Drops liegen automatisch auf turn und climax; Loops spielen nur gleichmaessige Stellen (keine Treffer/Luecken), damit nichts "neu anfaengt".
+
+## Musik-Modus "linear" (Standard seit 2026-12-20, ersetzt Loops)
+Loops klangen an den Naehten falsch. Jetzt laeuft das Musikbett EINMAL durch (ref_b ab Quell-Beat 16, ca. 63 s Video), die Story wird auf die Treffer gelegt:
+Beat `turn` beginnt exakt beim ersten Treffer (28,3 s), `climax` beim zweiten (46,0 s), die choice-Karte beim Schluss-Treffer (58,4 s), danach Nachhall statt abruptem Ende.
+Daher: ca. 15-16 Beats, Saetze kurz (max. ca. 10 Woerter). gen2.py rechnet die Beat-Laengen selbst aus und meldet "ZU VIEL TEXT", wenn ein Abschnitt nicht passt.
+Vorgabe: Beat 0 Hook (gesprochen), 1-5 Aufbau (5 Beats), turn = Beat 6, 6-10 Enthuellung (5 Beats), climax = Beat 11, 11-13 Dilemma (3 Beats), Beat 14 = choice. Genau diese Struktur beibehalten (turn=6, climax=11, 15 Beats), siehe stories/vorlage_v3.json. Nur ref_b ist darauf eingestellt (ref_a: LIN-Tabelle in audio2.py, noch ungetestet).

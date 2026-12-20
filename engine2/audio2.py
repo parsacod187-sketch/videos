@@ -22,6 +22,10 @@ REF = {
                   climax=dict(lead=(150, 150), vlead=8, hit=150, after=(150, 158), loop=(150, 158), xb=2),
                   final=dict(lead=(159, 159), vlead=2, hit=159, after=(159, 163), loop=None, xb=2)),
 }
+# Linearer Modus (Standard): die Quelle laeuft EINMAL von src0 an ohne Schnitte/Loops durch, die Story wird auf ihre Treffer gelegt.
+# events: Quell-Beat des Treffers, vlead = Beats Aufbau davor (nur fuer Bildeffekte).
+LIN = {'ref_b': dict(src0=16, events={'turn': (80, 8), 'climax': (120, 12), 'final': (148, 5)}, end=154),
+       'ref_a': dict(src0=0, events={'turn': (64, 8), 'climax': (146, 18), 'final': (159, 7)}, end=163)}
 PRE = 0.03  # Vorlauf in s vor jedem Schnitt (Klickschutz)
 
 
@@ -117,11 +121,30 @@ def build(story, outdir, min_s=60, max_s=150):
             slot = max(2, math.ceil(d / (2 * P))) * 2 * P if grid else d + 0.3
             auds.append(None); reads.append(max(1.2, 0.33 * nwords))
         slots.append(slot)
+    linear = grid and story.get('linear', True)
+    if linear:
+        L = LIN[bed]; turn_i = int(story['turn']); clim_i = int(story['climax']); fin_i = nB - 1
+        tb = {k_: v[0] - L['src0'] for k_, v in L['events'].items()}   # Ausgabe-Beats der Treffer
+        def need(i):
+            if i in voiced: return math.ceil((reads[i] + 0.7) / P)
+            return math.ceil(max(2.2, 0.28 * len(LINES[i].split()) + 0.8) / P)
+        bounds = [(0, 3, turn_i, tb['turn']), (turn_i, tb['turn'], clim_i, tb['climax']), (clim_i, tb['climax'], fin_i, tb['final'])]
+        slots_b = [0] * nB; first_start = 3
+        for a_i, a_b, b_i, b_b in bounds:
+            idx = list(range(a_i, b_i)); G = b_b - (a_b if a_i else first_start)
+            m_ = [need(i) for i in idx]
+            if sum(m_) > G: raise SystemExit(f'ZU VIEL TEXT zwischen Beat {a_i} und {b_i}: braucht {sum(m_) * P:.1f}s, Platz {G * P:.1f}s. Saetze kuerzen oder Beats streichen.')
+            extra = G - sum(m_); j = 0
+            while extra > 0:
+                m_[j % len(m_)] += 1; extra -= 1; j += 1
+            for i, v in zip(idx, m_): slots_b[i] = v
+        slots_b[fin_i] = 4
+        slots = [v * P for v in slots_b]
     t = (3 * P) if grid else 1.2; starts = []; ends = []
     for i in range(len(auds)):
         starts.append(t); ends.append(t + reads[i]); t += slots[i]
     last_choice = beats[-1]['shots'][0].get('type') == 'choice'
-    total = ends[-1] + (3.6 if last_choice else 1.2)
+    total = (starts[-1] + 5.0) if linear else ends[-1] + (3.6 if last_choice else 1.2)
     if not (min_s <= total <= max_s):
         raise SystemExit(f'LAENGE {total:.0f}s ausserhalb {min_s}-{max_s}s: ' + ('Beats ergaenzen (je ca. 4,5 s)' if total < min_s else 'Beats kuerzen'))
     n = int(total * SR); tt = np.arange(n) / SR
@@ -147,11 +170,20 @@ def build(story, outdir, min_s=60, max_s=150):
         for k_, b_, gap in (('turn', nb(min(turn, nB - 1)), 8), ('climax', nb(min(climax, nB - 1)), 14)):
             if b_ >= last + gap: ev[k_] = b_; last = b_
         ev['final'] = max(nb(fin_i), last + 8)
-        arr, energy, hits = arrange(bed, ev, int(total / P) + 2)
+        if linear:
+            m = REF[bed]; src = load_ref(bed); t0 = m['t0']; nbt = int(total / P) + 2
+            a0 = int(round((t0 + L['src0'] * P) * SR)); arr = np.zeros(n + SR, np.float32); chunk = src[a0:a0 + len(arr)]; arr[:len(chunk)] = chunk
+            rb = np.array([np.sqrt((arr[int(b * P * SR):int((b + 1) * P * SR)] ** 2).mean() + 1e-12) for b in range(nbt)])
+            energy = np.clip((rb - 0.03) / 0.16, 0, 1); hits = [(tb[k_], k_, L['events'][k_][1]) for k_ in ('turn', 'climax', 'final')]
+            fin_s = int(tb['final'] * P * SR)   # Nachhall nach dem Schluss-Treffer statt abruptem Ende
+            tail = np.zeros(n - fin_s, np.float32); seg_ = arr[fin_s:fin_s + int(2.5 * SR)]; tail[:len(seg_)] = seg_[:len(tail)]
+            arr[fin_s:n] = reverb(tail, 3.5, 0.65, 120)[:n - fin_s]
+        else:
+            arr, energy, hits = arrange(bed, ev, int(total / P) + 2)
         music = np.zeros(n); m_ = arr[:n]; music[:len(m_)] = m_
         voice_end = max(e_ for e_, a_ in zip(ends, auds) if a_ is not None) if any(a_ is not None for a_ in auds) else 0
         sfx = np.zeros(n); rr = np.random.default_rng(11)
-        for hb, nm, ld in [(b_, nm_, ld_) for b_, nm_, ld_ in hits]:
+        for hb, nm, ld in ([] if linear else [(b_, nm_, ld_) for b_, nm_, ld_ in hits]):
             T0 = hb * P; Lr = ld * P; i0 = int(T0 * SR)
             if Lr > 0.2:   # Riser: Rauschen mit steigendem Hochpass und Lautstaerke
                 nn = int(Lr * SR); u = np.linspace(0, 1, nn); ns = rr.standard_normal(nn)
@@ -187,7 +219,7 @@ def build(story, outdir, min_s=60, max_s=150):
             i = int(b * BEAT * SR)
             if i + L < n: pulse[i:i + L] += thump * (0.55 if b % 4 == 0 else 0.22)
         music = drone * 0.30 + pad * 0.75 + pulse * 0.60
-    music *= np.minimum(1, tt / 0.3) * np.minimum(1, (total - tt) / (1.0 if grid else 2.2))
+    music *= np.minimum(1, tt / 0.3) * np.minimum(1, (total - tt) / (2.6 if grid else 2.2))
     duck = 0.40 if grid else 0.42
     if grid and voice_end > 0:   # nach dem gesprochenen Hook-Satz wird die Musik deutlich lauter
         u = np.clip((tt - voice_end) / 1.2, 0, 1); lift = 0.5 + 0.5 * (u * u * (3 - 2 * u)); music *= lift

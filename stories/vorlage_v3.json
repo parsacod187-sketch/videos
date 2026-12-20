@@ -17,8 +17,8 @@
  "seed": 5,
  "music": "ref_b",
  "voice": "af_heart",
- "turn": 12,
- "climax": 19,
+ "turn": 6,
+ "climax": 11,
  "beats": [
   {
    "line": "For sixty years, a lantern lit itself on the Wrenfall road.",
@@ -54,10 +54,10 @@
    ]
   },
   {
-   "line": "Every dusk, the villagers left bread at the keeper's door.",
+   "line": "Every dusk, villagers left bread for the keeper nobody had seen.",
    "keys": [
     "bread",
-    "keeper"
+    "nobody"
    ],
    "shots": [
     {
@@ -70,77 +70,9 @@
    ]
   },
   {
-   "line": "And every dawn, the bread was gone.",
+   "line": "Until the winter of 1473, when the lantern went dark.",
    "keys": [
-    "dawn",
-    "gone"
-   ],
-   "shots": [
-    {
-     "type": "wide",
-     "env": "street",
-     "light": "dawn",
-     "cam": "pull",
-     "time": "dawn"
-    }
-   ]
-  },
-  {
-   "line": "Nobody had ever seen the keeper.",
-   "keys": [
-    "nobody",
-    "seen"
-   ],
-   "shots": [
-    {
-     "type": "face",
-     "char": "farmer",
-     "emotion": "worry",
-     "gaze": [
-      "left",
-      "right"
-     ],
-     "light": "torch",
-     "side": "left"
-    }
-   ]
-  },
-  {
-   "line": "They only knew the light never failed.",
-   "keys": [
-    "never",
-    "failed"
-   ],
-   "shots": [
-    {
-     "type": "wide",
-     "env": "forest",
-     "light": "moon",
-     "cam": "slow",
-     "time": "night"
-    }
-   ],
-   "banner": "21,900 nights. Never failed.",
-   "banner_color": "blue"
-  },
-  {
-   "line": "Until the winter of 1473.",
-   "keys": [
-    "1473"
-   ],
-   "shots": [
-    {
-     "type": "prop",
-     "prop": "bell",
-     "env": "street",
-     "light": "torch",
-     "cam": "push"
-    }
-   ]
-  },
-  {
-   "line": "The lantern went dark.",
-   "keys": [
+    "1473",
     "dark"
    ],
    "shots": [
@@ -152,7 +84,9 @@
      "time": "night",
      "obj": null
     }
-   ]
+   ],
+   "banner": "Winter 1473",
+   "banner_color": "blue"
   },
   {
    "line": "That night, a merchant rode into the forest and never came out.",
@@ -180,24 +114,6 @@
    "banner_color": "red"
   },
   {
-   "line": "The next night, two more vanished.",
-   "keys": [
-    "two",
-    "vanished"
-   ],
-   "shots": [
-    {
-     "type": "crowd",
-     "env": "street",
-     "light": "torch",
-     "density": 1.1,
-     "time": "night"
-    }
-   ],
-   "banner": "3 missing",
-   "banner_color": "red"
-  },
-  {
    "line": "By the fifth night, nine travelers were gone.",
    "keys": [
     "fifth",
@@ -205,32 +121,15 @@
    ],
    "shots": [
     {
-     "type": "prop",
-     "prop": "coins",
-     "env": "hall",
+     "type": "crowd",
+     "env": "street",
      "light": "torch",
-     "cam": "push"
+     "density": 1.2,
+     "time": "night"
     }
    ],
    "banner": "9 missing",
    "banner_color": "red"
-  },
-  {
-   "line": "The village blamed the keeper, and the keeper stayed silent.",
-   "keys": [
-    "blamed",
-    "silent"
-   ],
-   "shots": [
-    {
-     "type": "face",
-     "char": "man",
-     "emotion": "angry",
-     "gaze": "center",
-     "light": "torch",
-     "side": "right"
-    }
-   ]
   },
   {
    "line": "Then young Wren forced open the keeper's door.",
@@ -249,27 +148,10 @@
    ]
   },
   {
-   "line": "There was no keeper. No bed. No fire.",
+   "line": "There was no keeper. Only a ledger of names.",
    "keys": [
     "no",
-    "keeper"
-   ],
-   "shots": [
-    {
-     "type": "wide",
-     "env": "hall",
-     "light": "candle",
-     "cam": "pull",
-     "time": "night",
-     "obj": null
-    }
-   ]
-  },
-  {
-   "line": "Only a ledger, filled with names.",
-   "keys": [
-    "ledger",
-    "names"
+    "ledger"
    ],
    "shots": [
     {
@@ -282,10 +164,10 @@
    ]
   },
   {
-   "line": "Every traveler the light had ever saved.",
+   "line": "Beside each saved traveler was a villager's name.",
    "keys": [
-    "traveler",
-    "saved"
+    "saved",
+    "villager"
    ],
    "shots": [
     {
@@ -295,28 +177,6 @@
      "gaze": "down",
      "light": "candle",
      "side": "left"
-    }
-   ]
-  },
-  {
-   "line": "Beside each name was the name of a villager.",
-   "keys": [
-    "villager"
-   ],
-   "shots": [
-    {
-     "type": "wide",
-     "env": "hall",
-     "light": "candle",
-     "cam": "slow",
-     "time": "night"
-    },
-    {
-     "type": "prop",
-     "prop": "letter",
-     "env": "hall",
-     "light": "candle",
-     "cam": "slow"
     }
    ]
   },
@@ -360,7 +220,7 @@
    ]
   },
   {
-   "line": "Tonight, the ledger showed one empty line, waiting for Wren's name.",
+   "line": "Tonight, one empty line waited for Wren's name.",
    "keys": [
     "empty",
     "Wren"
@@ -384,19 +244,12 @@
    "banner_color": "red"
   },
   {
-   "line": "If she signed, the light would burn again, and nine travelers would be found.",
+   "line": "If she signed, all nine travelers would be found.",
    "keys": [
     "signed",
     "nine"
    ],
    "shots": [
-    {
-     "type": "wide",
-     "env": "forest",
-     "light": "moon",
-     "cam": "pull",
-     "time": "night"
-    },
     {
      "type": "face",
      "char": "woman",
@@ -421,22 +274,6 @@
      "cam": "still",
      "time": "night",
      "obj": null
-    }
-   ]
-  },
-  {
-   "line": "Her pen touched the page.",
-   "keys": [
-    "pen",
-    "page"
-   ],
-   "shots": [
-    {
-     "type": "prop",
-     "prop": "candle",
-     "env": "hall",
-     "light": "candle",
-     "cam": "push"
     }
    ]
   },
