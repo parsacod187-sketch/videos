@@ -62,3 +62,9 @@ Loops klangen an den Naehten falsch. Jetzt laeuft das Musikbett EINMAL durch (re
 Beat `turn` beginnt exakt beim ersten Treffer (28,3 s), `climax` beim zweiten (46,0 s), die choice-Karte beim Schluss-Treffer (58,4 s), danach Nachhall statt abruptem Ende.
 Daher: ca. 15-16 Beats, Saetze kurz (max. ca. 10 Woerter). gen2.py rechnet die Beat-Laengen selbst aus und meldet "ZU VIEL TEXT", wenn ein Abschnitt nicht passt.
 Vorgabe: Beat 0 Hook (gesprochen), 1-5 Aufbau (5 Beats), turn = Beat 6, 6-10 Enthuellung (5 Beats), climax = Beat 11, 11-13 Dilemma (3 Beats), Beat 14 = choice. Genau diese Struktur beibehalten (turn=6, climax=11, 15 Beats), siehe stories/vorlage_v3.json. Nur ref_b ist darauf eingestellt (ref_a: LIN-Tabelle in audio2.py, noch ungetestet).
+
+
+## Neue Umgebungen und Gegenstaende (2026-12-21, Besitzer-Freigabe fuer Abwechslung)
+- `env`: zusaetzlich `harbor` (Hafen/Meer mit Schiffen und Kai), `desert` (Duenen, Sonne, Karawane; `time` dusk/dawn/day/night), `castle` (Burgmauer mit Tuermen und Tor).
+- `prop`: zusaetzlich `ship` (steht auf Wasser, auch als `obj` bei wide), `hourglass`, `crown`, `anchor`, `compass` (schwebend wie key/letter).
+- Nur additiv (art.py ENVS/PROPS, kleine Anpassungen in scenes2.py fuer `ship`); Format, Musik und alte Geschichten unveraendert.

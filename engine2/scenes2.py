@@ -113,7 +113,7 @@ class Prop:
         bg, _ = cached(('env', env, sd, s.time), lambda: env_bg(env, sd, s.time)); s.bg = cached(('blur', env, sd, s.time, 22), lambda: cv2.GaussianBlur(bg, (0, 0), 22))
         s.mode = PROP_MODE[s.name]; s.cx = P.get('x', 700 if P.get('tally') else 540); s.size = P.get('size', 590 if s.name == 'candle' else 420)
         s.base = {'floor': 1340, 'hang': 0, 'float': 0}[s.mode]; s.cy = P.get('y', 900)
-        if s.name == 'well': s.base = 1480
+        if s.name in ('well', 'ship'): s.base = 1480
         s.cam = make_cam(P, D, s.cx, 800, 'slow')
 
     def frame(s, t):
@@ -126,7 +126,7 @@ class Prop:
         lx, ly = cam.pt(lpt[0], lpt[1], 1.0); k = cam.s(1.0)
         apply_light(f, lightmap([(lx, ly, 900 * k, LIGHTCOL[s.light], 1.15 * fl), (300, 300, 800, (0.25, 0.4, 0.7), 0.35)], AMBIENT[s.time]))
         sf_, c = surf(W, H); c.save(); cam.apply(c, 1.0)
-        if s.mode == 'floor' and n != 'well':
+        if s.mode == 'floor' and n not in ('well', 'ship'):
             c.new_path(); c.rectangle(-100, 1340, W + 200, 700); c.set_source(lin(0, 1340, 0, 1920, [(0, (96, 78, 66)), (1, (22, 18, 18))])); c.fill()
             c.new_path(); c.rectangle(-100, 1336, W + 200, 10); c.set_source_rgba(1, 0.8, 0.5, 0.5); c.fill()
             c.new_path(); c.save(); c.translate(s.cx, 1350); c.scale(1, 0.18); c.arc(0, 0, 520, 0, 6.3); c.restore()
@@ -139,10 +139,12 @@ class Prop:
                 g, kk = divmod(i, 5); gx = 70 + (g % 4) * 165; gy = 330 + (g // 4) * 190
                 if kk < 4: x = gx + kk * 28; c.move_to(x, gy); c.line_to(x + 2, gy + 120); c.stroke()
                 else: c.move_to(gx - 16, gy + 96); c.line_to(gx + 116, gy + 22); c.stroke()
+        if n == 'ship':
+            c.new_path(); c.rectangle(-100, 1380, W + 200, 700); c.set_source(lin(0, 1380, 0, 1920, [(0, (30, 52, 86)), (1, (6, 12, 24))])); c.fill()
         if n == 'candle': PROPS[n](c, s.cx, s.base, s.size, t, 2.0)
         elif s.mode == 'hang': PROPS[n](c, s.cx, 380, s.size * 1.35, t)
         elif s.mode == 'float': PROPS[n](c, s.cx, s.cy, s.size * 1.9, t)
-        else: PROPS[n](c, s.cx, s.base, s.size * (1.0 if n != 'well' else 1.5), t)
+        else: PROPS[n](c, s.cx, s.base, s.size * (1.0 if n not in ('well', 'ship') else 1.5), t)
         c.restore(); over(f, toarr(sf_))
         add = np.zeros((H, W, 3), np.uint8)
         if n == 'candle':
