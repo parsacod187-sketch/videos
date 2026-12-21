@@ -1,0 +1,296 @@
+{
+ "title": "The Chest That Filled Itself Every Dawn (1487) #shorts",
+ "pill": "The Chest of Calderwick",
+ "pill_sub": "a medieval legend (fiction)",
+ "description": "Every dawn a chest fills with gold, and a river sinks a little lower. Would you smash the chest? Comment SMASH or KEEP.\n\nOriginal fictional story, AI-generated. #shorts #darkhistory #medieval #storytime",
+ "tags": [
+  "shorts",
+  "medieval",
+  "dark history",
+  "story",
+  "moral choice",
+  "animation",
+  "plot twist"
+ ],
+ "ig_caption": "The gold never ran out. But the river was paying for it. SMASH or KEEP? Comment below #darkhistory #medieval #storytime #moralchoice #plottwist #animation",
+ "topic": "Calderwick treasure chest refills daily while the river dies; river sells itself (fictional, moral choice)",
+ "seed": 22,
+ "beats": [
+  {
+   "line": "Every dawn, a chest in Calderwick hall filled with gold.",
+   "keys": [
+    "dawn",
+    "gold"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "hall",
+     "light": "torch",
+     "cam": "push",
+     "time": "dawn",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "No tax was ever collected in Calderwick.",
+   "keys": [
+    "No",
+    "ever"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "street",
+     "light": "day",
+     "density": 0.9,
+     "time": "day"
+    }
+   ]
+  },
+  {
+   "line": "Each morning, a hundred fresh coins gleamed inside.",
+   "keys": [
+    "morning",
+    "coins"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "coins",
+     "env": "hall",
+     "light": "torch",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Until the summer of 1487, when the river dropped.",
+   "keys": [
+    "1487",
+    "river"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "forest",
+     "light": "dawn",
+     "cam": "still",
+     "time": "dawn",
+     "obj": null
+    }
+   ],
+   "banner": "Summer 1487",
+   "banner_color": "blue"
+  },
+  {
+   "line": "Each dawn, the river sank one hand lower.",
+   "keys": [
+    "dawn",
+    "lower"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "street",
+     "light": "torch",
+     "density": 1.0,
+     "time": "dusk"
+    }
+   ],
+   "banner": "1 hand lower",
+   "banner_color": "red"
+  },
+  {
+   "line": "By harvest, the mill wheel stood in dry mud.",
+   "keys": [
+    "harvest",
+    "dry"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "forest",
+     "light": "moon",
+     "cam": "left",
+     "time": "night",
+     "obj": null
+    }
+   ],
+   "banner": "9 hands lower",
+   "banner_color": "red"
+  },
+  {
+   "line": "Then Ilse opened the chest before dawn.",
+   "keys": [
+    "Ilse",
+    "opened"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "coins",
+     "env": "hall",
+     "light": "candle",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Nobody filled it. Coins rose up from the riverbed.",
+   "keys": [
+    "Nobody",
+    "riverbed"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "hall",
+     "light": "candle",
+     "cam": "push",
+     "time": "night",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Each coin was one day of the river's life.",
+   "keys": [
+    "coin",
+    "day"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "old_woman",
+     "emotion": "awe",
+     "gaze": "down",
+     "light": "candle",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "line": "The river was selling itself, one morning at a time.",
+   "keys": [
+    "selling",
+    "itself"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "well",
+     "env": "hall",
+     "light": "candle",
+     "cam": "push"
+    }
+   ],
+   "banner": "1 coin = 1 day",
+   "banner_color": "purple"
+  },
+  {
+   "line": "At this pace, it would run dry by midwinter.",
+   "keys": [
+    "pace",
+    "dry"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "hall",
+     "light": "torch",
+     "density": 1.4,
+     "time": "night"
+    }
+   ]
+  },
+  {
+   "line": "Tomorrow's coins would be the river's last day.",
+   "keys": [
+    "Tomorrow's",
+    "last"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "hall",
+     "light": "torch",
+     "cam": "pull",
+     "time": "night",
+     "obj": null
+    },
+    {
+     "type": "prop",
+     "prop": "coins",
+     "env": "hall",
+     "light": "torch",
+     "cam": "push"
+    }
+   ],
+   "banner": "1 day left",
+   "banner_color": "red"
+  },
+  {
+   "line": "Smash the chest, and Calderwick falls into ruin.",
+   "keys": [
+    "Smash",
+    "ruin"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "man",
+     "emotion": "worry",
+     "gaze": "right",
+     "light": "moon",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "line": "Keep it, and the river dies forever.",
+   "keys": [
+    "Keep",
+    "dies"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "hall",
+     "light": "candle",
+     "cam": "still",
+     "time": "night",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Would you smash the chest?",
+   "keys": [],
+   "shots": [
+    {
+     "type": "choice",
+     "env": "hall",
+     "a": [
+      "SMASH",
+      "Save the river. Lose all the gold."
+     ],
+     "b": [
+      "KEEP",
+      "Keep the gold. The river dies."
+     ],
+     "question": "Would you smash the chest?"
+    }
+   ]
+  }
+ ],
+ "voice_files": {
+  "0": "voice/chest_intro.mp3"
+ },
+ "music": "ref_b",
+ "turn": 6,
+ "climax": 11,
+ "voice": "af_heart",
+ "speed": 0.88
+}

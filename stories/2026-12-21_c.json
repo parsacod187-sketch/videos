@@ -1,0 +1,296 @@
+{
+ "title": "The Winter Door of Aldersgate (1431) #shorts",
+ "pill": "The Winter Door",
+ "pill_sub": "a medieval legend (fiction)",
+ "description": "Every solstice a key appears, and a door lets villagers hear their lost loved ones. Then the snow stops melting. Would you shut the door? Comment SHUT or OPEN.\n\nOriginal fictional story, AI-generated. #shorts #darkhistory #medieval #storytime",
+ "tags": [
+  "shorts",
+  "medieval",
+  "dark history",
+  "story",
+  "moral choice",
+  "animation",
+  "plot twist"
+ ],
+ "ig_caption": "The door gave back their lost voices. But what was speaking? SHUT or OPEN? Comment below #darkhistory #medieval #storytime #moralchoice #plottwist #animation",
+ "topic": "Aldersgate solstice key opens a door to lost voices; the door holds back endless winter (fictional, moral choice)",
+ "seed": 23,
+ "beats": [
+  {
+   "line": "Each solstice, a key appeared on the Aldersgate altar.",
+   "keys": [
+    "solstice",
+    "key"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "chapel",
+     "light": "candle",
+     "cam": "push",
+     "time": "night",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Villagers queued all night to hear lost loved ones.",
+   "keys": [
+    "night",
+    "lost"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "chapel",
+     "light": "candle",
+     "density": 0.9,
+     "time": "night"
+    }
+   ]
+  },
+  {
+   "line": "The key turned once, then vanished by dawn.",
+   "keys": [
+    "once",
+    "vanished"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "key",
+     "env": "chapel",
+     "light": "candle",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Until the winter of 1431, when the snow stayed.",
+   "keys": [
+    "1431",
+    "stayed"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "street",
+     "light": "moon",
+     "cam": "still",
+     "time": "night",
+     "obj": null
+    }
+   ],
+   "banner": "Winter 1431",
+   "banner_color": "blue"
+  },
+  {
+   "line": "Seven days passed. The door would not close.",
+   "keys": [
+    "Seven",
+    "not"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "chapel",
+     "light": "torch",
+     "density": 1.1,
+     "time": "night"
+    }
+   ],
+   "banner": "7 days of snow",
+   "banner_color": "red"
+  },
+  {
+   "line": "By day nine, the snow reached the rooftops.",
+   "keys": [
+    "nine",
+    "rooftops"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "street",
+     "light": "moon",
+     "cam": "right",
+     "time": "night",
+     "obj": null
+    }
+   ],
+   "banner": "9 days of snow",
+   "banner_color": "red"
+  },
+  {
+   "line": "Then Maren tried to lock the door herself.",
+   "keys": [
+    "Maren",
+    "lock"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "key",
+     "env": "chapel",
+     "light": "candle",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "The voices weren't the dead. They were winter itself.",
+   "keys": [
+    "weren't",
+    "winter"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "chapel",
+     "light": "candle",
+     "cam": "push",
+     "time": "night",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "It wore each lost voice to keep us listening.",
+   "keys": [
+    "wore",
+    "listening"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "elder",
+     "emotion": "fear",
+     "gaze": "up",
+     "light": "candle",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "line": "The key was never a gift. It was a warning.",
+   "keys": [
+    "never",
+    "warning"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "key",
+     "env": "chapel",
+     "light": "candle",
+     "cam": "push"
+    }
+   ],
+   "banner": "Key = warning",
+   "banner_color": "purple"
+  },
+  {
+   "line": "Every visit had held the door open longer.",
+   "keys": [
+    "Every",
+    "longer"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "chapel",
+     "light": "torch",
+     "density": 1.4,
+     "time": "night"
+    }
+   ]
+  },
+  {
+   "line": "By dawn, the snow would bury Aldersgate.",
+   "keys": [
+    "dawn",
+    "bury"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "chapel",
+     "light": "torch",
+     "cam": "pull",
+     "time": "night",
+     "obj": null
+    },
+    {
+     "type": "prop",
+     "prop": "candle",
+     "env": "chapel",
+     "light": "candle",
+     "cam": "push"
+    }
+   ],
+   "banner": "1 night left",
+   "banner_color": "red"
+  },
+  {
+   "line": "Shut it, and Maren never hears her mother again.",
+   "keys": [
+    "Shut",
+    "never"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "woman",
+     "emotion": "sad",
+     "gaze": "down",
+     "light": "candle",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "line": "Open it, and the winter walks in.",
+   "keys": [
+    "Open",
+    "winter"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "chapel",
+     "light": "candle",
+     "cam": "still",
+     "time": "night",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Would you shut the door?",
+   "keys": [],
+   "shots": [
+    {
+     "type": "choice",
+     "env": "chapel",
+     "a": [
+      "SHUT",
+      "Stop the winter. Lose the voices forever."
+     ],
+     "b": [
+      "OPEN",
+      "Hear them once more. Winter wins."
+     ],
+     "question": "Would you shut the door?"
+    }
+   ]
+  }
+ ],
+ "voice_files": {
+  "0": "voice/door_intro.mp3"
+ },
+ "music": "ref_b",
+ "turn": 6,
+ "climax": 11,
+ "voice": "af_heart",
+ "speed": 0.88
+}
