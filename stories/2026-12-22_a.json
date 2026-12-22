@@ -1,0 +1,299 @@
+{
+ "title": "The Year Summer Never Came (1816) #shorts",
+ "pill": "The Year Summer Never Came",
+ "pill_sub": "inspired by real history",
+ "description": "In 1816, summer never came. A grain ship returns to a starving port, and its captain hides who paid for it. Would you share the grain back? Comment SHARE or KEEP.\n\nInspired by real history. Fictional characters, AI-generated. #shorts #darkhistory #1816 #storytime",
+ "tags": [
+  "shorts",
+  "dark history",
+  "story",
+  "moral choice",
+  "animation",
+  "plot twist",
+  "1816",
+  "year without a summer",
+  "age of sail"
+ ],
+ "ig_caption": "The ship brought grain. But someone else's winter paid for it. SHARE or KEEP? Comment below #darkhistory #1816 #storytime #moralchoice #plottwist #animation",
+ "topic": "1816 Year Without a Summer; harbor ship returns with gift grain from a starving neighbor port (inspired by real history, fictional, moral choice)",
+ "seed": 11,
+ "music": "ref_b",
+ "voice": "af_heart",
+ "turn": 6,
+ "climax": 11,
+ "beats": [
+  {
+   "line": "In 1816, summer never came to the port of Marrel.",
+   "keys": [
+    "1816",
+    "never"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "harbor",
+     "light": "dawn",
+     "cam": "push",
+     "time": "dawn",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Frost killed the barley. The granaries stood empty.",
+   "keys": [
+    "frost",
+    "empty"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "harbor",
+     "light": "fire",
+     "density": 0.9,
+     "time": "dawn"
+    }
+   ]
+  },
+  {
+   "line": "Fishermen hauled in nets of nothing.",
+   "keys": [
+    "nothing"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "anchor",
+     "env": "harbor",
+     "light": "dawn",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "One ship sailed south to beg for grain.",
+   "keys": [
+    "ship",
+    "grain"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "harbor",
+     "light": "dawn",
+     "cam": "left",
+     "time": "dawn",
+     "obj": "ship"
+    }
+   ],
+   "banner": "Day 1",
+   "banner_color": "blue"
+  },
+  {
+   "line": "Forty days passed. No sail returned.",
+   "keys": [
+    "forty",
+    "No"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "harbor",
+     "light": "fire",
+     "density": 1.2,
+     "time": "dusk"
+    }
+   ],
+   "banner": "Day 40",
+   "banner_color": "red"
+  },
+  {
+   "line": "Mothers watched the horizon. Children stopped asking.",
+   "keys": [
+    "horizon"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "compass",
+     "env": "harbor",
+     "light": "dawn",
+     "cam": "push",
+     "time": "dusk"
+    }
+   ],
+   "banner": "0 sails",
+   "banner_color": "red"
+  },
+  {
+   "line": "Hale's ship returned, hold full. But nothing was bought.",
+   "keys": [
+    "full",
+    "nothing"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "harbor",
+     "light": "day",
+     "cam": "push",
+     "time": "day",
+     "obj": "ship"
+    }
+   ]
+  },
+  {
+   "line": "It was given by Dunhaven, a port poorer than ours.",
+   "keys": [
+    "given",
+    "poorer"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "man",
+     "emotion": "worry",
+     "gaze": "down",
+     "light": "dawn",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "line": "They emptied their own winter stores for us.",
+   "keys": [
+    "emptied",
+    "us"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "harbor",
+     "light": "day",
+     "density": 0.8,
+     "time": "day"
+    }
+   ]
+  },
+  {
+   "line": "In return, Hale made one promise.",
+   "keys": [
+    "promise"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "anchor",
+     "env": "harbor",
+     "light": "day",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Half the grain, returned at harvest. Our harvest.",
+   "keys": [
+    "Half",
+    "harvest"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "woman",
+     "emotion": "fear",
+     "gaze": "right",
+     "light": "dawn",
+     "side": "right",
+     "age": [
+      0.2,
+      0.8
+     ]
+    }
+   ],
+   "banner": "Pay back half",
+   "banner_color": "purple"
+  },
+  {
+   "line": "Dunhaven's ship waits. The tide turns by noon.",
+   "keys": [
+    "waits",
+    "noon"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "harbor",
+     "light": "day",
+     "cam": "push",
+     "time": "day",
+     "obj": "ship"
+    },
+    {
+     "type": "prop",
+     "prop": "compass",
+     "env": "harbor",
+     "light": "day",
+     "cam": "push"
+    }
+   ],
+   "banner": "Tide: noon",
+   "banner_color": "red"
+  },
+  {
+   "line": "Send half back, and Marrel goes hungry again.",
+   "keys": [
+    "half",
+    "hungry"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "harbor",
+     "light": "day",
+     "density": 1.3,
+     "time": "day"
+    }
+   ]
+  },
+  {
+   "line": "Keep it all, and Dunhaven starves before spring.",
+   "keys": [
+    "Keep",
+    "starves"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "harbor",
+     "light": "dawn",
+     "cam": "still",
+     "time": "dawn",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Would you share the grain?",
+   "keys": [],
+   "shots": [
+    {
+     "type": "choice",
+     "env": "harbor",
+     "a": [
+      "SHARE",
+      "Send half back. Two ports go thin."
+     ],
+     "b": [
+      "KEEP",
+      "Feed Marrel. Dunhaven faces the winter."
+     ],
+     "question": "Would you share the grain?"
+    }
+   ]
+  }
+ ],
+ "speed": 0.88,
+ "voice_files": {
+  "0": "voice/marrel_intro.mp3"
+ }
+}

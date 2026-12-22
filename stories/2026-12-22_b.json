@@ -1,0 +1,301 @@
+{
+ "title": "The Prince Who Was Never a Prince #shorts",
+ "pill": "The Prince Who Was Never",
+ "pill_sub": "an ancient desert tale (fiction)",
+ "description": "A caravan follows a water carrier they think is a prince. The oasis is dry, and he knew. Would you confess? Comment CONFESS or KEEP LYING.\n\nOriginal fictional story, AI-generated. #shorts #silkroad #storytime #moralchoice",
+ "tags": [
+  "shorts",
+  "dark history",
+  "story",
+  "moral choice",
+  "animation",
+  "plot twist",
+  "silk road",
+  "desert",
+  "caravan"
+ ],
+ "ig_caption": "They followed him because they thought he was a prince. He knew the oasis was dry. CONFESS or KEEP LYING? Comment below #silkroad #storytime #moralchoice #plottwist #animation #darkhistory",
+ "topic": "Silk Road caravan follows a false prince to a dry oasis; the lie is needed to dig the old well (fictional, moral choice)",
+ "seed": 22,
+ "music": "ref_b",
+ "voice": "af_heart",
+ "turn": 6,
+ "climax": 11,
+ "beats": [
+  {
+   "line": "A whole caravan followed a boy they thought was a prince.",
+   "keys": [
+    "followed",
+    "prince"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "desert",
+     "light": "day",
+     "cam": "push",
+     "time": "day",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Idris, a water carrier, had found a crown in the sand.",
+   "keys": [
+    "crown",
+    "sand"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "crown",
+     "env": "desert",
+     "light": "day",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Merchants bowed. Camels were given. Water was shared.",
+   "keys": [
+    "bowed",
+    "shared"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "desert",
+     "light": "day",
+     "density": 0.9,
+     "time": "day"
+    }
+   ]
+  },
+  {
+   "line": "He promised them the green oasis of Qarun.",
+   "keys": [
+    "oasis",
+    "Qarun"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "desert",
+     "light": "day",
+     "cam": "right",
+     "time": "dusk",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Day five. The water barrels ran low.",
+   "keys": [
+    "five",
+    "low"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "stranger",
+     "emotion": "worry",
+     "gaze": "left",
+     "light": "dawn",
+     "side": "left"
+    }
+   ],
+   "banner": "Day 5",
+   "banner_color": "blue"
+  },
+  {
+   "line": "Day nine. One barrel left. Still no green.",
+   "keys": [
+    "nine",
+    "One"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "desert",
+     "light": "fire",
+     "density": 1.2,
+     "time": "dusk"
+    }
+   ],
+   "banner": "1 barrel",
+   "banner_color": "red"
+  },
+  {
+   "line": "The oasis was dry. Idris had always known.",
+   "keys": [
+    "dry",
+    "known"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "desert",
+     "light": "moon",
+     "cam": "still",
+     "time": "night",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Under the sand lay Qarun's old well, choked shut.",
+   "keys": [
+    "well",
+    "choked"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "well",
+     "env": "desert",
+     "light": "fire",
+     "cam": "push",
+     "time": "night"
+    }
+   ]
+  },
+  {
+   "line": "One boy could never dig it free.",
+   "keys": [
+    "never"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "elder",
+     "emotion": "sad",
+     "gaze": "down",
+     "light": "fire",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "line": "A hundred hands could. But only for a prince.",
+   "keys": [
+    "hundred",
+    "prince"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "desert",
+     "light": "fire",
+     "density": 1.4,
+     "time": "night"
+    }
+   ]
+  },
+  {
+   "line": "The crown was his only way to save them.",
+   "keys": [
+    "crown",
+    "save"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "crown",
+     "env": "desert",
+     "light": "fire",
+     "cam": "push",
+     "time": "night"
+    }
+   ],
+   "banner": "A lie that saves",
+   "banner_color": "purple"
+  },
+  {
+   "line": "The well must be dug before the dawn sun.",
+   "keys": [
+    "dug",
+    "dawn"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "desert",
+     "light": "dawn",
+     "cam": "push",
+     "time": "dawn",
+     "obj": null
+    },
+    {
+     "type": "crowd",
+     "env": "desert",
+     "light": "dawn",
+     "density": 1.4,
+     "time": "dawn"
+    }
+   ],
+   "banner": "Dawn: 1 night",
+   "banner_color": "red"
+  },
+  {
+   "line": "Tell the truth, and they may walk away.",
+   "keys": [
+    "truth",
+    "walk"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "old_woman",
+     "emotion": "fear",
+     "gaze": "right",
+     "light": "fire",
+     "side": "left",
+     "age": [
+      0.3,
+      1.0
+     ]
+    }
+   ]
+  },
+  {
+   "line": "Keep lying, and they dig. The lie works.",
+   "keys": [
+    "lying",
+    "dig"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "coins",
+     "env": "desert",
+     "light": "fire",
+     "cam": "push",
+     "time": "night"
+    }
+   ]
+  },
+  {
+   "line": "Would you confess?",
+   "keys": [],
+   "shots": [
+    {
+     "type": "choice",
+     "env": "desert",
+     "a": [
+      "CONFESS",
+      "Tell them the truth. Risk everything."
+     ],
+     "b": [
+      "KEEP LYING",
+      "Let them dig for a prince. Save them."
+     ],
+     "question": "Would you confess?"
+    }
+   ]
+  }
+ ],
+ "speed": 0.88,
+ "voice_files": {
+  "0": "voice/prince_intro.mp3"
+ }
+}

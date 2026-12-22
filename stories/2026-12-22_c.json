@@ -1,0 +1,298 @@
+{
+ "title": "The Gate That Opened Every Night #shorts",
+ "pill": "The Gate That Opened",
+ "pill_sub": "a siege tale (fiction)",
+ "description": "Every night the gate of Greywall castle opened, yet the enemy never came in. The truth about who waited outside changes everything. Would you open the gate? Comment OPEN or HOLD.\n\nOriginal fictional story, AI-generated. #shorts #siege #storytime #moralchoice",
+ "tags": [
+  "shorts",
+  "dark history",
+  "story",
+  "moral choice",
+  "animation",
+  "plot twist",
+  "siege",
+  "castle",
+  "medieval"
+ ],
+ "ig_caption": "The gate opened every night and no enemy entered. Because they were never an army. OPEN or HOLD? Comment below #siege #storytime #moralchoice #plottwist #animation #darkhistory",
+ "topic": "Greywall castle siege; refugees not soldiers wait outside; gate opened nightly in secret (fictional, moral choice)",
+ "seed": 33,
+ "music": "ref_b",
+ "voice": "af_heart",
+ "turn": 6,
+ "climax": 11,
+ "beats": [
+  {
+   "line": "Greywall's gate opened every night, yet no enemy entered.",
+   "keys": [
+    "opened",
+    "no"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "castle",
+     "light": "moon",
+     "cam": "push",
+     "time": "night",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "The siege had lasted nine months.",
+   "keys": [
+    "nine"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "castle",
+     "light": "torch",
+     "density": 1.0,
+     "time": "dusk"
+    }
+   ]
+  },
+  {
+   "line": "Watchmen counted fires on the plain. Hundreds of them.",
+   "keys": [
+    "fires",
+    "Hundreds"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "castle",
+     "light": "fire",
+     "cam": "left",
+     "time": "dusk",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Each dawn, the gate was found unbarred.",
+   "keys": [
+    "unbarred"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "letter",
+     "env": "castle",
+     "light": "torch",
+     "cam": "push",
+     "time": "dawn"
+    }
+   ]
+  },
+  {
+   "line": "Each dawn, the granary was a little emptier.",
+   "keys": [
+    "emptier"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "monk",
+     "emotion": "worry",
+     "gaze": "down",
+     "light": "torch",
+     "side": "left"
+    }
+   ],
+   "banner": "Granary: 40%",
+   "banner_color": "amber"
+  },
+  {
+   "line": "The steward swore a traitor lived inside.",
+   "keys": [
+    "traitor"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "castle",
+     "light": "torch",
+     "density": 1.3,
+     "time": "night"
+    }
+   ],
+   "banner": "Traitor?",
+   "banner_color": "red"
+  },
+  {
+   "line": "Then the watchman followed the traitor's footsteps.",
+   "keys": [
+    "followed"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "castle",
+     "light": "moon",
+     "cam": "right",
+     "time": "night",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "She carried bread out. To the fires on the plain.",
+   "keys": [
+    "bread",
+    "plain"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "woman",
+     "emotion": "calm",
+     "gaze": "right",
+     "light": "moon",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "line": "They were no army. They were burned-out farmers.",
+   "keys": [
+    "no army",
+    "farmers"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "castle",
+     "light": "fire",
+     "density": 1.4,
+     "time": "night"
+    }
+   ]
+  },
+  {
+   "line": "A hundred families. Hungry children. A petition.",
+   "keys": [
+    "children",
+    "petition"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "castle",
+     "light": "torch",
+     "cam": "left",
+     "time": "night",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Winter lasts forty more days. Food lasts twenty.",
+   "keys": [
+    "forty",
+    "twenty"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "hourglass",
+     "env": "castle",
+     "light": "torch",
+     "cam": "push",
+     "time": "night"
+    }
+   ],
+   "banner": "40 days vs 20",
+   "banner_color": "red"
+  },
+  {
+   "line": "The steward has the gate key. Dawn is near.",
+   "keys": [
+    "key",
+    "Dawn"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "castle",
+     "light": "dawn",
+     "cam": "push",
+     "time": "dawn",
+     "obj": null
+    },
+    {
+     "type": "face",
+     "char": "old_woman",
+     "emotion": "stern",
+     "gaze": "left",
+     "light": "dawn",
+     "side": "left",
+     "age": [
+      0.4,
+      1.0
+     ]
+    }
+   ],
+   "banner": "Dawn: decide",
+   "banner_color": "red"
+  },
+  {
+   "line": "Open the gate, and everyone shares too little.",
+   "keys": [
+    "Open",
+    "little"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "castle",
+     "light": "dawn",
+     "density": 1.2,
+     "time": "dawn"
+    }
+   ]
+  },
+  {
+   "line": "Hold the gate, and the walls hold. Outside, none.",
+   "keys": [
+    "Hold",
+    "none"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "castle",
+     "light": "dawn",
+     "cam": "still",
+     "time": "dawn",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Would you open the gate?",
+   "keys": [],
+   "shots": [
+    {
+     "type": "choice",
+     "env": "castle",
+     "a": [
+      "OPEN",
+      "Share the food. Everyone is hungry."
+     ],
+     "b": [
+      "HOLD",
+      "Keep the gate shut. The castle survives."
+     ],
+     "question": "Would you open the gate?"
+    }
+   ]
+  }
+ ],
+ "speed": 0.88,
+ "voice_files": {
+  "0": "voice/gate_intro.mp3"
+ }
+}

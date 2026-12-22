@@ -216,5 +216,32 @@
       "castle",
       "medieval"
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "topic": "1816 Year Without a Summer; harbor ship returns with gift grain from a starving neighbor port (inspired by real history, fictional, moral choice)",
+    "format": "short",
+    "tags": [
+      "harbor",
+      "moral-choice"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "topic": "Silk Road caravan follows a false prince to a dry oasis; the lie is needed to dig the old well (fictional, moral choice)",
+    "format": "short",
+    "tags": [
+      "desert",
+      "moral-choice"
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "topic": "Greywall castle siege; refugees not soldiers wait outside; gate opened nightly in secret (fictional, moral choice)",
+    "format": "short",
+    "tags": [
+      "castle",
+      "moral-choice"
+    ]
   }
 ]
