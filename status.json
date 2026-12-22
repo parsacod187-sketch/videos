@@ -47,6 +47,12 @@
       "pending": 0,
       "uploaded": 0,
       "failed": 0
+    },
+    {
+      "t": "2026-12-22T04:09:22Z",
+      "pending": 3,
+      "uploaded": 3,
+      "failed": 0
     }
   ],
   "events": [
@@ -124,6 +130,21 @@
       "t": "2026-12-21T04:09:51Z",
       "level": "ok",
       "msg": "E-Mails: 3 TikTok-Mails an claudemachmichreich@gmail.com gesendet (2026-12-21)"
+    },
+    {
+      "t": "2026-12-22T04:09:22Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-22_2026-12-22_a.mp4 -> 2d6Eu5vFXj4"
+    },
+    {
+      "t": "2026-12-22T04:09:22Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-22_2026-12-22_b.mp4 -> -r-Pd1Vu8yc"
+    },
+    {
+      "t": "2026-12-22T04:09:22Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-22_2026-12-22_c.mp4 -> Up4grTzYfnY"
     }
   ]
 }
