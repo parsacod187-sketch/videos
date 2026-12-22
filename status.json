@@ -1,165 +1,171 @@
 {
- "runs": [
-  {
-   "t": "2026-12-19T02:56:51Z",
-   "pending": 0,
-   "uploaded": 0,
-   "failed": 0
-  },
-  {
-   "t": "2026-12-19T03:25:47Z",
-   "pending": 1,
-   "uploaded": 1,
-   "failed": 0
-  },
-  {
-   "t": "2026-12-19T07:51:37Z",
-   "pending": 0,
-   "uploaded": 0,
-   "failed": 0
-  },
-  {
-   "t": "2026-12-19T10:59:57Z",
-   "pending": 3,
-   "uploaded": 3,
-   "failed": 0
-  },
-  {
-   "t": "2026-12-20T04:30:38Z",
-   "pending": 3,
-   "uploaded": 3,
-   "failed": 0
-  },
-  {
-   "t": "2026-12-20T07:54:54Z",
-   "pending": 0,
-   "uploaded": 0,
-   "failed": 0
-  },
-  {
-   "t": "2026-12-21T04:05:47Z",
-   "pending": 3,
-   "uploaded": 3,
-   "failed": 0
-  },
-  {
-   "t": "2026-12-21T08:28:15Z",
-   "pending": 0,
-   "uploaded": 0,
-   "failed": 0
-  },
-  {
-   "t": "2026-12-22T04:09:22Z",
-   "pending": 3,
-   "uploaded": 3,
-   "failed": 0
-  }
- ],
- "events": [
-  {
-   "t": "2026-12-19T02:55:00Z",
-   "level": "ok",
-   "msg": "hochgeladen: bell_of_ashvale.mp4 -> DrzBo0OWMCA"
-  },
-  {
-   "t": "2026-12-19T03:25:47Z",
-   "level": "ok",
-   "msg": "hochgeladen: media/2026-12-19_marrow_stranger.mp4 -> 2MWknbKnFBo"
-  },
-  {
-   "t": "2026-12-19T10:59:57Z",
-   "level": "ok",
-   "msg": "hochgeladen: media/2026-12-19_2026-12-19_toll.mp4 -> XMCyqahsOlA"
-  },
-  {
-   "t": "2026-12-19T10:59:57Z",
-   "level": "ok",
-   "msg": "hochgeladen: media/2026-12-19_2026-12-19_loaf.mp4 -> qWAeNKUaxDc"
-  },
-  {
-   "t": "2026-12-19T10:59:57Z",
-   "level": "ok",
-   "msg": "hochgeladen: media/2026-12-19_2026-12-19_well.mp4 -> uQ5bjNMfl38"
-  },
-  {
-   "t": "2026-12-20T04:30:38Z",
-   "level": "ok",
-   "msg": "hochgeladen: media/2026-12-20_2026-12-20_a.mp4 -> xsWtPkutg9I"
-  },
-  {
-   "t": "2026-12-20T04:30:38Z",
-   "level": "ok",
-   "msg": "hochgeladen: media/2026-12-20_2026-12-20_b.mp4 -> p0l1i7s3stM"
-  },
-  {
-   "t": "2026-12-20T04:30:38Z",
-   "level": "ok",
-   "msg": "hochgeladen: media/2026-12-20_2026-12-20_c.mp4 -> nQxSK6POLu0"
-  },
-  {
-   "t": "2026-12-20T04:33:28Z",
-   "level": "ok",
-   "msg": "Instagram: 3 Reels gepostet (2026-12-20 a,b,c)"
-  },
-  {
-   "t": "2026-12-20T04:33:28Z",
-   "level": "ok",
-   "msg": "E-Mails: 3 TikTok-Mails an claudemachmichreich@gmail.com gesendet"
-  },
-  {
-   "t": "2026-12-21T04:05:47Z",
-   "level": "ok",
-   "msg": "hochgeladen: media/2026-12-21_2026-12-21_a.mp4 -> yVnDxGzc0mk"
-  },
-  {
-   "t": "2026-12-21T04:05:47Z",
-   "level": "ok",
-   "msg": "hochgeladen: media/2026-12-21_2026-12-21_b.mp4 -> TDS5X562d0Y"
-  },
-  {
-   "t": "2026-12-21T04:05:47Z",
-   "level": "ok",
-   "msg": "hochgeladen: media/2026-12-21_2026-12-21_c.mp4 -> acR5tq0c2xk"
-  },
-  {
-   "t": "2026-12-21T04:09:51Z",
-   "level": "ok",
-   "msg": "Instagram: 3 Reels gepostet (2026-12-21 a,b,c)"
-  },
-  {
-   "t": "2026-12-21T04:09:51Z",
-   "level": "ok",
-   "msg": "E-Mails: 3 TikTok-Mails an claudemachmichreich@gmail.com gesendet (2026-12-21)"
-  },
-  {
-   "t": "2026-12-22T04:09:22Z",
-   "level": "ok",
-   "msg": "hochgeladen: media/2026-12-22_2026-12-22_a.mp4 -> 2d6Eu5vFXj4"
-  },
-  {
-   "t": "2026-12-22T04:09:22Z",
-   "level": "ok",
-   "msg": "hochgeladen: media/2026-12-22_2026-12-22_b.mp4 -> -r-Pd1Vu8yc"
-  },
-  {
-   "t": "2026-12-22T04:09:22Z",
-   "level": "ok",
-   "msg": "hochgeladen: media/2026-12-22_2026-12-22_c.mp4 -> Up4grTzYfnY"
-  },
-  {
-   "t": "2026-12-22T04:14:32.385017+00:00",
-   "level": "ok",
-   "msg": "Instagram: 3 Reels (2026-12-22 a/b/c) veroeffentlicht"
-  },
-  {
-   "t": "2026-12-22T04:14:32.385017+00:00",
-   "level": "ok",
-   "msg": "E-Mails: 3 von 3 gesendet"
-  },
-  {
-   "t": "2026-12-22T04:14:32.385017+00:00",
-   "level": "ok",
-   "msg": "ElevenLabs-Hook: 3 Takes ok; Videos je 63.4 s, QC/Audio OK"
-  }
- ]
+  "runs": [
+    {
+      "t": "2026-12-19T02:56:51Z",
+      "pending": 0,
+      "uploaded": 0,
+      "failed": 0
+    },
+    {
+      "t": "2026-12-19T03:25:47Z",
+      "pending": 1,
+      "uploaded": 1,
+      "failed": 0
+    },
+    {
+      "t": "2026-12-19T07:51:37Z",
+      "pending": 0,
+      "uploaded": 0,
+      "failed": 0
+    },
+    {
+      "t": "2026-12-19T10:59:57Z",
+      "pending": 3,
+      "uploaded": 3,
+      "failed": 0
+    },
+    {
+      "t": "2026-12-20T04:30:38Z",
+      "pending": 3,
+      "uploaded": 3,
+      "failed": 0
+    },
+    {
+      "t": "2026-12-20T07:54:54Z",
+      "pending": 0,
+      "uploaded": 0,
+      "failed": 0
+    },
+    {
+      "t": "2026-12-21T04:05:47Z",
+      "pending": 3,
+      "uploaded": 3,
+      "failed": 0
+    },
+    {
+      "t": "2026-12-21T08:28:15Z",
+      "pending": 0,
+      "uploaded": 0,
+      "failed": 0
+    },
+    {
+      "t": "2026-12-22T04:09:22Z",
+      "pending": 3,
+      "uploaded": 3,
+      "failed": 0
+    },
+    {
+      "t": "2026-12-22T08:16:13Z",
+      "pending": 0,
+      "uploaded": 0,
+      "failed": 0
+    }
+  ],
+  "events": [
+    {
+      "t": "2026-12-19T02:55:00Z",
+      "level": "ok",
+      "msg": "hochgeladen: bell_of_ashvale.mp4 -> DrzBo0OWMCA"
+    },
+    {
+      "t": "2026-12-19T03:25:47Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-19_marrow_stranger.mp4 -> 2MWknbKnFBo"
+    },
+    {
+      "t": "2026-12-19T10:59:57Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-19_2026-12-19_toll.mp4 -> XMCyqahsOlA"
+    },
+    {
+      "t": "2026-12-19T10:59:57Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-19_2026-12-19_loaf.mp4 -> qWAeNKUaxDc"
+    },
+    {
+      "t": "2026-12-19T10:59:57Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-19_2026-12-19_well.mp4 -> uQ5bjNMfl38"
+    },
+    {
+      "t": "2026-12-20T04:30:38Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-20_2026-12-20_a.mp4 -> xsWtPkutg9I"
+    },
+    {
+      "t": "2026-12-20T04:30:38Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-20_2026-12-20_b.mp4 -> p0l1i7s3stM"
+    },
+    {
+      "t": "2026-12-20T04:30:38Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-20_2026-12-20_c.mp4 -> nQxSK6POLu0"
+    },
+    {
+      "t": "2026-12-20T04:33:28Z",
+      "level": "ok",
+      "msg": "Instagram: 3 Reels gepostet (2026-12-20 a,b,c)"
+    },
+    {
+      "t": "2026-12-20T04:33:28Z",
+      "level": "ok",
+      "msg": "E-Mails: 3 TikTok-Mails an claudemachmichreich@gmail.com gesendet"
+    },
+    {
+      "t": "2026-12-21T04:05:47Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-21_2026-12-21_a.mp4 -> yVnDxGzc0mk"
+    },
+    {
+      "t": "2026-12-21T04:05:47Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-21_2026-12-21_b.mp4 -> TDS5X562d0Y"
+    },
+    {
+      "t": "2026-12-21T04:05:47Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-21_2026-12-21_c.mp4 -> acR5tq0c2xk"
+    },
+    {
+      "t": "2026-12-21T04:09:51Z",
+      "level": "ok",
+      "msg": "Instagram: 3 Reels gepostet (2026-12-21 a,b,c)"
+    },
+    {
+      "t": "2026-12-21T04:09:51Z",
+      "level": "ok",
+      "msg": "E-Mails: 3 TikTok-Mails an claudemachmichreich@gmail.com gesendet (2026-12-21)"
+    },
+    {
+      "t": "2026-12-22T04:09:22Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-22_2026-12-22_a.mp4 -> 2d6Eu5vFXj4"
+    },
+    {
+      "t": "2026-12-22T04:09:22Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-22_2026-12-22_b.mp4 -> -r-Pd1Vu8yc"
+    },
+    {
+      "t": "2026-12-22T04:09:22Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-22_2026-12-22_c.mp4 -> Up4grTzYfnY"
+    },
+    {
+      "t": "2026-12-22T04:14:32.385017+00:00",
+      "level": "ok",
+      "msg": "Instagram: 3 Reels (2026-12-22 a/b/c) veroeffentlicht"
+    },
+    {
+      "t": "2026-12-22T04:14:32.385017+00:00",
+      "level": "ok",
+      "msg": "E-Mails: 3 von 3 gesendet"
+    },
+    {
+      "t": "2026-12-22T04:14:32.385017+00:00",
+      "level": "ok",
+      "msg": "ElevenLabs-Hook: 3 Takes ok; Videos je 63.4 s, QC/Audio OK"
+    }
+  ]
 }
