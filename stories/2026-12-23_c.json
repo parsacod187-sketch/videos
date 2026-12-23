@@ -1,0 +1,297 @@
+{
+ "title": "The Crown That Held Back the Sand #shorts",
+ "pill": "The Crown That Held Back the Sand",
+ "pill_sub": "an ancient tale (fiction)",
+ "description": "An ancient desert kingdom guards a golden crown. A young heir learns what it really holds back. Would you wear it? Comment WEAR or REFUSE.\n\nOriginal fictional story, AI-generated. #shorts #darkhistory #ancient #storytime",
+ "tags": [
+  "shorts",
+  "ancient",
+  "desert",
+  "dark history",
+  "story",
+  "moral choice",
+  "animation",
+  "plot twist"
+ ],
+ "ig_caption": "Nine kings wore the crown. None grew old. Now it's his turn. WEAR or REFUSE? Comment below #darkhistory #ancient #storytime #moralchoice #plottwist #animation",
+ "topic": "Ancient desert kingdom: heir finds the crown is a lock holding back the dunes; each king gave his years (fictional, moral choice)",
+ "seed": 47,
+ "beats": [
+  {
+   "line": "Nine kings wore the Sand Crown. None grew old.",
+   "keys": [
+    "Nine",
+    "old"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "desert",
+     "light": "day",
+     "cam": "push",
+     "time": "day",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Caravans crossed the dunes just to see it shine.",
+   "keys": [
+    "dunes",
+    "shine"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "desert",
+     "light": "day",
+     "density": 0.8,
+     "time": "day"
+    }
+   ]
+  },
+  {
+   "line": "The desert never touched the city's walls.",
+   "keys": [
+    "never",
+    "walls"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "crown",
+     "env": "desert",
+     "light": "day",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Then the young heir Idu came of age.",
+   "keys": [
+    "heir",
+    "Idu"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "castle",
+     "light": "day",
+     "cam": "left",
+     "time": "day",
+     "obj": null
+    }
+   ],
+   "banner": "Heir: 16 years",
+   "banner_color": "blue"
+  },
+  {
+   "line": "Priests warned him: wear it, and do not ask.",
+   "keys": [
+    "warned",
+    "ask"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "priest",
+     "emotion": "stern",
+     "gaze": "right",
+     "light": "day",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "line": "Idu asked anyway, and found the sealed room.",
+   "keys": [
+    "asked",
+    "sealed"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "castle",
+     "light": "torch",
+     "density": 1.0,
+     "time": "dusk"
+    }
+   ]
+  },
+  {
+   "line": "The crown was never a treasure. It was a lock.",
+   "keys": [
+    "never",
+    "lock"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "crown",
+     "env": "castle",
+     "light": "torch",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "It held the dunes back from the city.",
+   "keys": [
+    "held",
+    "dunes"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "desert",
+     "light": "dawn",
+     "cam": "push",
+     "time": "dusk",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Each king had paid with his years.",
+   "keys": [
+    "paid",
+    "years"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "elder",
+     "emotion": "sad",
+     "gaze": "down",
+     "light": "torch",
+     "side": "right",
+     "age": [
+      0.4,
+      1.0
+     ]
+    }
+   ],
+   "banner": "9 kings, 9 lives",
+   "banner_color": "purple"
+  },
+  {
+   "line": "His father's hair turned white at forty.",
+   "keys": [
+    "father",
+    "white"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "hourglass",
+     "env": "castle",
+     "light": "torch",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Idu's father had hidden it, to spare him.",
+   "keys": [
+    "hidden",
+    "spare"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "castle",
+     "light": "torch",
+     "density": 1.2,
+     "time": "dusk"
+    }
+   ]
+  },
+  {
+   "line": "Now the dunes stood at the gate.",
+   "keys": [
+    "dunes",
+    "gate"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "desert",
+     "light": "dawn",
+     "cam": "push",
+     "time": "dusk",
+     "obj": null
+    },
+    {
+     "type": "crowd",
+     "env": "castle",
+     "light": "fire",
+     "density": 1.4,
+     "time": "dusk"
+    }
+   ],
+   "banner": "Sand at the gate",
+   "banner_color": "red"
+  },
+  {
+   "line": "If Idu wears it, the city lives. His youth fades.",
+   "keys": [
+    "wears",
+    "fades"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "man",
+     "emotion": "worry",
+     "gaze": "left",
+     "light": "torch",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "line": "If he refuses, the dunes bury the city by dawn.",
+   "keys": [
+    "refuses",
+    "bury"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "desert",
+     "light": "dawn",
+     "cam": "pull",
+     "time": "dusk",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Would you wear it?",
+   "keys": [],
+   "shots": [
+    {
+     "type": "choice",
+     "env": "castle",
+     "a": [
+      "WEAR IT",
+      "Save the city. Give your years."
+     ],
+     "b": [
+      "REFUSE",
+      "Keep your youth. The city is buried."
+     ],
+     "question": "Would you wear it?"
+    }
+   ]
+  }
+ ],
+ "music": "ref_b",
+ "voice": "af_heart",
+ "turn": 6,
+ "climax": 11,
+ "speed": 0.88,
+ "voice_files": {
+  "0": "voice/crown_intro.mp3"
+ }
+}

@@ -1,0 +1,293 @@
+{
+ "title": "The Compass That Chose the Crew (1720s) #shorts",
+ "pill": "The Compass That Chose the Crew",
+ "pill_sub": "an old sailor's tale (fiction)",
+ "description": "A captain's compass leads every voyage to riches, but each trip leaves one bunk empty. Tonight it points at a girl. Would you sail or stay? Comment SAIL or STAY.\n\nOriginal fictional story, AI-generated. #shorts #darkhistory #sailors #storytime",
+ "tags": [
+  "shorts",
+  "age of sail",
+  "harbor",
+  "dark history",
+  "story",
+  "moral choice",
+  "animation",
+  "plot twist"
+ ],
+ "ig_caption": "Every voyage brought silver. And every voyage left one bunk empty. SAIL or STAY? Comment below #darkhistory #storytime #moralchoice #plottwist #sailors #animation",
+ "topic": "Harbor captain's compass picks which sailor never returns; each loss buys a hold of silver (fictional, moral choice)",
+ "seed": 31,
+ "beats": [
+  {
+   "line": "Captain Marn's compass never pointed north. Only at luck.",
+   "keys": [
+    "never",
+    "luck"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "harbor",
+     "light": "dawn",
+     "cam": "push",
+     "time": "dawn",
+     "obj": "ship"
+    }
+   ]
+  },
+  {
+   "line": "Her ship returned every year, hold full of silver.",
+   "keys": [
+    "silver",
+    "full"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "harbor",
+     "light": "dawn",
+     "density": 0.9,
+     "time": "dawn"
+    }
+   ]
+  },
+  {
+   "line": "Sailors fought for a place on her crew.",
+   "keys": [
+    "fought",
+    "crew"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "compass",
+     "env": "harbor",
+     "light": "dawn",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "But her ship always sailed home one bunk short.",
+   "keys": [
+    "always",
+    "short"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "harbor",
+     "light": "dawn",
+     "cam": "left",
+     "time": "dawn",
+     "obj": "ship"
+    }
+   ],
+   "banner": "1 bunk empty",
+   "banner_color": "red"
+  },
+  {
+   "line": "Nobody asked who stayed behind in the sea.",
+   "keys": [
+    "Nobody",
+    "behind"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "woman",
+     "emotion": "stern",
+     "gaze": "right",
+     "light": "dawn",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "line": "The harbor sang of luck. The silver spoke louder.",
+   "keys": [
+    "luck",
+    "silver"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "harbor",
+     "light": "dawn",
+     "density": 1.2,
+     "time": "dawn"
+    }
+   ]
+  },
+  {
+   "line": "Then the needle swung toward the cabin girl, Mara.",
+   "keys": [
+    "needle",
+    "Mara"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "compass",
+     "env": "harbor",
+     "light": "dawn",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Marn had always known whom it chose.",
+   "keys": [
+    "always",
+    "chose"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "harbor",
+     "light": "dawn",
+     "cam": "right",
+     "time": "dawn",
+     "obj": "ship"
+    }
+   ]
+  },
+  {
+   "line": "Each empty bunk had bought a full hold.",
+   "keys": [
+    "empty",
+    "bought"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "stranger",
+     "emotion": "sad",
+     "gaze": "down",
+     "light": "dawn",
+     "side": "right"
+    }
+   ],
+   "banner": "1 bunk = 1 hold",
+   "banner_color": "purple"
+  },
+  {
+   "line": "The luck was never luck. It was a price.",
+   "keys": [
+    "never",
+    "price"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "anchor",
+     "env": "harbor",
+     "light": "dawn",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Marn paid the families quietly, and no one asked.",
+   "keys": [
+    "paid",
+    "quietly"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "harbor",
+     "light": "dawn",
+     "density": 1.0,
+     "time": "dawn"
+    }
+   ]
+  },
+  {
+   "line": "The tide turns within the hour. The needle will not move.",
+   "keys": [
+    "hour",
+    "needle"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "harbor",
+     "light": "dawn",
+     "cam": "push",
+     "time": "dawn",
+     "obj": "ship"
+    },
+    {
+     "type": "prop",
+     "prop": "compass",
+     "env": "harbor",
+     "light": "dawn",
+     "cam": "push"
+    }
+   ],
+   "banner": "Tide in 1 hour",
+   "banner_color": "red"
+  },
+  {
+   "line": "If Mara sails, the ship returns rich.",
+   "keys": [
+    "sails",
+    "rich"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "woman",
+     "emotion": "worry",
+     "gaze": "left",
+     "light": "dawn",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "line": "If she stays, the ship sails home empty-handed.",
+   "keys": [
+    "stays",
+    "empty-handed"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "harbor",
+     "light": "dawn",
+     "cam": "pull",
+     "time": "dawn",
+     "obj": "ship"
+    }
+   ]
+  },
+  {
+   "line": "Would you sail?",
+   "keys": [],
+   "shots": [
+    {
+     "type": "choice",
+     "env": "harbor",
+     "a": [
+      "SAIL",
+      "Take the price. The crew gets rich."
+     ],
+     "b": [
+      "STAY",
+      "Keep Mara. The crew goes poor."
+     ],
+     "question": "Would you sail?"
+    }
+   ]
+  }
+ ],
+ "music": "ref_b",
+ "voice": "af_heart",
+ "turn": 6,
+ "climax": 11,
+ "speed": 0.88,
+ "voice_files": {
+  "0": "voice/compass_intro.mp3"
+ }
+}

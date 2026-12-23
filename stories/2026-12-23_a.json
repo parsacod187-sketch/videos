@@ -1,0 +1,296 @@
+{
+ "title": "The Hourglass That Never Emptied (1666) #shorts",
+ "pill": "The Hourglass That Never Emptied",
+ "pill_sub": "inspired by real history",
+ "description": "London, September 1666. A clockmaker's hourglass never runs out while the great fire spreads, and his apprentice learns why. Would you turn it or smash it? Comment TURN or SMASH.\n\nInspired by real history. Fictional characters, AI-generated. #shorts #darkhistory #1666 #storytime",
+ "tags": [
+  "shorts",
+  "1666",
+  "great fire of london",
+  "dark history",
+  "story",
+  "moral choice",
+  "animation",
+  "plot twist"
+ ],
+ "ig_caption": "One hourglass held back the fire. But every saved hour burned another street. TURN or SMASH? Comment below #darkhistory #1666 #storytime #moralchoice #plottwist #animation",
+ "topic": "1666 Great Fire of London backdrop; clockmaker's endless hourglass steals hours from other streets (inspired by real history, fictional characters, moral choice)",
+ "seed": 23,
+ "beats": [
+  {
+   "line": "In 1666, a London clockmaker's hourglass never ran empty.",
+   "keys": [
+    "1666",
+    "never"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "street",
+     "light": "torch",
+     "cam": "push",
+     "time": "dusk",
+     "obj": ""
+    }
+   ]
+  },
+  {
+   "line": "Neighbors came daily to watch the sand fall.",
+   "keys": [
+    "watch",
+    "sand"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "street",
+     "light": "torch",
+     "density": 0.8,
+     "time": "dusk"
+    }
+   ]
+  },
+  {
+   "line": "Master Hale kept it locked behind his shop glass.",
+   "keys": [
+    "Hale",
+    "locked"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "hourglass",
+     "env": "hall",
+     "light": "candle",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Then a fire began, one night in September.",
+   "keys": [
+    "fire",
+    "September"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "street",
+     "light": "fire",
+     "cam": "still",
+     "time": "night",
+     "obj": null
+    }
+   ],
+   "banner": "September 1666",
+   "banner_color": "amber"
+  },
+  {
+   "line": "Streets burned, but never Hale's narrow lane.",
+   "keys": [
+    "never",
+    "Hale's"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "man",
+     "emotion": "worry",
+     "gaze": "left",
+     "light": "fire",
+     "side": "left"
+    }
+   ],
+   "banner": "Fire: day 2",
+   "banner_color": "red"
+  },
+  {
+   "line": "Neighbors begged him to lead them to safety.",
+   "keys": [
+    "begged",
+    "safety"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "street",
+     "light": "fire",
+     "density": 1.2,
+     "time": "night"
+    }
+   ]
+  },
+  {
+   "line": "But his apprentice Tam saw the glass tremble.",
+   "keys": [
+    "Tam",
+    "tremble"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "hourglass",
+     "env": "hall",
+     "light": "candle",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "The fire skipped the lane whenever sand fell.",
+   "keys": [
+    "skipped",
+    "sand"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "street",
+     "light": "fire",
+     "cam": "left",
+     "time": "night",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Each grain was an hour stolen from elsewhere.",
+   "keys": [
+    "grain",
+    "stolen"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "woman",
+     "emotion": "fear",
+     "gaze": "right",
+     "light": "fire",
+     "side": "right"
+    }
+   ],
+   "banner": "1 grain = 1 hour",
+   "banner_color": "purple"
+  },
+  {
+   "line": "Every saved hour burned another street twice.",
+   "keys": [
+    "saved",
+    "twice"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "street",
+     "light": "fire",
+     "density": 1.4,
+     "time": "night"
+    }
+   ],
+   "banner": "2 streets burn",
+   "banner_color": "red"
+  },
+  {
+   "line": "Hale knew. He had counted every lane.",
+   "keys": [
+    "knew",
+    "counted"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "hourglass",
+     "env": "street",
+     "light": "fire",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "One last grain hung above the narrow neck.",
+   "keys": [
+    "last",
+    "grain"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "street",
+     "light": "fire",
+     "density": 1.4,
+     "time": "night"
+    },
+    {
+     "type": "prop",
+     "prop": "hourglass",
+     "env": "hall",
+     "light": "candle",
+     "cam": "push"
+    }
+   ],
+   "banner": "1 grain left",
+   "banner_color": "red"
+  },
+  {
+   "line": "Turn it, and Hale's lane lives. Another burns.",
+   "keys": [
+    "Turn",
+    "burns"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "man",
+     "emotion": "stern",
+     "gaze": "down",
+     "light": "fire",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "line": "Smash it, and the fire takes all equally.",
+   "keys": [
+    "Smash",
+    "equally"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "street",
+     "light": "fire",
+     "cam": "pull",
+     "time": "night",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Would you turn it?",
+   "keys": [],
+   "shots": [
+    {
+     "type": "choice",
+     "env": "street",
+     "a": [
+      "TURN IT",
+      "Spare your lane. Another burns."
+     ],
+     "b": [
+      "SMASH IT",
+      "Stop stealing hours. Fire takes all."
+     ],
+     "question": "Would you turn it?"
+    }
+   ]
+  }
+ ],
+ "music": "ref_b",
+ "voice": "af_heart",
+ "turn": 6,
+ "climax": 11,
+ "speed": 0.88,
+ "voice_files": {
+  "0": "voice/hourglass_intro.mp3"
+ }
+}
