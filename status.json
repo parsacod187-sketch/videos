@@ -187,6 +187,21 @@
       "t": "2026-12-23T04:10:12Z",
       "level": "ok",
       "msg": "hochgeladen: media/2026-12-23_2026-12-23_c.mp4 -> SFc49EgjMUQ"
+    },
+    {
+      "t": "2026-12-23T04:13:20.443769+00:00",
+      "level": "ok",
+      "msg": "Instagram: 3 Reels (2026-12-23 a/b/c) veroeffentlicht"
+    },
+    {
+      "t": "2026-12-23T04:13:20.443769+00:00",
+      "level": "ok",
+      "msg": "E-Mails: 3 von 3 gesendet"
+    },
+    {
+      "t": "2026-12-23T04:13:20.443769+00:00",
+      "level": "ok",
+      "msg": "ElevenLabs-Hook: 3 Takes ok; Videos je 63.3 s, QC/Audio OK"
     }
   ]
 }
