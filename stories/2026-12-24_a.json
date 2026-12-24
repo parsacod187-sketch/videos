@@ -1,0 +1,291 @@
+{
+ "title": "The Stranger Who Bought Pompeii (79 AD) #shorts",
+ "pill": "The Stranger Who Bought Pompeii",
+ "pill_sub": "inspired by real history",
+ "description": "Roman Pompeii, 79 AD. A stranger buys house after house and never moves in. A neighbor follows him and learns why. Would you stay? Comment LEAVE or STAY.\n\nInspired by real history. Fictional characters, AI-generated. #shorts #darkhistory #ancientrome #storytime",
+ "tags": [
+  "shorts",
+  "pompeii",
+  "ancient rome",
+  "dark history",
+  "story",
+  "moral choice",
+  "animation",
+  "plot twist"
+ ],
+ "ig_caption": "He paid double for every house. Then she followed him. LEAVE or STAY? Comment below #darkhistory #pompeii #storytime #moralchoice #plottwist #animation",
+ "topic": "Pompeii 79 AD backdrop; a stranger buys houses to make families leave before the mountain wakes (inspired by real history, fictional characters, moral choice)",
+ "seed": 11,
+ "music": "ref_b",
+ "voice": "af_heart",
+ "turn": 6,
+ "climax": 11,
+ "speed": 0.88,
+ "beats": [
+  {
+   "line": "A stranger paid double for every house in Pompeii.",
+   "keys": [
+    "double",
+    "Pompeii"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "street",
+     "light": "day",
+     "cam": "push",
+     "time": "day",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Families laughed, signed, and counted their silver.",
+   "keys": [
+    "laughed",
+    "silver"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "street",
+     "light": "day",
+     "density": 1.0,
+     "time": "day"
+    }
+   ]
+  },
+  {
+   "line": "Around the town well, neighbors argued about the offer.",
+   "keys": [
+    "well",
+    "offer"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "well",
+     "env": "street",
+     "light": "day",
+     "cam": "push",
+     "time": "day"
+    }
+   ]
+  },
+  {
+   "line": "By summer, forty houses had changed hands.",
+   "keys": [
+    "forty",
+    "houses"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "street",
+     "light": "day",
+     "cam": "left",
+     "time": "day",
+     "obj": null
+    }
+   ],
+   "banner": "40 sold",
+   "banner_color": "blue"
+  },
+  {
+   "line": "He paid in coins, then left every house empty.",
+   "keys": [
+    "coins",
+    "empty"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "coins",
+     "env": "street",
+     "light": "torch",
+     "cam": "push",
+     "time": "dusk"
+    }
+   ]
+  },
+  {
+   "line": "Neighbors whispered he meant to flatten the town.",
+   "keys": [
+    "whispered",
+    "flatten"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "street",
+     "light": "torch",
+     "density": 1.1,
+     "time": "dusk"
+    }
+   ],
+   "banner": "40 empty houses",
+   "banner_color": "red"
+  },
+  {
+   "line": "Livia followed him. Carts waited, filled with families who'd sold.",
+   "keys": [
+    "Livia",
+    "Carts"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "street",
+     "light": "torch",
+     "cam": "right",
+     "time": "night",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "He knew the mountain would wake. Nobody believed him.",
+   "keys": [
+    "mountain",
+    "Nobody"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "stranger",
+     "emotion": "sad",
+     "gaze": "down",
+     "light": "torch",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "line": "So he bought their homes, to make them leave.",
+   "keys": [
+    "bought",
+    "leave"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "coins",
+     "env": "street",
+     "light": "torch",
+     "cam": "push",
+     "time": "night"
+    }
+   ]
+  },
+  {
+   "line": "Every coin was his own life's savings.",
+   "keys": [
+    "Every",
+    "savings"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "street",
+     "light": "torch",
+     "density": 0.8,
+     "time": "night"
+    }
+   ]
+  },
+  {
+   "line": "Sixty families still slept, sure he was a fool.",
+   "keys": [
+    "Sixty",
+    "fool"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "man",
+     "emotion": "worry",
+     "gaze": "right",
+     "light": "torch",
+     "side": "right"
+    }
+   ],
+   "banner": "60 families left",
+   "banner_color": "red"
+  },
+  {
+   "line": "His silver ended tonight. The ground began to hum.",
+   "keys": [
+    "silver",
+    "hum"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "coins",
+     "env": "street",
+     "light": "fire",
+     "cam": "push",
+     "time": "night"
+    }
+   ],
+   "banner": "Silver gone",
+   "banner_color": "red"
+  },
+  {
+   "line": "If Livia left, her family lived.",
+   "keys": [
+    "left",
+    "lived"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "woman",
+     "emotion": "fear",
+     "gaze": "left",
+     "light": "fire",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "line": "If she stayed, she warned them without proof.",
+   "keys": [
+    "stayed",
+    "proof"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "street",
+     "light": "fire",
+     "cam": "still",
+     "time": "dusk",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Would you stay?",
+   "keys": [],
+   "shots": [
+    {
+     "type": "choice",
+     "env": "street",
+     "a": [
+      "LEAVE",
+      "Save your family. The street sleeps on."
+     ],
+     "b": [
+      "STAY",
+      "Warn the town. No proof, little time."
+     ],
+     "question": "Would you stay?"
+    }
+   ]
+  }
+ ],
+ "voice_files": {
+  "0": "voice/pompeii_intro.mp3"
+ }
+}

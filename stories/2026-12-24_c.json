@@ -1,0 +1,291 @@
+{
+ "title": "The Hidden Debt of Stonehallow Keep #shorts",
+ "pill": "The Debt of Stonehallow",
+ "pill_sub": "a medieval tale (fiction)",
+ "description": "The lord of Stonehallow never taxed his farmers. When he dies, his heir opens the one locked vault. Would you sell the keep? Comment SELL or KEEP.\n\nOriginal fictional story, AI-generated. #shorts #darkhistory #medieval #storytime",
+ "tags": [
+  "shorts",
+  "medieval",
+  "castle",
+  "dark history",
+  "story",
+  "moral choice",
+  "animation",
+  "plot twist"
+ ],
+ "ig_caption": "The old lord never taxed his farmers. The vault explains why. SELL or KEEP? Comment below #darkhistory #medieval #storytime #moralchoice #plottwist #animation",
+ "topic": "Stonehallow keep: dead lord secretly paid every village tax; heir inherits the debt (fictional, inheritance, moral choice)",
+ "seed": 13,
+ "music": "ref_b",
+ "voice": "af_heart",
+ "turn": 6,
+ "climax": 11,
+ "speed": 0.88,
+ "beats": [
+  {
+   "line": "The lord of Stonehallow never collected a single tax.",
+   "keys": [
+    "never",
+    "tax"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "castle",
+     "light": "day",
+     "cam": "push",
+     "time": "day",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Still, the king's collectors always left satisfied.",
+   "keys": [
+    "collectors",
+    "satisfied"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "castle",
+     "light": "day",
+     "density": 0.9,
+     "time": "day"
+    }
+   ]
+  },
+  {
+   "line": "Each winter the great bell rang once. Farmers slept easy.",
+   "keys": [
+    "bell",
+    "easy"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "bell",
+     "env": "castle",
+     "light": "day",
+     "cam": "push",
+     "time": "day"
+    }
+   ]
+  },
+  {
+   "line": "Then, one frosty dawn, the old lord died.",
+   "keys": [
+    "frosty",
+    "died"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "castle",
+     "light": "dawn",
+     "cam": "left",
+     "time": "dawn",
+     "obj": null
+    }
+   ],
+   "banner": "Lord dead",
+   "banner_color": "blue"
+  },
+  {
+   "line": "His heir arrived, a stranger raised far away.",
+   "keys": [
+    "heir",
+    "stranger"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "castle",
+     "light": "dawn",
+     "density": 0.6,
+     "time": "dawn"
+    }
+   ]
+  },
+  {
+   "line": "She found one locked vault, and a heavy key.",
+   "keys": [
+    "vault",
+    "key"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "key",
+     "env": "castle",
+     "light": "torch",
+     "cam": "push",
+     "time": "night"
+    }
+   ],
+   "banner": "1 locked vault",
+   "banner_color": "amber"
+  },
+  {
+   "line": "The vault held no gold. Only receipts, thousands of them.",
+   "keys": [
+    "no",
+    "receipts"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "castle",
+     "light": "torch",
+     "cam": "right",
+     "time": "night",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Every receipt was a village tax, paid by the lord.",
+   "keys": [
+    "village",
+    "paid"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "elder",
+     "emotion": "awe",
+     "gaze": "down",
+     "light": "torch",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "line": "He had emptied his treasury, year after year.",
+   "keys": [
+    "emptied",
+    "year"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "coins",
+     "env": "castle",
+     "light": "torch",
+     "cam": "push",
+     "time": "night"
+    }
+   ]
+  },
+  {
+   "line": "Not one farmer ever knew. He kept it secret.",
+   "keys": [
+    "farmer",
+    "secret"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "castle",
+     "light": "torch",
+     "density": 1.0,
+     "time": "dusk"
+    }
+   ]
+  },
+  {
+   "line": "Now the crown demanded everything owed, by midnight.",
+   "keys": [
+    "crown",
+    "midnight"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "man",
+     "emotion": "stern",
+     "gaze": "right",
+     "light": "torch",
+     "side": "right"
+    }
+   ],
+   "banner": "9,000 coins owed",
+   "banner_color": "red"
+  },
+  {
+   "line": "Only the keep itself could pay. Midnight was close.",
+   "keys": [
+    "keep",
+    "Midnight"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "bell",
+     "env": "castle",
+     "light": "fire",
+     "cam": "push",
+     "time": "night"
+    }
+   ],
+   "banner": "Midnight",
+   "banner_color": "red"
+  },
+  {
+   "line": "If she sold, the valley was free of debt.",
+   "keys": [
+    "sold",
+    "free"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "woman",
+     "emotion": "worry",
+     "gaze": "left",
+     "light": "fire",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "line": "If she kept it, farmers must pay, and may starve.",
+   "keys": [
+    "kept",
+    "starve"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "castle",
+     "light": "fire",
+     "cam": "still",
+     "time": "dusk",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Would you sell the keep?",
+   "keys": [],
+   "shots": [
+    {
+     "type": "choice",
+     "env": "castle",
+     "a": [
+      "SELL",
+      "The valley is saved. You lose your home."
+     ],
+     "b": [
+      "KEEP",
+      "Keep your inheritance. Farmers pay the price."
+     ],
+     "question": "Would you sell the keep?"
+    }
+   ]
+  }
+ ],
+ "voice_files": {
+  "0": "voice/stonehallow_intro.mp3"
+ }
+}

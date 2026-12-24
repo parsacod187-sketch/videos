@@ -1,0 +1,291 @@
+{
+ "title": "The Nine Ships That Never Sank #shorts",
+ "pill": "The Nine Ships That Never Sank",
+ "pill_sub": "an age-of-sail tale (fiction)",
+ "description": "Nine ships vanished from Port Selvane. Ten years later, one sailor returns with a letter that changes everything. Would you burn it? Comment BURN or SHARE.\n\nOriginal fictional story, AI-generated. #shorts #darkhistory #ageofsail #storytime",
+ "tags": [
+  "shorts",
+  "age of sail",
+  "harbor",
+  "dark history",
+  "story",
+  "moral choice",
+  "animation",
+  "plot twist"
+ ],
+ "ig_caption": "Nine ships vanished. One letter explains why. BURN or SHARE? Comment below #darkhistory #ageofsail #storytime #moralchoice #plottwist #animation",
+ "topic": "Age of sail: nine lost ships found a paradise island; letter either reunites widows or dooms the island (fictional, moral choice)",
+ "seed": 12,
+ "music": "ref_b",
+ "voice": "af_heart",
+ "turn": 6,
+ "climax": 11,
+ "speed": 0.88,
+ "beats": [
+  {
+   "line": "Nine ships sailed west from Port Selvane. None returned.",
+   "keys": [
+    "Nine",
+    "None"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "harbor",
+     "light": "dawn",
+     "cam": "push",
+     "time": "dawn",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Widows lined the quay every evening, waiting.",
+   "keys": [
+    "Widows",
+    "waiting"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "harbor",
+     "light": "torch",
+     "density": 1.0,
+     "time": "dusk"
+    }
+   ],
+   "banner": "9 ships lost",
+   "banner_color": "red"
+  },
+  {
+   "line": "The harbor master called the western sea cursed.",
+   "keys": [
+    "harbor",
+    "cursed"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "ship",
+     "env": "harbor",
+     "light": "torch",
+     "cam": "push",
+     "time": "dusk"
+    }
+   ]
+  },
+  {
+   "line": "Then, after ten years, a tenth ship came home.",
+   "keys": [
+    "ten",
+    "tenth"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "harbor",
+     "light": "day",
+     "cam": "left",
+     "time": "day",
+     "obj": null
+    }
+   ],
+   "banner": "Year 10",
+   "banner_color": "blue"
+  },
+  {
+   "line": "Only one sailor landed. He sought a widow named Maren.",
+   "keys": [
+    "sailor",
+    "Maren"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "harbor",
+     "light": "day",
+     "density": 0.7,
+     "time": "day"
+    }
+   ]
+  },
+  {
+   "line": "He pressed a sealed letter into her shaking hands.",
+   "keys": [
+    "letter",
+    "shaking"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "letter",
+     "env": "harbor",
+     "light": "day",
+     "cam": "push",
+     "time": "day"
+    }
+   ]
+  },
+  {
+   "line": "Her husband wasn't drowned. He had chosen to stay.",
+   "keys": [
+    "drowned",
+    "chosen"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "harbor",
+     "light": "dawn",
+     "cam": "right",
+     "time": "dawn",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Nine crews found an island, and refused to return.",
+   "keys": [
+    "island",
+    "refused"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "woman",
+     "emotion": "awe",
+     "gaze": "left",
+     "light": "dawn",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "line": "Nine ships rested in a quiet green bay.",
+   "keys": [
+    "Nine",
+    "quiet"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "ship",
+     "env": "harbor",
+     "light": "dawn",
+     "cam": "push",
+     "time": "dawn"
+    }
+   ]
+  },
+  {
+   "line": "He sailed back for one reason: to ask for silence.",
+   "keys": [
+    "back",
+    "silence"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "anchor",
+     "env": "harbor",
+     "light": "day",
+     "cam": "push",
+     "time": "dusk"
+    }
+   ]
+  },
+  {
+   "line": "Merchants already hunted for any sign of the fleet.",
+   "keys": [
+    "Merchants",
+    "hunted"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "harbor",
+     "light": "torch",
+     "density": 1.3,
+     "time": "dusk"
+    }
+   ],
+   "banner": "Silver hunters",
+   "banner_color": "amber"
+  },
+  {
+   "line": "The harbor master wanted her letter before sunset.",
+   "keys": [
+    "letter",
+    "sunset"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "letter",
+     "env": "harbor",
+     "light": "torch",
+     "cam": "push",
+     "time": "dusk"
+    }
+   ],
+   "banner": "Sunset deadline",
+   "banner_color": "red"
+  },
+  {
+   "line": "Burn it, and nine widows mourn for nothing.",
+   "keys": [
+    "Burn",
+    "mourn"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "old_woman",
+     "emotion": "sad",
+     "gaze": "down",
+     "light": "torch",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "line": "Share it, and merchants swarm paradise.",
+   "keys": [
+    "Share",
+    "swarm"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "harbor",
+     "light": "torch",
+     "cam": "still",
+     "time": "dusk",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Would you burn the letter?",
+   "keys": [],
+   "shots": [
+    {
+     "type": "choice",
+     "env": "harbor",
+     "a": [
+      "BURN",
+      "The island stays free. Families keep grieving."
+     ],
+     "b": [
+      "SHARE",
+      "Families reunite. The island is overrun."
+     ],
+     "question": "Would you burn the letter?"
+    }
+   ]
+  }
+ ],
+ "voice_files": {
+  "0": "voice/ships_intro.mp3"
+ }
+}
