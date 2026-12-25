@@ -1,0 +1,34 @@
+# "In this town..."-Videos (Kloetzchen-3D, seit 2026-12-25)
+Eigene Figuren und eigene Stadt, komplett selbst gerendert (three.js), Erzaehler lokal (Kokoro), Musik und Effekte selbst synthetisiert. Kostet nichts.
+Alles im Video ist ENGLISCH. NIE "Roblox", andere Spielemarken, deren Logos oder Original-Figuren verwenden (Titel, Tags, Schilder, Text): Roblox erlaubt Logo und klassische Avatare in kommerziellen Inhalten nicht. make.py bricht dann ab.
+
+## Ablauf
+1. `town/topics.json` lesen, nichts wiederholen (auch keine aehnliche Regel und keinen aehnlichen Twist).
+2. Stories mit der Kurzschreibweise schreiben: eigenes Python-Skript, `sys.path.insert(0,'town'); from dsl import *`, Muster `town/beispiel.py` komplett lesen. Ergebnis: `town/stories/<datum>_town_a|b|c.json`.
+3. `OUT=/home/claude/out python3 town/make.py town/stories/<slug>.json --preview` -> prueft Story, baut Ton, erzeugt ein Bild je Einstellung in `out/<slug>_town/pv/`. JEDES Bild ansehen (Kontaktbogen `preview.jpg`), Fehler beheben.
+4. Rendern ohne `--preview` (ca. 7 Minuten je Video, nacheinander, im Hintergrund mit nohup).
+5. `python3 town/check.py town/stories/<slug>.json out/<slug>.mp4` muss `TOWN OK` melden. HINWEISE ansehen: Zahlen ("9,000" statt "nine thousand") sind harmlos, sonst Schreibweise ueber `spoken=` anpassen.
+Pakete: `pip install --break-system-packages soundfile kokoro-onnx sherpa-onnx`. Modelle werden beim ersten Lauf geladen. Playwright/Chromium ist vorinstalliert.
+
+## Story-Regeln (das Wichtigste)
+- 24-28 Zeilen, 60-80 s, Ich-Erzaehler (Kind), kurze gesprochene Saetze, hoechstens 16 Woerter je Zeile.
+- Zeile 0 = verruecktester Moment der Geschichte ("My whole town is floating away, and it's because I was polite."). Zeile 1 oder 2 = die Regel: "In this town, ...". Genau EINE Regel, absurd, sofort sichtbar, haengt an etwas Alltaeglichem und hat einen Preis.
+- Aufbau: Regel -> 3-4 schnelle, komische Beispiele -> warum der Erzaehler ein Problem damit hat -> "But then..." -> Lage eskaliert in sichtbaren Schritten -> TWIST -> Loesung, die die Regel clever benutzt -> letzte Zeile = Cliffhanger, der den Anfang umdreht oder ein neues Problem oeffnet. Keine Moral am Ende.
+- Der Twist deutet etwas um, das vorher schon zu sehen war (der unhoefliche Buergermeister haelt alle Seile; die Zahl ist ein Lieferdatum, der verschwundene Laeufer steht im Karton). Alles, was die Loesung braucht, vorher einbauen.
+- Danach Logik gegenlesen: Wer weiss was, wer ist wo, widerspricht sich etwas?
+- Pro Tag mischen: mindestens eine lustige (`mood` silly) und eine spannende (`mood` spooky). Dritte frei. Jugendfrei, kein Blut, keine Waffen, keine echten Personen.
+- Jede Zeile zeigt genau das, was gesagt wird. Bei Zeilen ueber 3 s zwei Einstellungen. Nie zweimal dieselbe Einstellung hintereinander.
+- Pointen Luft geben: `pre`/`post` (Sekunden Pause), `silence=[Zeilen]` schaltet die Musik weg, `music_changes=[[Zeile, mood]]`, `twist=Zeilenindex`.
+
+## Bausteine
+`L(text, S(...), S(...), who=, spoken=, pre=, post=, speed=)`; `S(set, cam, [A(...)], [O(...)], time=, fx=, fxat=[x,y,z], fxt=, sfx=['pop',['thud',.6]], shake=, shakedecay=1, flash=1, vignette=.5, tint=, ropes=[[figur, figur oder [x,y,z]]], big=dict(text=,color=), setopt=, w=Anteil)`
+`A(figur, x, z, anim, face, ry=Grad)`: x etwa -2..2 (Hochformat ist schmal), ry 0 = schaut zur Kamera, 90 = nach rechts, -90 = nach links. `[von, bis]` animiert x, y, z, ry, rz, scale; `t0`, `dur`, `ease` pop|in|lin; `face=['shock','happy']` wechselt; `tag='123'` oder Liste = Text ueber dem Kopf; `hold='gift'` oder `dict(o=,scale=,y=,z=)`: Hoehe y so waehlen, dass das Gesicht frei bleibt (Torte .95, Geldsack .62).
+- anim: idle walk run jump cheer wave scared float point pointup hold strain sit eat laugh dance ballet lie fall sneeze hug creep handsup freeze
+- face: happy laugh shock scared sad cry angry smug neutral sleepy evil love frozen
+- set: street bank townhall school park room kitchen class jail sky shelf void; time: day sunset night inside spooky storm
+- cam: wide full mid close face low high top sky far, mit `cam(name, figurindex, 'push|pull|left|right|orbit|zoom|rise|spin|none', x=, y=, d=, rise=)`. Ohne Figurindex passt die Kamera automatisch alle ins Bild (`bg=1` bei Hintergrund-Dingen).
+- Dinge: tree house shop sign float_text car lamp mailbox bench table chair cake food moneybag flower pepper bars gift megaphone bed clock door boxpack coin rock crate phone balloon slippers ufo statue
+- fx: confetti rain money dust hearts sneeze snow sparkle smoke; sfx: siehe `SFX` in audio.py; mood: silly spooky chase sweet
+- Stammfiguren in `cast.json` (baker teacher runner girl bully grandma mom), eigene Figuren in `cast` der Story: skin light|tan|brown|dark, shirt, pants, shoes, hair short|spiky|long|bun|pigtails|sides|bald, hairColor, hat top|cop|beanie|chef|helmet|cap|crown|party, beard, stache, glasses, mask, tie, badge, apron, stripes, logo, dress, belly, lash, kind dog|pigeon, voice=dict(voice=,pitch=,speed=).
+- Der Erzaehler `me` bekommt in jeder Story ein anderes Aussehen. Stimmen: am_puck (Kind), am_onyx/am_fenrir (tief), am_michael, af_heart, af_bella, af_sky.
+- Fehlt ein Ding oder Ort: in `town.js` bei OBJ/SETS ergaenzen (nur hinzufuegen), nicht um die Luecke herumschreiben.

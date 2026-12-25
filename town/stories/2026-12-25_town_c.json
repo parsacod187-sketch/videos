@@ -1,0 +1,1436 @@
+{
+ "title": "In This Town, Sneezing Swaps Your Body 🤧 #shorts",
+ "topic": "Every sneeze swaps bodies with the closest person; allergic kid swaps with a robber, final reveal mom is not mom",
+ "mood": "silly",
+ "twist": 22,
+ "music_changes": [
+  [
+   8,
+   "chase"
+  ],
+  [
+   14,
+   "silly"
+  ],
+  [
+   21,
+   "spooky"
+  ]
+ ],
+ "silence": [
+  10,
+  23
+ ],
+ "description": "In this town, one sneeze and you swap bodies with the closest person. And I'm allergic to everything. So who have I been hugging?\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
+ "tags": [
+  "shorts",
+  "in this town",
+  "story",
+  "funny story",
+  "plot twist",
+  "animation",
+  "3d animation",
+  "storytime"
+ ],
+ "caption": "I'm in jail. My body is at home eating lasagna. 🤧 Who would YOU swap with? #inthistown #storytime #plottwist #funny #animation",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c"
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285"
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light"
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8",
+   "voice": {
+    "voice": "af_heart",
+    "pitch": 1.0,
+    "speed": 1.05
+   }
+  },
+  "me": {
+   "shirt": "#ff6b3d",
+   "logo": "A",
+   "hair": "short",
+   "hairColor": "#e0a040",
+   "skin": "light",
+   "pants": "#3c5a99",
+   "shoes": "#ffffff"
+  },
+  "robber": {
+   "shirt": "#2a2d38",
+   "stripes": "#e8eaf0",
+   "hat": "beanie",
+   "mask": 1,
+   "skin": "tan",
+   "beard": "#3a2a20",
+   "pants": "#22242c",
+   "shoes": "#111",
+   "voice": {
+    "voice": "am_fenrir",
+    "pitch": 0.95,
+    "speed": 1.1
+   }
+  },
+  "cop": {
+   "shirt": "#2f56b0",
+   "badge": 1,
+   "hat": "cop",
+   "hair": "sides",
+   "stache": "#3a2a20",
+   "skin": "brown",
+   "pants": "#1d2c55",
+   "shoes": "#111",
+   "voice": {
+    "voice": "am_michael",
+    "pitch": 0.94,
+    "speed": 1.12
+   }
+  },
+  "dog": {
+   "kind": "dog",
+   "voice": {
+    "voice": "af_heart",
+    "pitch": 1.0,
+    "speed": 1.0
+   }
+  },
+  "pigeon": {
+   "kind": "pigeon"
+  },
+  "plumber": {
+   "shirt": "#d8433c",
+   "apron": "#2f6fd6",
+   "hat": "helmet",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "pants": "#2f6fd6",
+   "belly": 1
+  },
+  "ballerina": {
+   "shirt": "#ffb3d1",
+   "dress": "#ff8fbf",
+   "hair": "bun",
+   "hairColor": "#2a1c18",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#ffd9e8"
+  },
+  "momdeep": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8",
+   "voice": {
+    "voice": "am_onyx",
+    "pitch": 0.9,
+    "speed": 1.0
+   }
+  },
+  "bride": {
+   "shirt": "#ffffff",
+   "dress": "#ffffff",
+   "hair": "long",
+   "hairColor": "#e0a040",
+   "lash": 1,
+   "skin": "light",
+   "hat": "crown"
+  },
+  "groom": {
+   "shirt": "#20242f",
+   "tie": "#ffffff",
+   "hair": "short",
+   "skin": "dark",
+   "pants": "#20242f"
+  }
+ },
+ "narrator": {
+  "voice": "am_puck",
+  "pitch": 1.16,
+  "speed": 1.01
+ },
+ "lines": [
+  {
+   "say": "I'm in jail right now. But my body is at home, eating lasagna.",
+   "shots": [
+    {
+     "set": "jail",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "robber",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "cry",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "bars",
+       "x": 0,
+       "z": 1.35
+      }
+     ],
+     "sfx": [
+      "door"
+     ]
+    },
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": -0.3,
+       "anim": "eat",
+       "face": "evil",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "table",
+       "x": 0,
+       "z": 1.0
+      },
+      {
+       "o": "chair",
+       "x": 0,
+       "z": -0.4
+      },
+      {
+       "o": "food",
+       "x": 0,
+       "z": 1.0,
+       "y": 1.45
+      }
+     ],
+     "sfx": [
+      [
+       "ding",
+       0.05
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "In this town, when you sneeze, you swap bodies with the closest person.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "girl",
+       "x": -1.1,
+       "z": 0,
+       "anim": "sneeze",
+       "face": "laugh",
+       "ry": 50
+      },
+      {
+       "c": "runner",
+       "x": 1.1,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "happy",
+        "shock"
+       ],
+       "ry": -50
+      }
+     ],
+     "objs": [],
+     "fx": "sneeze",
+     "fxat": [
+      -0.6,
+      2.6,
+      0.6
+     ],
+     "fxt": 1.0,
+     "sfx": [
+      [
+       "sneeze",
+       0.9
+      ],
+      [
+       "pop",
+       1.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "That's why everybody walks ten feet apart.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "high",
+      "move": "left",
+      "d": 12
+     },
+     "actors": [
+      {
+       "c": "teacher",
+       "x": [
+        -3,
+        -2
+       ],
+       "z": 1.4,
+       "anim": "walk",
+       "face": "scared",
+       "ry": 90
+      },
+      {
+       "c": "baker",
+       "x": [
+        -0.4,
+        0.6
+       ],
+       "z": -1.8,
+       "anim": "walk",
+       "face": "scared",
+       "ry": 90
+      },
+      {
+       "c": "bully",
+       "x": [
+        3,
+        2
+       ],
+       "z": 1.6,
+       "anim": "walk",
+       "face": "scared",
+       "ry": -90
+      }
+     ],
+     "objs": []
+    }
+   ]
+  },
+  {
+   "say": "Weddings are done by megaphone.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "bride",
+       "x": -2,
+       "z": -0.4,
+       "anim": "hold",
+       "face": "laugh",
+       "ry": 80,
+       "hold": {
+        "o": "megaphone",
+        "y": 2.4,
+        "z": 0.95
+       }
+      },
+      {
+       "c": "groom",
+       "x": 2,
+       "z": -0.4,
+       "anim": "hold",
+       "face": "love",
+       "ry": -80,
+       "hold": {
+        "o": "megaphone",
+        "y": 2.4,
+        "z": 0.95
+       }
+      }
+     ],
+     "objs": [],
+     "fx": "hearts",
+     "fxat": [
+      0,
+      2,
+      0
+     ],
+     "sfx": [
+      "cheer"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And me? I'm allergic to absolutely everything.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.6,
+       "anim": "scared",
+       "face": "cry",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "flower",
+       "x": -1.3,
+       "z": 0.4,
+       "scale": 1.2
+      },
+      {
+       "o": "flower",
+       "x": 1.3,
+       "z": 0.2,
+       "scale": 1.4,
+       "color": "#ffd75e"
+      }
+     ],
+     "sfx": [
+      [
+       "wah",
+       0.6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "This week I've been a plumber, a ballerina, and a pigeon.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "full",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "plumber",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "set": "park",
+     "cam": {
+      "p": "full",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "ballerina",
+       "x": 0,
+       "z": 0,
+       "anim": "ballet",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "set": "street",
+     "cam": {
+      "p": "full",
+      "move": "push",
+      "d": 5,
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "pigeon",
+       "x": 0,
+       "z": 0,
+       "anim": "jump",
+       "face": "shock",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "bench",
+       "x": 0,
+       "z": -1.6
+      }
+     ],
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I spent four hours as that pigeon. I've seen things. I've eaten things.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "d": 4.6,
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "pigeon",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": -25
+      }
+     ],
+     "objs": [
+      {
+       "o": "food",
+       "x": 0.9,
+       "z": 0.6
+      }
+     ],
+     "sfx": [
+      [
+       "wah",
+       1.6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "On Friday, I was walking past the bank, minding my business.",
+   "shots": [
+    {
+     "set": "bank",
+     "cam": {
+      "p": "full",
+      "move": "left",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": [
+        -1.2,
+        0.4
+       ],
+       "z": 1.4,
+       "anim": "walk",
+       "face": "happy",
+       "ry": 60
+      }
+     ],
+     "objs": []
+    }
+   ]
+  },
+  {
+   "say": "Then a robber ran out with a giant bag of money.",
+   "shots": [
+    {
+     "set": "bank",
+     "cam": {
+      "p": "full",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "robber",
+       "x": 0.3,
+       "z": [
+        -4.5,
+        0.8
+       ],
+       "anim": "run",
+       "face": "evil",
+       "ry": 0,
+       "hold": {
+        "o": "moneybag",
+        "scale": 0.75,
+        "y": 0.62,
+        "z": 1.0
+       }
+      }
+     ],
+     "objs": [],
+     "fx": "money",
+     "sfx": [
+      "siren"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And right between us, there was a flower.",
+   "shots": [
+    {
+     "set": "bank",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.5,
+       "z": 0,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 60
+      },
+      {
+       "c": "robber",
+       "x": 1.6,
+       "z": 0,
+       "anim": "idle",
+       "face": "angry",
+       "ry": -60
+      }
+     ],
+     "objs": [
+      {
+       "o": "flower",
+       "x": 0,
+       "z": 0.5,
+       "scale": 1.5
+      }
+     ],
+     "sfx": [
+      [
+       "sparkle",
+       0.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Ah... ah... ACHOO!",
+   "shots": [
+    {
+     "set": "bank",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -0.4,
+       "z": 0,
+       "anim": "sneeze",
+       "face": [
+        "scared",
+        "laugh"
+       ],
+       "ry": 48,
+       "faceat": 0.6
+      }
+     ],
+     "objs": [],
+     "fx": "sneeze",
+     "fxat": [
+      0.2,
+      2.5,
+      0.7
+     ],
+     "fxt": 0.9,
+     "sfx": [
+      [
+       "sneeze",
+       0.85
+      ]
+     ],
+     "shake": 0.8
+    }
+   ],
+   "spoken": "Ah, ah, achoo!",
+   "post": 0.35
+  },
+  {
+   "say": "Suddenly, I was the one holding the money.",
+   "shots": [
+    {
+     "set": "bank",
+     "cam": {
+      "p": "mid",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "robber",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "shock",
+       "ry": 0,
+       "hold": {
+        "o": "moneybag",
+        "scale": 0.75,
+        "y": 0.62,
+        "z": 1.0
+       }
+      }
+     ],
+     "objs": [],
+     "flash": 1,
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And the robber was wearing my face, and waving goodbye.",
+   "shots": [
+    {
+     "set": "bank",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "wave",
+       "face": "evil",
+       "ry": 0
+      }
+     ],
+     "objs": []
+    },
+    {
+     "set": "bank",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": [
+        0,
+        3.4
+       ],
+       "z": -1,
+       "anim": "run",
+       "face": "laugh",
+       "ry": 120
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "whoosh"
+     ],
+     "w": 0.7
+    }
+   ]
+  },
+  {
+   "say": "Freeze! You're under arrest!",
+   "shots": [
+    {
+     "set": "bank",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "cop",
+       "x": -1.2,
+       "z": 0.4,
+       "anim": "point",
+       "face": "angry",
+       "ry": 65
+      },
+      {
+       "c": "robber",
+       "x": 1.2,
+       "z": 0,
+       "anim": "handsup",
+       "face": "scared",
+       "ry": -50
+      }
+     ],
+     "objs": [
+      {
+       "o": "car",
+       "x": -3.6,
+       "z": -2.6,
+       "police": 1,
+       "ry": 40,
+       "bg": 1
+      }
+     ],
+     "sfx": [
+      "siren"
+     ]
+    }
+   ],
+   "who": "cop"
+  },
+  {
+   "say": "I said, officer, I'm eleven. He did not believe me.",
+   "shots": [
+    {
+     "set": "bank",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "robber",
+       "x": 0,
+       "z": 0,
+       "anim": "handsup",
+       "face": "cry",
+       "ry": 0
+      }
+     ],
+     "objs": []
+    },
+    {
+     "set": "jail",
+     "cam": {
+      "p": "full",
+      "move": "pull",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "robber",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "cry",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "bars",
+       "x": 0,
+       "z": 1.35
+      }
+     ],
+     "sfx": [
+      "door"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "So I asked for one last meal. With extra pepper.",
+   "shots": [
+    {
+     "set": "jail",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "robber",
+       "x": -1,
+       "z": 0,
+       "anim": "hold",
+       "face": "smug",
+       "ry": 40,
+       "hold": {
+        "o": "pepper",
+        "scale": 0.7,
+        "y": 1.3
+       }
+      },
+      {
+       "c": "cop",
+       "x": 1.3,
+       "z": 0.1,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": -50
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      [
+       "ding",
+       1.4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "ACHOO!",
+   "shots": [
+    {
+     "set": "jail",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "robber",
+       "x": -1,
+       "z": 0,
+       "anim": "sneeze",
+       "face": "laugh",
+       "ry": 40
+      },
+      {
+       "c": "cop",
+       "x": 1.3,
+       "z": 0.1,
+       "anim": "idle",
+       "face": [
+        "neutral",
+        "shock"
+       ],
+       "ry": -50
+      }
+     ],
+     "objs": [],
+     "fx": "sneeze",
+     "fxat": [
+      -0.5,
+      2.5,
+      0.6
+     ],
+     "fxt": 0.3,
+     "sfx": [
+      [
+       "sneeze",
+       0.25
+      ],
+      [
+       "pop",
+       0.6
+      ]
+     ],
+     "shake": 0.8
+    }
+   ],
+   "spoken": "Achoo!",
+   "post": 0.35
+  },
+  {
+   "say": "Now I was the cop. So I locked the cell and drove home.",
+   "shots": [
+    {
+     "set": "jail",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "cop",
+       "x": 0,
+       "z": 2.2,
+       "anim": "wave",
+       "face": "laugh",
+       "ry": 0
+      },
+      {
+       "c": "robber",
+       "x": 0,
+       "z": -0.4,
+       "anim": "scared",
+       "face": "angry",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "bars",
+       "x": 0,
+       "z": 1.2
+      }
+     ],
+     "sfx": [
+      "door"
+     ]
+    },
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "left"
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "car",
+       "x": [
+        -3.5,
+        3.5
+       ],
+       "z": 0,
+       "police": 1,
+       "ry": 90,
+       "ease": "lin"
+      }
+     ],
+     "sfx": [
+      "siren"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "There I was, at the table. Eating my own dinner.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "full",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": -0.3,
+       "anim": "eat",
+       "face": "evil",
+       "ry": 0
+      },
+      {
+       "c": "mom",
+       "x": 2.2,
+       "z": -0.6,
+       "anim": "idle",
+       "face": "happy",
+       "ry": -40
+      }
+     ],
+     "objs": [
+      {
+       "o": "table",
+       "x": 0,
+       "z": 1.0
+      },
+      {
+       "o": "chair",
+       "x": 0,
+       "z": -0.4
+      },
+      {
+       "o": "food",
+       "x": 0,
+       "z": 1.0,
+       "y": 1.45
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "One more pinch of pepper, and ACHOO! I was finally me again.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "cop",
+       "x": -1.2,
+       "z": 0.6,
+       "anim": "sneeze",
+       "face": "laugh",
+       "ry": 50
+      },
+      {
+       "c": "me",
+       "x": 1.2,
+       "z": 0.2,
+       "anim": "idle",
+       "face": [
+        "evil",
+        "shock"
+       ],
+       "ry": -50
+      }
+     ],
+     "objs": [],
+     "fx": "sneeze",
+     "fxat": [
+      -0.6,
+      2.5,
+      0.8
+     ],
+     "fxt": 0.9,
+     "sfx": [
+      [
+       "sneeze",
+       1.1
+      ]
+     ],
+     "shake": 0.5
+    },
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.3,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "flash": 1,
+     "fx": "confetti",
+     "sfx": [
+      "pop",
+      "cheer"
+     ],
+     "w": 0.7
+    }
+   ]
+  },
+  {
+   "say": "I hugged my mom so hard. I said, you won't believe my day.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -0.55,
+       "z": 0.2,
+       "anim": "hug",
+       "face": "love",
+       "ry": 70
+      },
+      {
+       "c": "mom",
+       "x": 0.75,
+       "z": 0,
+       "anim": "hug",
+       "face": "happy",
+       "ry": -70
+      }
+     ],
+     "objs": [],
+     "fx": "hearts",
+     "fxat": [
+      0,
+      2,
+      0
+     ],
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "She smiled. And then I heard crying, under the table.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "face",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "happy",
+        "evil"
+       ],
+       "ry": 0,
+       "faceat": 0.35
+      }
+     ],
+     "objs": [],
+     "vignette": 0.4
+    },
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "d": 6,
+      "y": 0.1,
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "dog",
+       "x": 0,
+       "z": 1.6,
+       "anim": "idle",
+       "face": "cry",
+       "ry": -15
+      }
+     ],
+     "objs": [
+      {
+       "o": "table",
+       "x": 0,
+       "z": 0.6,
+       "w": 4
+      }
+     ],
+     "sfx": [
+      [
+       "bark",
+       0.3
+      ]
+     ],
+     "vignette": 0.45
+    }
+   ]
+  },
+  {
+   "say": "It was our dog. And he was crying in my mom's voice.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "d": 4.6,
+      "x": 0.1,
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "dog",
+       "x": 0,
+       "z": 1.6,
+       "anim": "idle",
+       "face": "cry",
+       "ry": -10
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "heartbeat"
+     ],
+     "vignette": 0.55
+    }
+   ],
+   "post": 0.2
+  },
+  {
+   "say": "Sweetie? That's not me.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "d": 4.0,
+      "x": 0.1,
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "dog",
+       "x": 0,
+       "z": 1.6,
+       "anim": "idle",
+       "face": "scared",
+       "ry": -10
+      }
+     ],
+     "objs": [],
+     "vignette": 0.6
+    }
+   ],
+   "who": "dog",
+   "post": 0.35
+  },
+  {
+   "say": "So who have I been hugging?",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -0.5,
+       "z": 0.4,
+       "anim": "hug",
+       "face": "shock",
+       "ry": 20
+      },
+      {
+       "c": "momdeep",
+       "x": 0.8,
+       "z": 0,
+       "anim": "hug",
+       "face": "evil",
+       "ry": -40
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "boom"
+     ],
+     "vignette": 0.55
+    }
+   ],
+   "post": 0.15
+  },
+  {
+   "say": "Woof.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "face",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "momdeep",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "evil",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "vignette": 0.6,
+     "sfx": [
+      [
+       "boom",
+       0.1
+      ]
+     ]
+    }
+   ],
+   "who": "momdeep",
+   "pre": 0.2,
+   "post": 0.6
+  }
+ ]
+}

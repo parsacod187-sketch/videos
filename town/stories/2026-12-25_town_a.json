@@ -1,0 +1,1681 @@
+{
+ "title": "In This Town, Saying Thank You Is Dangerous 🎈 #shorts",
+ "topic": "Every thank you lifts you off the ground; the rude mayor is secretly the anchor holding the whole town",
+ "mood": "silly",
+ "twist": 16,
+ "music_changes": [
+  [
+   15,
+   "spooky"
+  ],
+  [
+   18,
+   "chase"
+  ],
+  [
+   22,
+   "sweet"
+  ],
+  [
+   24,
+   "silly"
+  ]
+ ],
+ "silence": [
+  14,
+  23
+ ],
+ "description": "In this town, every thank you lifts you one foot off the ground. So why has the mayor never said it? What would you do with the ropes?\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
+ "tags": [
+  "shorts",
+  "in this town",
+  "story",
+  "funny story",
+  "plot twist",
+  "animation",
+  "3d animation",
+  "storytime"
+ ],
+ "caption": "He never said thank you. Then I saw his hands. 🎈 Would YOU hold the ropes? #inthistown #storytime #plottwist #funny #animation",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c"
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285"
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light"
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8"
+  },
+  "me": {
+   "shirt": "#ffcf3f",
+   "logo": "P",
+   "hair": "short",
+   "hairColor": "#5a3320",
+   "skin": "tan",
+   "pants": "#2f6fd6",
+   "shoes": "#ff4d4d"
+  },
+  "dog": {
+   "kind": "dog"
+  },
+  "mayor": {
+   "shirt": "#2b2f3d",
+   "tie": "#c0273d",
+   "hat": "top",
+   "hair": "sides",
+   "hairColor": "#8a8f9c",
+   "stache": "#8a8f9c",
+   "skin": "light",
+   "pants": "#2b2f3d",
+   "belly": 1,
+   "shoes": "#15161c",
+   "voice": {
+    "voice": "am_onyx",
+    "pitch": 0.96,
+    "speed": 1.08
+   }
+  },
+  "crowd": {
+   "shirt": "#19c37d",
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 1.05,
+    "speed": 1.0
+   }
+  }
+ },
+ "lines": [
+  {
+   "say": "My whole town is floating away, and it's because I was polite.",
+   "shots": [
+    {
+     "set": "sky",
+     "cam": {
+      "p": "full",
+      "move": "orbit",
+      "d": 9,
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "float",
+       "face": "shock",
+       "ry": 0,
+       "y": [
+        0,
+        2
+       ]
+      },
+      {
+       "c": "baker",
+       "x": -2.3,
+       "z": -3,
+       "anim": "float",
+       "face": "scared",
+       "ry": 30,
+       "y": [
+        1,
+        4
+       ]
+      },
+      {
+       "c": "girl",
+       "x": 2.4,
+       "z": -4,
+       "anim": "float",
+       "face": "laugh",
+       "ry": -30,
+       "y": [
+        -1,
+        3
+       ]
+      },
+      {
+       "c": "teacher",
+       "x": -3.2,
+       "z": -9,
+       "anim": "float",
+       "face": "scared",
+       "ry": 0,
+       "y": [
+        3,
+        6
+       ]
+      },
+      {
+       "c": "runner",
+       "x": 3.4,
+       "z": -10,
+       "anim": "float",
+       "face": "shock",
+       "ry": 0,
+       "y": [
+        0,
+        5
+       ]
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": 3.8,
+       "z": -15,
+       "y": [
+        -7,
+        -1.5
+       ],
+       "rz": [
+        0,
+        14
+       ]
+      },
+      {
+       "o": "car",
+       "x": -2.6,
+       "z": -9,
+       "y": [
+        -5,
+        -1.6
+       ],
+       "rz": [
+        0,
+        -20
+       ],
+       "ry": 60
+      }
+     ],
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "See, in this town, every thank you lifts you one foot off the ground.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "full",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "wave",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": []
+    },
+    {
+     "set": "street",
+     "cam": {
+      "p": "full",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "girl",
+       "x": -1.1,
+       "z": 0,
+       "anim": "hold",
+       "face": "happy",
+       "ry": 60,
+       "hold": {
+        "o": "flower",
+        "scale": 0.7
+       }
+      },
+      {
+       "c": "teacher",
+       "x": 1.1,
+       "z": 0,
+       "anim": "float",
+       "face": "happy",
+       "ry": -60,
+       "y": [
+        0,
+        1.2
+       ],
+       "t0": 0.5,
+       "ease": "pop"
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      [
+       "pop",
+       0.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Say it at breakfast, and you eat on the ceiling.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "full",
+      "move": "push",
+      "y": -4.6,
+      "d": 9.5,
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "eat",
+       "face": [
+        "happy",
+        "shock"
+       ],
+       "ry": 0,
+       "y": 7.4,
+       "rz": 180,
+       "hold": {
+        "o": "food",
+        "y": 1.35,
+        "z": 1.1
+       }
+      },
+      {
+       "c": "mom",
+       "x": -1.5,
+       "z": -1.2,
+       "anim": "idle",
+       "face": "angry",
+       "ry": 20,
+       "look": [
+        0,
+        -0.4
+       ]
+      }
+     ],
+     "objs": [],
+     "setopt": {
+      "ceil": 7.4
+     },
+     "sfx": [
+      "boing"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The only way back down is to say something rude.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "full",
+      "move": "zoom",
+      "on": 1
+     },
+     "actors": [
+      {
+       "c": "girl",
+       "x": -1.2,
+       "z": 0,
+       "anim": "point",
+       "face": "angry",
+       "ry": 70
+      },
+      {
+       "c": "runner",
+       "x": 1.1,
+       "z": 0,
+       "anim": "float",
+       "face": "sad",
+       "ry": -50,
+       "y": [
+        2.6,
+        2.4
+       ]
+      }
+     ],
+     "objs": []
+    }
+   ]
+  },
+  {
+   "say": "Nice hat. Did you lose a bet?",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "full",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "girl",
+       "x": -1.2,
+       "z": 0,
+       "anim": "laugh",
+       "face": "laugh",
+       "ry": 70
+      },
+      {
+       "c": "runner",
+       "x": 1.1,
+       "z": 0,
+       "anim": "fall",
+       "face": [
+        "shock",
+        "cry"
+       ],
+       "ry": -50,
+       "y": [
+        2.6,
+        0
+       ],
+       "ease": "in",
+       "dur": 0.7
+      }
+     ],
+     "objs": [],
+     "shake": 0.8,
+     "shakedecay": 1,
+     "sfx": [
+      [
+       "thud",
+       0.65
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And the nicest lady in town? Nobody has seen her since 2019.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "low",
+      "move": "push"
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "slippers",
+       "x": 0,
+       "z": 0
+      },
+      {
+       "o": "sign",
+       "x": -1.7,
+       "z": -0.8,
+       "text": "MRS. PLUM",
+       "size": 0.55
+      }
+     ]
+    },
+    {
+     "set": "sky",
+     "cam": {
+      "p": "wide",
+      "move": "pull",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "grandma",
+       "x": 0,
+       "z": 0,
+       "anim": "wave",
+       "face": "happy",
+       "ry": 0,
+       "y": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      [
+       "ding",
+       0.1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "My grandma raised me polite. So I live on a rope.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "pull",
+      "y": -1.3,
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0.3,
+       "z": 0,
+       "anim": "float",
+       "face": "smug",
+       "ry": 0,
+       "y": 2.9
+      }
+     ],
+     "objs": [
+      {
+       "o": "mailbox",
+       "x": -1.4,
+       "z": 0.2
+      }
+     ],
+     "ropes": [
+      [
+       0,
+       [
+        -1.4,
+        1.2,
+        0.2
+       ]
+      ]
+     ],
+     "sfx": [
+      "boing"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Only one man never leaves the ground. Mayor Grump.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "low",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mayor",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "angry",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      [
+       "thud",
+       0.9
+      ]
+     ],
+     "shake": 0.4,
+     "shakedecay": 1
+    }
+   ]
+  },
+  {
+   "say": "In forty years, he has never said thank you. Not once.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "teacher",
+       "x": -1.1,
+       "z": 0.2,
+       "anim": "hold",
+       "face": "happy",
+       "ry": 70,
+       "hold": {
+        "o": "gift",
+        "scale": 0.7
+       }
+      },
+      {
+       "c": "mayor",
+       "x": 1.1,
+       "z": 0,
+       "anim": "idle",
+       "face": "angry",
+       "ry": -60,
+       "shakehead": 1
+      }
+     ],
+     "objs": []
+    }
+   ]
+  },
+  {
+   "say": "Everybody hated him. Honestly, me too.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "full",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": -1.7,
+       "z": -0.6,
+       "anim": "point",
+       "face": "angry",
+       "ry": 40
+      },
+      {
+       "c": "bully",
+       "x": 1.7,
+       "z": -0.6,
+       "anim": "point",
+       "face": "angry",
+       "ry": -40
+      },
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.3,
+       "anim": "idle",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": []
+    }
+   ]
+  },
+  {
+   "say": "But then it was his birthday. And I baked him a cake.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.5,
+       "anim": "hold",
+       "face": "happy",
+       "ry": 0,
+       "hold": {
+        "o": "cake",
+        "scale": 0.7,
+        "y": 0.95,
+        "z": 1.2
+       },
+       "y": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The whole town showed up. And I made one tiny mistake.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "wide",
+      "move": "left"
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": -2.2,
+       "z": -1,
+       "anim": "dance",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "girl",
+       "x": -1,
+       "z": 0,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": 0
+      },
+      {
+       "c": "teacher",
+       "x": 0.4,
+       "z": -1,
+       "anim": "dance",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "runner",
+       "x": 1.6,
+       "z": 0,
+       "anim": "cheer",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "bully",
+       "x": 2.6,
+       "z": -1.4,
+       "anim": "dance",
+       "face": "smug",
+       "ry": 0
+      },
+      {
+       "c": "mayor",
+       "x": 0.2,
+       "z": -3.4,
+       "anim": "idle",
+       "face": "angry",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "fx": "confetti",
+     "sfx": [
+      "cheer"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I yelled, everybody, say thank you to the mayor!",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": -10
+      }
+     ],
+     "objs": []
+    }
+   ]
+  },
+  {
+   "say": "Thank you, Mayor!",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "full",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "girl",
+       "x": -1.4,
+       "z": 0.3,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": 0
+      },
+      {
+       "c": "crowd",
+       "x": 0,
+       "z": 0.6,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": 0
+      },
+      {
+       "c": "teacher",
+       "x": 1.4,
+       "z": 0.3,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      [
+       "cheer",
+       0.1
+      ]
+     ]
+    }
+   ],
+   "who": "crowd",
+   "post": 0.5
+  },
+  {
+   "say": "Oh no.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "face",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": []
+    }
+   ],
+   "pre": 0.15,
+   "post": 0.35
+  },
+  {
+   "say": "The entire town went up like balloons. That's when I saw his hands.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "wide",
+      "move": "rise",
+      "rise": 6
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": -2.2,
+       "z": -1,
+       "anim": "float",
+       "face": "scared",
+       "ry": 0,
+       "y": [
+        0,
+        8
+       ]
+      },
+      {
+       "c": "girl",
+       "x": -1,
+       "z": 0,
+       "anim": "float",
+       "face": "shock",
+       "ry": 0,
+       "y": [
+        0,
+        7
+       ]
+      },
+      {
+       "c": "teacher",
+       "x": 0.4,
+       "z": -1,
+       "anim": "float",
+       "face": "scared",
+       "ry": 0,
+       "y": [
+        0,
+        9
+       ]
+      },
+      {
+       "c": "runner",
+       "x": 1.7,
+       "z": 0,
+       "anim": "float",
+       "face": "cry",
+       "ry": 0,
+       "y": [
+        0,
+        7.5
+       ]
+      },
+      {
+       "c": "bully",
+       "x": 2.6,
+       "z": -1.4,
+       "anim": "float",
+       "face": "cry",
+       "ry": 0,
+       "y": [
+        0,
+        10
+       ]
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "riser"
+     ]
+    },
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mayor",
+       "x": 0,
+       "z": 0,
+       "anim": "strain",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "ropes": [
+      [
+       0,
+       [
+        -2,
+        9,
+        0
+       ]
+      ],
+      [
+       0,
+       [
+        -0.8,
+        9,
+        0
+       ]
+      ],
+      [
+       0,
+       [
+        0.8,
+        9,
+        0
+       ]
+      ],
+      [
+       0,
+       [
+        2,
+        9,
+        0
+       ]
+      ]
+     ],
+     "w": 0.8
+    }
+   ]
+  },
+  {
+   "say": "Every single rope in town was tied to him.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "wide",
+      "move": "pull",
+      "y": 2.2,
+      "d": 13,
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mayor",
+       "x": 0,
+       "z": 0,
+       "anim": "strain",
+       "face": "scared",
+       "ry": 0
+      },
+      {
+       "c": "baker",
+       "x": -2.2,
+       "z": -1,
+       "anim": "float",
+       "face": "scared",
+       "ry": 0,
+       "y": 6
+      },
+      {
+       "c": "girl",
+       "x": -1,
+       "z": 0,
+       "anim": "float",
+       "face": "shock",
+       "ry": 0,
+       "y": 5
+      },
+      {
+       "c": "teacher",
+       "x": 0.5,
+       "z": -1,
+       "anim": "float",
+       "face": "scared",
+       "ry": 0,
+       "y": 7
+      },
+      {
+       "c": "runner",
+       "x": 1.9,
+       "z": 0,
+       "anim": "float",
+       "face": "cry",
+       "ry": 0,
+       "y": 5.6
+      }
+     ],
+     "objs": [],
+     "ropes": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ]
+     ],
+     "sfx": [
+      "boom"
+     ],
+     "vignette": 0.5
+    }
+   ]
+  },
+  {
+   "say": "He was never rude. He was our anchor.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "low",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mayor",
+       "x": 0,
+       "z": 0,
+       "anim": "strain",
+       "face": "cry",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "ropes": [
+      [
+       0,
+       [
+        -2,
+        9,
+        0
+       ]
+      ],
+      [
+       0,
+       [
+        0,
+        9,
+        -1
+       ]
+      ],
+      [
+       0,
+       [
+        2,
+        9,
+        0
+       ]
+      ]
+     ],
+     "vignette": 0.45
+    }
+   ],
+   "post": 0.3
+  },
+  {
+   "say": "Kid! I can't hold them much longer!",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mayor",
+       "x": 0,
+       "z": 0,
+       "anim": "strain",
+       "face": "cry",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "ropes": [
+      [
+       0,
+       [
+        -2,
+        9,
+        0
+       ]
+      ],
+      [
+       0,
+       [
+        2,
+        9,
+        0
+       ]
+      ]
+     ],
+     "shake": 0.6
+    }
+   ],
+   "who": "mayor"
+  },
+  {
+   "say": "So I did the bravest thing I could think of. I insulted everyone.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "orbit",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1,
+       "anim": "pointup",
+       "face": [
+        "scared",
+        "angry"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      [
+       "riser",
+       0.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Your haircut looks like soup! Your dog is embarrassed of you!",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1,
+       "anim": "pointup",
+       "face": "angry",
+       "ry": 0
+      }
+     ],
+     "objs": []
+    },
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "full",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "bully",
+       "x": -1,
+       "z": 0,
+       "anim": "fall",
+       "face": "cry",
+       "ry": 0,
+       "y": [
+        7,
+        0
+       ],
+       "ease": "in",
+       "dur": 0.8
+      },
+      {
+       "c": "dog",
+       "x": 1.5,
+       "z": 0.4,
+       "anim": "idle",
+       "face": "sad",
+       "ry": -30
+      }
+     ],
+     "objs": [],
+     "shake": 0.9,
+     "shakedecay": 1,
+     "sfx": [
+      [
+       "thud",
+       0.75
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "One by one, they crashed back down. Crying, but safe.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "wide",
+      "move": "left"
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": -2,
+       "z": -0.6,
+       "anim": "fall",
+       "face": "cry",
+       "ry": 0,
+       "y": [
+        8,
+        0
+       ],
+       "ease": "in",
+       "dur": 0.6
+      },
+      {
+       "c": "girl",
+       "x": -0.6,
+       "z": 0.3,
+       "anim": "fall",
+       "face": "cry",
+       "ry": 0,
+       "y": [
+        8,
+        0
+       ],
+       "ease": "in",
+       "dur": 0.6,
+       "t0": 0.45
+      },
+      {
+       "c": "teacher",
+       "x": 0.8,
+       "z": -0.6,
+       "anim": "fall",
+       "face": "cry",
+       "ry": 0,
+       "y": [
+        8,
+        0
+       ],
+       "ease": "in",
+       "dur": 0.6,
+       "t0": 0.9
+      },
+      {
+       "c": "runner",
+       "x": 2.1,
+       "z": 0.2,
+       "anim": "fall",
+       "face": "laugh",
+       "ry": 0,
+       "y": [
+        8,
+        0
+       ],
+       "ease": "in",
+       "dur": 0.6,
+       "t0": 1.35
+      }
+     ],
+     "objs": [],
+     "shake": 0.5,
+     "sfx": [
+      [
+       "thud",
+       0.55
+      ],
+      [
+       "thud",
+       1.0
+      ],
+      [
+       "thud",
+       1.45
+      ],
+      [
+       "thud",
+       1.9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The mayor looked at me. And for the first time in forty years, he smiled.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0.3,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 60
+      },
+      {
+       "c": "mayor",
+       "x": 1.1,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "angry",
+        "happy"
+       ],
+       "ry": -60
+      }
+     ],
+     "objs": []
+    },
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "face",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mayor",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "neutral",
+        "happy"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Thank you, kid.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mayor",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "love",
+       "ry": 0
+      }
+     ],
+     "objs": []
+    }
+   ],
+   "who": "mayor",
+   "pre": 0.2,
+   "post": 0.45
+  },
+  {
+   "say": "He shot into the sky. So guess who holds the ropes now?",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "wide",
+      "move": "push",
+      "y": 1.4
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.2,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 0,
+       "look": [
+        0.2,
+        -0.5
+       ]
+      },
+      {
+       "c": "mayor",
+       "x": 1,
+       "z": 0,
+       "anim": "float",
+       "face": "shock",
+       "ry": 0,
+       "y": [
+        0,
+        16
+       ],
+       "ease": "in"
+      }
+     ],
+     "objs": [],
+     "fx": "smoke",
+     "fxat": [
+      1,
+      0.6,
+      0
+     ],
+     "sfx": [
+      "boing",
+      "whoosh"
+     ]
+    },
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "pull",
+      "y": 2,
+      "d": 13,
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "strain",
+       "face": "scared",
+       "ry": 0
+      },
+      {
+       "c": "baker",
+       "x": -2.2,
+       "z": -1,
+       "anim": "float",
+       "face": "happy",
+       "ry": 0,
+       "y": 6
+      },
+      {
+       "c": "girl",
+       "x": -1,
+       "z": 0,
+       "anim": "float",
+       "face": "laugh",
+       "ry": 0,
+       "y": 5
+      },
+      {
+       "c": "mayor",
+       "x": 0.6,
+       "z": -1,
+       "anim": "float",
+       "face": "happy",
+       "ry": 0,
+       "y": 7.2
+      },
+      {
+       "c": "runner",
+       "x": 1.9,
+       "z": 0,
+       "anim": "float",
+       "face": "happy",
+       "ry": 0,
+       "y": 5.6
+      }
+     ],
+     "objs": [],
+     "ropes": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       0,
+       3
+      ],
+      [
+       0,
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And this morning, somebody gave me a present.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "girl",
+       "x": 1.1,
+       "z": 0.2,
+       "anim": "hold",
+       "face": "love",
+       "ry": -60,
+       "hold": {
+        "o": "gift",
+        "scale": 0.7
+       }
+      },
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0,
+       "anim": "strain",
+       "face": [
+        "happy",
+        "shock"
+       ],
+       "ry": 30
+      }
+     ],
+     "objs": [],
+     "ropes": [
+      [
+       1,
+       [
+        -3,
+        9,
+        0
+       ]
+      ],
+      [
+       1,
+       [
+        1,
+        9,
+        -1
+       ]
+      ]
+     ],
+     "sfx": [
+      [
+       "ding",
+       0.9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Please don't make me say it.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "face",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "strain",
+       "face": "cry",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "ropes": [
+      [
+       0,
+       [
+        -2,
+        9,
+        0
+       ]
+      ],
+      [
+       0,
+       [
+        2,
+        9,
+        0
+       ]
+      ]
+     ],
+     "sfx": [
+      [
+       "wah",
+       0.7
+      ]
+     ]
+    }
+   ],
+   "post": 0.5
+  }
+ ]
+}

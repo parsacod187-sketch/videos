@@ -1,0 +1,1319 @@
+{
+ "title": "In This Town, Everyone Has A Number. Mine Hit Zero ⏳ #shorts",
+ "topic": "Numbers over heads count down; they are not lifetimes but delivery dates, the town is a toy set on a shop shelf",
+ "mood": "spooky",
+ "twist": 19,
+ "music_changes": [
+  [
+   8,
+   "silly"
+  ],
+  [
+   11,
+   "spooky"
+  ],
+  [
+   21,
+   "chase"
+  ]
+ ],
+ "silence": [
+  13,
+  14
+ ],
+ "description": "In this town, everyone is born with a number over their head. Nobody knows what happens at zero. Then mine got there. What do you think her number means?\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
+ "tags": [
+  "shorts",
+  "in this town",
+  "story",
+  "scary story",
+  "plot twist",
+  "animation",
+  "3d animation",
+  "storytime"
+ ],
+ "caption": "Nobody knew what happens at zero. Then mine got there. ⏳ What does HER number mean? #inthistown #storytime #plottwist #scarystory #animation",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c"
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285"
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light"
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8"
+  },
+  "me": {
+   "shirt": "#27c4b8",
+   "logo": "B",
+   "hair": "spiky",
+   "hairColor": "#2a2230",
+   "skin": "brown",
+   "pants": "#3a3f55",
+   "shoes": "#ffffff"
+  },
+  "dog": {
+   "kind": "dog"
+  },
+  "giant": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#c9682c",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#7b5cff",
+   "voice": {
+    "voice": "af_sky",
+    "pitch": 0.9,
+    "speed": 0.92
+   }
+  }
+ },
+ "narrator": {
+  "voice": "am_puck",
+  "pitch": 1.1,
+  "speed": 1.04
+ },
+ "lines": [
+  {
+   "say": "The number over my head just hit zero. And everyone else stopped moving.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.6,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 0,
+       "tag": [
+        "1",
+        "0"
+       ],
+       "tagcolor": "#ff4655"
+      },
+      {
+       "c": "girl",
+       "x": -1.9,
+       "z": -1.4,
+       "anim": "freeze",
+       "face": "shock",
+       "ry": 30,
+       "tag": "4120"
+      },
+      {
+       "c": "bully",
+       "x": 1.9,
+       "z": -1.4,
+       "anim": "freeze",
+       "face": "shock",
+       "ry": -30,
+       "tag": "3907"
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      [
+       "tick",
+       0.4
+      ],
+      [
+       "freeze",
+       1.3
+      ]
+     ],
+     "vignette": 0.4
+    }
+   ]
+  },
+  {
+   "say": "In this town, you're born with a number floating over your head.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "left"
+     },
+     "actors": [
+      {
+       "c": "teacher",
+       "x": -2,
+       "z": -0.3,
+       "anim": "walk",
+       "face": "happy",
+       "ry": 90,
+       "tag": "9041"
+      },
+      {
+       "c": "baker",
+       "x": -0.2,
+       "z": -1.2,
+       "anim": "wave",
+       "face": "happy",
+       "ry": 0,
+       "tag": "7300"
+      },
+      {
+       "c": "girl",
+       "x": 1.5,
+       "z": 0.2,
+       "anim": "jump",
+       "face": "laugh",
+       "ry": 0,
+       "tag": "4121"
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Every night at midnight, it drops by one.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": -0.2,
+       "anim": "sit",
+       "face": "sleepy",
+       "ry": 0,
+       "tag": [
+        "215",
+        "214"
+       ],
+       "y": 0.75
+      }
+     ],
+     "objs": [
+      {
+       "o": "bed",
+       "x": 0,
+       "z": 0.4
+      },
+      {
+       "o": "clock",
+       "x": -2.4,
+       "z": -4.6,
+       "y": 5.4
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      [
+       "tick",
+       1.2
+      ],
+      [
+       "ding",
+       1.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And when somebody reaches zero? By morning, they're gone.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "full",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "runner",
+       "x": 0,
+       "z": 0,
+       "anim": "wave",
+       "face": "happy",
+       "ry": 0,
+       "tag": [
+        "1",
+        "0"
+       ],
+       "hide": 1.6
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "sfx": [
+      [
+       "whoosh",
+       1.6
+      ]
+     ]
+    },
+    {
+     "set": "street",
+     "cam": {
+      "p": "full",
+      "move": "push"
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "bench",
+       "x": 0,
+       "z": 0
+      },
+      {
+       "o": "float_text",
+       "x": 0,
+       "z": 0.4,
+       "text": "?",
+       "y": 3,
+       "size": 1.6
+      }
+     ],
+     "time": "day",
+     "w": 0.7
+    }
+   ]
+  },
+  {
+   "say": "The last one was the runner. He left his slippers, and half a sandwich.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "low",
+      "move": "push"
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "slippers",
+       "x": -0.5,
+       "z": 0.6
+      },
+      {
+       "o": "food",
+       "x": 0.9,
+       "z": 0.6
+      }
+     ],
+     "time": "day",
+     "sfx": [
+      [
+       "ding",
+       0.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Nobody talks about it. We just water their plants.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "teacher",
+       "x": -0.7,
+       "z": 0,
+       "anim": "hold",
+       "face": "sad",
+       "ry": 40
+      }
+     ],
+     "objs": [
+      {
+       "o": "flower",
+       "x": 0.9,
+       "z": 0.3,
+       "scale": 1.3
+      },
+      {
+       "o": "flower",
+       "x": 1.6,
+       "z": -0.2,
+       "scale": 1.1,
+       "color": "#ffd75e"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "My teacher has nine thousand. My dog has four hundred.",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "teacher",
+       "x": 0,
+       "z": -1,
+       "anim": "point",
+       "face": "happy",
+       "ry": 0,
+       "tag": "9041"
+      }
+     ],
+     "objs": []
+    },
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "d": 6,
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "dog",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "happy",
+       "ry": -20,
+       "tag": "400"
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      [
+       "bark",
+       0.1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "On Monday, I woke up with a one.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": -0.2,
+       "anim": "sit",
+       "face": [
+        "sleepy",
+        "shock"
+       ],
+       "ry": 0,
+       "y": 0.75,
+       "tag": "1",
+       "tagcolor": "#ff4655",
+       "tagsize": 1.2
+      }
+     ],
+     "objs": [
+      {
+       "o": "bed",
+       "x": 0,
+       "z": 0.4
+      }
+     ],
+     "sfx": [
+      [
+       "boom",
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Suddenly, everybody was weirdly nice to me.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "right"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.4,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0,
+       "tag": "1",
+       "tagcolor": "#ff4655"
+      },
+      {
+       "c": "girl",
+       "x": -1.8,
+       "z": 0,
+       "anim": "wave",
+       "face": "sad",
+       "ry": 40
+      },
+      {
+       "c": "baker",
+       "x": 1.8,
+       "z": 0,
+       "anim": "wave",
+       "face": "cry",
+       "ry": -40
+      }
+     ],
+     "objs": []
+    }
+   ]
+  },
+  {
+   "say": "The baker gave me the whole cake. My bully apologized.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": -1,
+       "z": 0,
+       "anim": "hold",
+       "face": "cry",
+       "ry": 60,
+       "hold": {
+        "o": "cake",
+        "scale": 0.65,
+        "y": 1.0,
+        "z": 1.15
+       }
+      },
+      {
+       "c": "me",
+       "x": 1.1,
+       "z": 0,
+       "anim": "idle",
+       "face": "happy",
+       "ry": -60
+      }
+     ],
+     "objs": []
+    },
+    {
+     "set": "school",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "bully",
+       "x": -1,
+       "z": 0,
+       "anim": "hug",
+       "face": "cry",
+       "ry": 70
+      },
+      {
+       "c": "me",
+       "x": 1,
+       "z": 0,
+       "anim": "idle",
+       "face": "shock",
+       "ry": -50
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      [
+       "wah",
+       0.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "That's when I knew I was doomed.",
+   "shots": [
+    {
+     "set": "school",
+     "cam": {
+      "p": "face",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "happy",
+        "scared"
+       ],
+       "ry": 0,
+       "faceat": 0.4
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "thud"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "So at midnight, I sat down in the middle of the road. And I waited.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "high",
+      "move": "pull",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "sad",
+       "ry": 0,
+       "tag": "1",
+       "tagcolor": "#ff4655"
+      },
+      {
+       "c": "dog",
+       "x": 1.4,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "sad",
+       "ry": -40
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4
+    },
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "scared",
+       "ry": 0,
+       "tag": "1",
+       "tagcolor": "#ff4655"
+      },
+      {
+       "c": "dog",
+       "x": 1.4,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "sad",
+       "ry": -40
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      "heartbeat",
+      [
+       "heartbeat",
+       0.8
+      ]
+     ],
+     "vignette": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Three. Two. One.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "scared",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      [
+       "tick",
+       0.1
+      ],
+      [
+       "tick",
+       0.6
+      ],
+      [
+       "tick",
+       1.1
+      ]
+     ],
+     "vignette": 0.5
+    },
+    {
+     "set": "street",
+     "cam": {
+      "p": "face",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "scared",
+       "face": "cry",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.6
+    }
+   ],
+   "speed": 0.95,
+   "post": 0.25
+  },
+  {
+   "say": "Zero.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "pull",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 0,
+       "tag": "0",
+       "tagcolor": "#ff4655",
+       "tagsize": 1.6
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "flash": 1,
+     "sfx": [
+      "boom"
+     ],
+     "vignette": 0.4
+    }
+   ],
+   "pre": 0.1,
+   "post": 0.7
+  },
+  {
+   "say": "Nothing happened. To me.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "face",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "scared",
+        "happy"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night"
+    }
+   ],
+   "post": 0.35
+  },
+  {
+   "say": "But the wind stopped. My dog stopped. The whole town stopped.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "d": 5,
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "dog",
+       "x": 0,
+       "z": 0,
+       "anim": "freeze",
+       "face": "frozen",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      "freeze"
+     ]
+    },
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "left"
+     },
+     "actors": [
+      {
+       "c": "girl",
+       "x": -1.8,
+       "z": 0,
+       "anim": "freeze",
+       "face": "frozen",
+       "ry": 20
+      },
+      {
+       "c": "baker",
+       "x": 0,
+       "z": -1,
+       "anim": "freeze",
+       "face": "frozen",
+       "ry": 0
+      },
+      {
+       "c": "bully",
+       "x": 1.8,
+       "z": 0.2,
+       "anim": "freeze",
+       "face": "frozen",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "time": "night"
+    }
+   ]
+  },
+  {
+   "say": "I knocked on my bully's head. It was hollow. He was plastic.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "bully",
+       "x": 0.9,
+       "z": 0,
+       "anim": "freeze",
+       "face": "frozen",
+       "ry": -40
+      },
+      {
+       "c": "me",
+       "x": -0.8,
+       "z": 0.2,
+       "anim": "point",
+       "face": "shock",
+       "ry": 70
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      [
+       "click",
+       0.7
+      ],
+      [
+       "click",
+       1.0
+      ]
+     ]
+    },
+    {
+     "set": "street",
+     "cam": {
+      "p": "face",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "bully",
+       "x": 0,
+       "z": 0,
+       "anim": "freeze",
+       "face": "frozen",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Then a door opened in the sky.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "low",
+      "move": "push",
+      "y": 1
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -0.9,
+       "z": 1,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 160,
+       "look": [
+        0,
+        -0.4
+       ]
+      }
+     ],
+     "objs": [
+      {
+       "o": "door",
+       "x": 0.6,
+       "z": -3,
+       "glow": 1,
+       "y": 2.6,
+       "scale": [
+        0.05,
+        1
+       ],
+       "ease": "pop"
+      }
+     ],
+     "time": "night",
+     "fx": "sparkle",
+     "fxat": [
+      0.6,
+      3,
+      -3
+     ],
+     "sfx": [
+      "sparkle",
+      [
+       "riser",
+       0.1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The number was never how long we had to live.",
+   "shots": [
+    {
+     "set": "shelf",
+     "cam": {
+      "p": "full",
+      "move": "pull",
+      "d": 8,
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": [
+        -0.6,
+        0
+       ],
+       "z": 0.8,
+       "anim": "creep",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "setopt": {
+      "gap": 3
+     },
+     "vignette": 0.35,
+     "sfx": [
+      "door"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "It was our delivery date.",
+   "shots": [
+    {
+     "set": "shelf",
+     "cam": {
+      "p": "far",
+      "move": "left",
+      "d": 16
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.6,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 180
+      }
+     ],
+     "objs": [],
+     "setopt": {
+      "gap": 0
+     },
+     "sfx": [
+      "boom"
+     ],
+     "vignette": 0.4
+    }
+   ],
+   "pre": 0.1,
+   "post": 0.5
+  },
+  {
+   "say": "My teacher. The baker. All in boxes, on a toy store shelf.",
+   "shots": [
+    {
+     "set": "shelf",
+     "cam": {
+      "p": "wide",
+      "move": "right",
+      "d": 10
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": [
+        -1.6,
+        1.6
+       ],
+       "z": 2,
+       "anim": "walk",
+       "face": "scared",
+       "ry": 90
+      }
+     ],
+     "objs": [],
+     "setopt": {
+      "gap": 0
+     }
+    }
+   ]
+  },
+  {
+   "say": "And then the lights went out. Because something enormous leaned in.",
+   "shots": [
+    {
+     "set": "shelf",
+     "cam": {
+      "p": "full",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.6,
+       "anim": "scared",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "setopt": {
+      "gap": 0
+     },
+     "tint": "rgba(5,5,30,.45)",
+     "shake": 0.6,
+     "sfx": [
+      "boom",
+      [
+       "heartbeat",
+       0.7
+      ]
+     ]
+    },
+    {
+     "set": "shelf",
+     "cam": {
+      "p": "far",
+      "move": "push",
+      "d": 17,
+      "y": 2
+     },
+     "actors": [
+      {
+       "c": "giant",
+       "x": 0,
+       "z": -1.2,
+       "anim": "idle",
+       "face": [
+        "neutral",
+        "happy"
+       ],
+       "ry": 0,
+       "scale": 3.6,
+       "y": -3.4
+      },
+      {
+       "c": "me",
+       "x": 2.3,
+       "z": 4.6,
+       "anim": "scared",
+       "face": "scared",
+       "ry": 200,
+       "scale": 0.8
+      }
+     ],
+     "objs": [],
+     "setopt": {
+      "packs": false
+     },
+     "vignette": 0.45
+    }
+   ]
+  },
+  {
+   "say": "Mommy, this one moves!",
+   "shots": [
+    {
+     "set": "shelf",
+     "cam": {
+      "p": "full",
+      "move": "push",
+      "d": 11,
+      "y": 2.4
+     },
+     "actors": [
+      {
+       "c": "giant",
+       "x": 0,
+       "z": -1.2,
+       "anim": "idle",
+       "face": "love",
+       "ry": 0,
+       "scale": 3.6,
+       "y": -3.4
+      }
+     ],
+     "objs": [],
+     "setopt": {
+      "packs": false
+     }
+    }
+   ],
+   "who": "giant",
+   "post": 0.3
+  },
+  {
+   "say": "I should have run. But I couldn't stop staring.",
+   "shots": [
+    {
+     "set": "shelf",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.6,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 0,
+       "look": [
+        0,
+        -0.35
+       ]
+      }
+     ],
+     "objs": [],
+     "setopt": {
+      "gap": 3
+     },
+     "sfx": [
+      "heartbeat"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Because over her head, there was a number too. And it said one.",
+   "shots": [
+    {
+     "set": "shelf",
+     "cam": {
+      "p": "far",
+      "move": "rise",
+      "d": 17,
+      "y": 1.6,
+      "rise": 2.7
+     },
+     "actors": [
+      {
+       "c": "giant",
+       "x": 0,
+       "z": -1.2,
+       "anim": "idle",
+       "face": [
+        "happy",
+        "neutral"
+       ],
+       "ry": 0,
+       "scale": 3.6,
+       "y": -3.4,
+       "tag": [
+        "1"
+       ],
+       "tagcolor": "#ff4655",
+       "tagsize": 1.1
+      }
+     ],
+     "objs": [],
+     "setopt": {
+      "packs": false
+     },
+     "sfx": [
+      [
+       "boom",
+       1.7
+      ]
+     ],
+     "vignette": 0.5
+    }
+   ],
+   "post": 0.7
+  }
+ ]
+}
