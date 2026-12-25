@@ -26,13 +26,13 @@ Der letzte Beat ist ein `choice`-Shot (Frage + zwei Karten); sein `line` ist die
 
 ## Shot-Typen (alle mit `cam`: push | pull | still | left | right | slow, optional `env`, `time`, `light`, `seed`)
 - `wide`: Totale. `env`, `light`, `obj` (Gegenstand klein im Bild, z. B. candle/bell/well oder null), `focus` [x,y] (Standard [540,1120]).
-- `prop`: grosse Nahaufnahme eines Gegenstands `prop`: candle | bell | loaf | letter | coins | key | well. Optional `tally`: 40 (Kreidestriche, die nach und nach erscheinen, nur sinnvoll bei candle).
+- `prop`: grosse Nahaufnahme eines Gegenstands `prop`: candle | bell | loaf | letter | coins | key | well | ship | hourglass | crown | anchor | compass | tulip | longship | locomotive | lantern | watch. Optional `tally`: 40 (Kreidestriche, die nach und nach erscheinen, nur sinnvoll bei candle).
 - `crowd`: Menschenmenge als Silhouetten um eine Lichtquelle (`light` candle/torch/fire), `density` (0.5-1.5).
 - `face`: Grossaufnahme. `char`: priest | monk | elder | woman | old_woman | man | farmer | stranger. `emotion`: calm worry fear sad angry awe smile stern.
   `gaze`: left right center down up oder Liste [von, nach]. `age`: Zahl 0-1 oder [von, nach] (altert waehrend des Shots). `side`: left|right (Lichtseite).
 - `choice`: Schlussbild: `question`, `a` und `b` je [Titel, Untertitel].
 
-Umgebungen `env`: chapel (Kapelle mit Fenster), street (Dorfstrasse), forest (Wald), hall (Halle mit Fackeln und Bannern).
+Umgebungen `env`: chapel (Kapelle mit Fenster), street (Dorfstrasse), forest (Wald), hall (Halle mit Fackeln und Bannern), harbor, desert, castle, snow, pyramids, railway, mine, fjord (siehe unten).
 Zeit `time`: night | dusk | dawn | day. Licht `light`: candle | torch | fire | moon | dawn | day.
 
 ## Regeln / Tipps
@@ -68,3 +68,23 @@ Vorgabe: Beat 0 Hook (gesprochen), 1-5 Aufbau (5 Beats), turn = Beat 6, 6-10 Ent
 - `env`: zusaetzlich `harbor` (Hafen/Meer mit Schiffen und Kai), `desert` (Duenen, Sonne, Karawane; `time` dusk/dawn/day/night), `castle` (Burgmauer mit Tuermen und Tor).
 - `prop`: zusaetzlich `ship` (steht auf Wasser, auch als `obj` bei wide), `hourglass`, `crown`, `anchor`, `compass` (schwebend wie key/letter).
 - Nur additiv (art.py ENVS/PROPS, kleine Anpassungen in scenes2.py fuer `ship`); Format, Musik und alte Geschichten unveraendert.
+
+### Erweiterung 2026-12-25 (Besitzer: "verbessere alles selbststaendig")
+Neue `env` (alle mit `time` night/dusk/dawn/day):
+- `snow` (Eis, Berge, nachts Polarlicht: Polarexpedition), `pyramids` (Aegypten, Palmen), `railway` (Bahnhof, Dampflok, Gleise), `fjord` (Wikinger: Berge, Langschiffe, Strand; statt `harbor`, dessen Schiffe Segelschiffe der Neuzeit sind), `mine` (Stollen, Goldader, Laternen; immer dunkel, `light` torch/candle).
+Neue `prop`: `tulip` (gestreifte Tulpe im Topf), `longship`, `locomotive`, `lantern` (Sturmlaterne), `watch` (Taschenuhr kurz vor zwoelf).
+Mit `longship` env `fjord` nehmen, mit `locomotive`/`watch` env `railway`, mit `lantern` env `mine`/`railway`/`snow`.
+
+Behobene Bildfehler (Nachtszenen sind pixelgleich geblieben):
+- `light: "day"` strahlt nicht mehr weiss aus, Haeuser/Burg sind am Tag hell, Fenster dunkel.
+- Fehlt `time`, richtet es sich nach `light` (day/dawn). Vorher hatten Gegenstaende und Gesichter am Tag einen Nacht-Hintergrund.
+- `crowd` mit `light` day/dawn hat kein Lagerfeuer mehr. Wer Feuer will: `light: "torch"`/`"fire"` mit `time: "dusk"`/`"night"`.
+- Lagerfeuer bei `wide` steht in harbor/fjord/snow/pyramids/railway/mine auf dem Boden statt ueber dem Wasser.
+
+## Story-Pruefung und Hook (2026-12-25)
+- `python3 tools/check_story.py stories/<datum>_a.json stories/<datum>_b.json stories/<datum>_c.json` VOR der Vorschau ausfuehren und die HINWEISE abarbeiten. gen2.py ruft die Pruefung selbst auf und bricht bei FEHLER ab.
+- Beat 0 (Hook) braucht 2-3 Shots, der Gegenstand der Geschichte gehoert in den zweiten. Grund: Instagram-Zahlen vom 25.12. zeigen 3-13 s mittlere Sehdauer, der Hook stand bis zu 9 s auf einem einzigen Bild.
+- Hook-Aufnahme moeglichst unter 6,5 s (Satz mit 8-10 Woertern; Jahreszahlen wie "sixteen thirty-seven" mit Pause sind lang).
+- Bei `face` immer `env` angeben, sonst steht die Kapelle im Hintergrund. `man` wirkt mit `"age": 0.0` jung.
+- Logik gegenlesen: Widerspricht ein spaeterer Satz einem frueheren? (Am 25.12. waren "alle Schiffe morsch", zwei Saetze spaeter fuhr eines doch.) Jede Figur und jede Zahl muss vor der Wendung schon vorkommen.
+- Muster fuer mehrere Hook-Shots, neue Bilder und Zaehler-Banner: `stories/entwurf/fleet_v2.json`, `stories/entwurf/tulip_v2.json` (Entwuerfe, NICHT veroeffentlichen).

@@ -36,6 +36,7 @@ def render_part(work, story_path, a, b, outp):
 def main():
     story_path = os.path.abspath(sys.argv[1]); story = json.load(open(story_path)); name = os.path.splitext(os.path.basename(story_path))[0]
     out = os.path.abspath(os.environ.get('OUT', 'out')); work = os.path.join(out, name + '_work'); os.makedirs(work, exist_ok=True)
+    if not os.environ.get('SKIP_CHECK') and subprocess.run([sys.executable, os.path.join(HERE, '..', 'tools', 'check_story.py'), story_path]).returncode: sys.exit('Story-Fehler, nicht gerendert (SKIP_CHECK=1 umgeht die Pruefung)')
     ensure_models(); import audio2
     total = audio2.build(story, work); print(f'Audio ok: {total:.1f} s, {len(story["beats"])} Beats', flush=True)
     if os.environ.get('SKIP_RENDER'): return
@@ -55,7 +56,8 @@ if __name__ == '__main__':
         import cv2, numpy as np
         story_path = os.path.abspath(sys.argv[2]); name = os.path.splitext(os.path.basename(story_path))[0]
         out = os.path.abspath(sys.argv[3] if len(sys.argv) > 3 else os.environ.get('OUT', 'out')); work = os.path.join(out, name + '_work'); os.makedirs(work, exist_ok=True)
-        if not os.path.exists(os.path.join(work, 'timeline.json')):
+        tlp = os.path.join(work, 'timeline.json')
+        if not os.path.exists(tlp) or os.path.getmtime(tlp) < os.path.getmtime(story_path):   # geaenderte Story -> Zeitleiste neu
             ensure_models(); import audio2; os.environ['SKIP_RENDER'] = '1'; audio2.build(json.load(open(story_path)), work, 0, 999)
         m = load(work, story_path); ims = []
         for idx, (a, b, bi, P) in enumerate(m.spans):

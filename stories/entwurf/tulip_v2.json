@@ -1,0 +1,311 @@
+{
+ "title": "The Bulb Worth Three Houses (1637) #shorts",
+ "pill": "The Bulb Worth Three Houses",
+ "pill_sub": "inspired by real history",
+ "description": "Haarlem, 1637: a single striped tulip bulb is worth more than a house. Then its owner learns what the stripes really are. Would you sell? Comment SELL or CONFESS.\n\nInspired by real history. Fictional characters, AI-generated. #shorts #darkhistory #storytime #moralchoice",
+ "tags": [
+  "shorts",
+  "dark history",
+  "story",
+  "moral choice",
+  "animation",
+  "plot twist",
+  "tulip mania",
+  "1637"
+ ],
+ "ig_caption": "One tulip bulb cost three houses. Then she learned the secret of its stripes. SELL or CONFESS? Comment below #darkhistory #history #storytime #moralchoice #plottwist #animation",
+ "topic": "1637 tulip mania backdrop; striped bulb is sick and has ruined neighbors' fields; sell or confess (inspired by real history, fictional characters, moral choice)",
+ "seed": 31,
+ "music": "ref_b",
+ "voice": "af_heart",
+ "turn": 6,
+ "climax": 11,
+ "beats": [
+  {
+   "line": "In 1637, one flower bulb cost more than a house.",
+   "keys": [
+    "1637",
+    "house"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "street",
+     "light": "day",
+     "cam": "push",
+     "time": "day",
+     "obj": null
+    },
+    {
+     "type": "prop",
+     "prop": "tulip",
+     "env": "street",
+     "light": "day",
+     "cam": "push"
+    },
+    {
+     "type": "prop",
+     "prop": "coins",
+     "env": "street",
+     "light": "day",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Haarlem traders fought over a single striped tulip.",
+   "keys": [
+    "single",
+    "striped"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "street",
+     "light": "day",
+     "density": 1.2,
+     "time": "day"
+    }
+   ]
+  },
+  {
+   "line": "Marta owned the last bulb of its kind.",
+   "keys": [
+    "Marta",
+    "last"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "tulip",
+     "env": "street",
+     "light": "day",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Every morning, the offers climbed higher.",
+   "keys": [
+    "offers",
+    "higher"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "street",
+     "light": "dawn",
+     "cam": "left",
+     "time": "dawn",
+     "obj": null
+    }
+   ],
+   "banner": "Price: 3 houses",
+   "banner_color": "amber"
+  },
+  {
+   "line": "Meanwhile, her neighbors' tulips began to wither.",
+   "keys": [
+    "neighbors'",
+    "wither"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "street",
+     "light": "day",
+     "density": 0.8,
+     "time": "day"
+    }
+   ],
+   "banner": "3 gardens lost",
+   "banner_color": "red"
+  },
+  {
+   "line": "Only Marta's flower still seemed to burn with color.",
+   "keys": [
+    "only",
+    "burn"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "tulip",
+     "env": "hall",
+     "light": "candle",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "But the stripes were no gift. They were a sickness.",
+   "keys": [
+    "stripes",
+    "sickness"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "woman",
+     "emotion": "fear",
+     "gaze": [
+      "left",
+      "down"
+     ],
+     "light": "day",
+     "side": "left",
+     "env": "street"
+    }
+   ]
+  },
+  {
+   "line": "It weakened every bulb it touched.",
+   "keys": [
+    "weakened",
+    "every"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "street",
+     "light": "torch",
+     "cam": "right",
+     "time": "dusk",
+     "obj": null
+    }
+   ],
+   "banner": "7 gardens lost",
+   "banner_color": "red"
+  },
+  {
+   "line": "And it had spread from Marta's own garden.",
+   "keys": [
+    "spread",
+    "own"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "street",
+     "light": "torch",
+     "density": 1.0,
+     "time": "dusk"
+    }
+   ]
+  },
+  {
+   "line": "Her treasure would not survive another spring.",
+   "keys": [
+    "not",
+    "spring"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "hourglass",
+     "env": "street",
+     "light": "moon",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "A young baker had sold everything to buy it.",
+   "keys": [
+    "baker",
+    "everything"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "man",
+     "emotion": "smile",
+     "gaze": "right",
+     "light": "dawn",
+     "side": "right",
+     "age": 0.0,
+     "env": "street"
+    }
+   ]
+  },
+  {
+   "line": "He arrives at noon, with all his gold.",
+   "keys": [
+    "noon",
+    "all"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "coins",
+     "env": "street",
+     "light": "day",
+     "cam": "push"
+    }
+   ],
+   "banner": "Noon",
+   "banner_color": "red"
+  },
+  {
+   "line": "If she sells, he pays for a dying flower.",
+   "keys": [
+    "sells",
+    "dying"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "street",
+     "light": "day",
+     "cam": "still",
+     "time": "day",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "If she confesses, she loses everything by nightfall.",
+   "keys": [
+    "confesses",
+    "everything"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "woman",
+     "emotion": "worry",
+     "gaze": [
+      "left",
+      "right"
+     ],
+     "light": "day",
+     "side": "right",
+     "env": "street"
+    }
+   ]
+  },
+  {
+   "line": "Would you sell?",
+   "keys": [],
+   "shots": [
+    {
+     "type": "choice",
+     "env": "street",
+     "a": [
+      "SELL",
+      "Take his gold. He finds out in spring."
+     ],
+     "b": [
+      "CONFESS",
+      "Save the gardens. Lose your fortune."
+     ],
+     "question": "Would you sell?"
+    }
+   ]
+  }
+ ],
+ "speed": 0.88,
+ "voice_files": {
+  "0": "voice/tulip_2026-12-25.mp3"
+ }
+}

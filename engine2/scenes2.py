@@ -30,6 +30,14 @@ def cached(key, fn):
     return _cache[key]
 
 
+SUN = ('day', 'dawn')   # Tageslicht: kein Feuer, kein Flackern
+
+
+def scene_time(P):
+    """Tageszeit: explizit, sonst passend zum Licht (day/dawn), sonst Nacht. Verhindert Nacht-Hintergrund bei Tageslicht."""
+    return P.get('time') or {'day': 'day', 'dawn': 'dawn'}.get(P.get('light'), 'night')
+
+
 def flick(t, s=0.0):
     return 0.92 + 0.05 * math.sin(t * 17 + s) + 0.035 * math.sin(t * 29 + s * 1.7 + 1) + 0.02 * math.sin(t * 53)
 
@@ -61,14 +69,19 @@ def prop_pos(name, size):
 
 
 # ------------------------------------------------------------------ Szenen
+FIRE_Y = {'harbor': 1500, 'fjord': 1500, 'snow': 1480, 'pyramids': 1480, 'railway': 1480, 'mine': 1480}
+
+
 class Wide:
     def __init__(s, P, D, seed):
-        s.P = P; s.D = D; env = P.get('env', 'chapel'); s.time = P.get('time', 'night'); s.light = P.get('light', 'candle'); sd = P.get('seed', seed)
+        s.P = P; s.D = D; env = P.get('env', 'chapel'); s.time = scene_time(P); s.light = P.get('light', 'candle'); sd = P.get('seed', seed)
         s.bg, s.elights = cached(('env', env, sd, s.time), lambda: env_bg(env, sd, s.time))
         s.cols = cached(('cols',), columns_layer) if env == 'chapel' else None
         s.fg = cached(('fg', env, sd), lambda: fg_layer(env, sd))
         s.rays = cached(('rays',), lambda: rays_layer(540, 430)) if env == 'chapel' and s.time == 'night' else None
-        s.env = env; s.fx, s.fy = P.get('focus', [540, 1120]); s.obj = P.get('obj', 'candle' if s.light == 'candle' else None)
+        s.env = env; s.obj = P.get('obj', 'candle' if s.light == 'candle' else None)
+        ground = FIRE_Y.get(env) if s.light in ('torch', 'fire') and not s.obj else None   # Lagerfeuer auf den Boden, nicht auf Wasser/Gleise
+        s.fx, s.fy = P.get('focus', [540, ground or 1120])
         s.cam = make_cam(P, D, s.fx, s.fy)
 
     def frame(s, t):
@@ -76,9 +89,10 @@ class Wide:
         f = np.zeros((H, W, 3), np.uint8); over(f, warp(s.bg, cam, 0.25))
         if s.cols is not None: over(f, warp(s.cols, cam, 0.6))
         lx, ly = cam.pt(s.fx, s.fy - 10, 1.0)
-        src = [(lx, ly, 780 * k, LIGHTCOL[s.light], (1.35 if s.time == 'night' else 0.55) * fl)]
+        src = [(lx, ly, 780 * k, LIGHTCOL[s.light], (0.42 if s.light == 'day' else 0.45 if s.light == 'dawn' else 1.35 if s.time == 'night' else 0.55) * (1.0 if s.light in SUN else fl))]
+        ek = 0.35 if s.light == 'day' else 0.9 if s.light == 'dawn' else 1.0   # Himmelslicht bei Tag daempfen (sonst weiss ausgefressen)
         for (x, y, R, col, I) in s.elights:
-            X, Y = cam.pt(x, y, 0.25); src.append((X, Y, R, col, I * (fl if col[0] > 1 else 1.0)))
+            X, Y = cam.pt(x, y, 0.25); src.append((X, Y, R, col, I * ek * (fl if col[0] > 1 else 1.0)))
         apply_light(f, lightmap(src, AMBIENT[s.time]))
         sf_, c = surf(W, H); c.save(); cam.apply(c, 1.0)
         if s.obj:
@@ -103,17 +117,21 @@ class Wide:
         for (x, y, R, col, I) in s.elights:
             if col[0] > 1:
                 X, Y = cam.pt(x, y, 0.25); glow(add, X, Y, 90, (70, 160, 255), 0.35 * (0.9 + 0.1 * math.sin(t * 3 + x)))
-        dust(add, t, cam, 0.8 if s.time == 'day' else 1.0)
+        dust(add, t, cam, 0.3 if s.time == 'day' else 1.0)
         return f, add
+
+
+GROUND = ('well', 'ship', 'longship', 'locomotive')   # gross, stehen auf Boden/Wasser statt auf dem Tisch
+ON_WATER = ('ship', 'longship')
 
 
 class Prop:
     def __init__(s, P, D, seed):
-        s.P = P; s.D = D; env = P.get('env', 'chapel'); s.time = P.get('time', 'night'); s.light = P.get('light', 'candle'); s.name = P['prop']; sd = P.get('seed', seed)
+        s.P = P; s.D = D; env = P.get('env', 'chapel'); s.time = scene_time(P); s.light = P.get('light', 'candle'); s.name = P['prop']; sd = P.get('seed', seed)
         bg, _ = cached(('env', env, sd, s.time), lambda: env_bg(env, sd, s.time)); s.bg = cached(('blur', env, sd, s.time, 22), lambda: cv2.GaussianBlur(bg, (0, 0), 22))
         s.mode = PROP_MODE[s.name]; s.cx = P.get('x', 700 if P.get('tally') else 540); s.size = P.get('size', 590 if s.name == 'candle' else 420)
         s.base = {'floor': 1340, 'hang': 0, 'float': 0}[s.mode]; s.cy = P.get('y', 900)
-        if s.name in ('well', 'ship'): s.base = 1480
+        if s.name in GROUND: s.base = 1480
         s.cam = make_cam(P, D, s.cx, 800, 'slow')
 
     def frame(s, t):
@@ -124,9 +142,9 @@ class Prop:
         elif s.mode == 'hang': lpt = (s.cx - 330, 520)
         else: lpt = (s.cx - 300, 560)
         lx, ly = cam.pt(lpt[0], lpt[1], 1.0); k = cam.s(1.0)
-        apply_light(f, lightmap([(lx, ly, 900 * k, LIGHTCOL[s.light], 1.15 * fl), (300, 300, 800, (0.25, 0.4, 0.7), 0.35)], AMBIENT[s.time]))
+        apply_light(f, lightmap([(lx, ly, 900 * k, LIGHTCOL[s.light], {'day': 0.50, 'dawn': 0.85}.get(s.light, 1.15 * fl)), (300, 300, 800, (0.25, 0.4, 0.7), 0.10 if s.light == 'day' else 0.35)], AMBIENT[s.time]))
         sf_, c = surf(W, H); c.save(); cam.apply(c, 1.0)
-        if s.mode == 'floor' and n not in ('well', 'ship'):
+        if s.mode == 'floor' and n not in GROUND:
             c.new_path(); c.rectangle(-100, 1340, W + 200, 700); c.set_source(lin(0, 1340, 0, 1920, [(0, (96, 78, 66)), (1, (22, 18, 18))])); c.fill()
             c.new_path(); c.rectangle(-100, 1336, W + 200, 10); c.set_source_rgba(1, 0.8, 0.5, 0.5); c.fill()
             c.new_path(); c.save(); c.translate(s.cx, 1350); c.scale(1, 0.18); c.arc(0, 0, 520, 0, 6.3); c.restore()
@@ -139,12 +157,12 @@ class Prop:
                 g, kk = divmod(i, 5); gx = 70 + (g % 4) * 165; gy = 330 + (g // 4) * 190
                 if kk < 4: x = gx + kk * 28; c.move_to(x, gy); c.line_to(x + 2, gy + 120); c.stroke()
                 else: c.move_to(gx - 16, gy + 96); c.line_to(gx + 116, gy + 22); c.stroke()
-        if n == 'ship':
+        if n in ON_WATER:
             c.new_path(); c.rectangle(-100, 1380, W + 200, 700); c.set_source(lin(0, 1380, 0, 1920, [(0, (30, 52, 86)), (1, (6, 12, 24))])); c.fill()
         if n == 'candle': PROPS[n](c, s.cx, s.base, s.size, t, 2.0)
         elif s.mode == 'hang': PROPS[n](c, s.cx, 380, s.size * 1.35, t)
         elif s.mode == 'float': PROPS[n](c, s.cx, s.cy, s.size * 1.9, t)
-        else: PROPS[n](c, s.cx, s.base, s.size * (1.0 if n not in ('well', 'ship') else 1.5), t)
+        else: PROPS[n](c, s.cx, s.base, s.size * (1.0 if n not in GROUND else 1.5), t)
         c.restore(); over(f, toarr(sf_))
         add = np.zeros((H, W, 3), np.uint8)
         if n == 'candle':
@@ -160,7 +178,7 @@ def P_get(P, k, d): return P.get(k, d)
 
 class Crowd:
     def __init__(s, P, D, seed):
-        s.P = P; s.D = D; env = P.get('env', 'chapel'); s.time = P.get('time', 'night'); s.light = P.get('light', 'candle'); sd = P.get('seed', seed)
+        s.P = P; s.D = D; env = P.get('env', 'chapel'); s.time = scene_time(P); s.light = P.get('light', 'candle'); sd = P.get('seed', seed)
         bg, _ = cached(('env', env, sd, s.time), lambda: env_bg(env, sd, s.time)); s.bg = cached(('blur', env, sd, s.time, 9), lambda: cv2.GaussianBlur(bg, (0, 0), 9))
         s.cam = make_cam(P, D, 540, 1100, 'left'); dens = P.get('density', 1.0); s.rows = []
         for d, n, Hh, base, kn, sh in ((0.85, 8, 440, 1450, 0.6, 14), (1.15, 5, 700, 1690, 0.3, 8), (1.7, 3, 1050, 2040, 0.0, 0)):
@@ -171,28 +189,29 @@ class Crowd:
         cam = s.cam.at(t); fl = flick(t, 4.0)
         f = np.zeros((H, W, 3), np.uint8); over(f, warp(s.bg, cam, 0.3))
         cx, cy = cam.pt(540, 1080, 0.9)
-        apply_light(f, lightmap([(cx, cy, 820, LIGHTCOL[s.light], 1.3 * fl), (540, 420, 1000, (0.30, 0.46, 0.80), 0.6)], (0.16, 0.21, 0.32) if s.time == 'night' else AMBIENT[s.time]))
+        fire = s.light not in SUN; sky_ = {'day': 0.10, 'dawn': 0.25}.get(s.light, 0.6)
+        apply_light(f, lightmap([(cx, cy, 820, LIGHTCOL[s.light], 1.3 * fl if fire else 0.45), (540, 420, 1000, (0.30, 0.46, 0.80), sky_)], (0.16, 0.21, 0.32) if s.time == 'night' else AMBIENT[s.time]))
         sf_, c = surf(W, H)
         c.save(); cam.apply(c, 0.9)
         if s.light == 'candle':
             c.new_path(); c.rectangle(380, 1126, 320, 120); c.set_source(lin(0, 1126, 0, 1246, [(0, (60, 52, 52)), (1, (14, 12, 14))])); c.fill(); candle(c, 540, 1122, 28, 120, t, 50, 4.0)
-        else:
+        elif fire:
             for dx, hh in ((-40, 140), (10, 200), (60, 120)): flame(c, 540 + dx, 1120, hh, 42, t, dx * 0.1)
         c.restore()
         for (d, xs, Hh, base, kn, sh) in s.rows:
             c.save(); cam.apply(c, d)
-            for i, x in enumerate(xs): figure(c, x, base, Hh, lit=1 if x < 540 else -1, sway=math.sin(t * 1.3 + i * 1.7), kneel=kn if i % 2 else 0, shade=sh)
+            for i, x in enumerate(xs): figure(c, x, base, Hh, lit=1 if x < 540 else -1, sway=math.sin(t * 1.3 + i * 1.7), kneel=kn if i % 2 else 0, shade=sh + (0 if fire else 34 if s.light == 'day' else 16), rim=1.0 if fire else 0.12)
             c.restore()
         over(f, toarr(sf_))
         add = np.zeros((H, W, 3), np.uint8); fx, fy = cam.pt(540, 1100, 0.9); k = cam.s(0.9)
-        glow(add, fx, fy, 320 * k, GLOWCOL[s.light], 0.8 * fl); glow(add, fx, fy, 110 * k, (140, 210, 255), 0.9 * fl)
+        if fire: glow(add, fx, fy, 320 * k, GLOWCOL[s.light], 0.8 * fl); glow(add, fx, fy, 110 * k, (140, 210, 255), 0.9 * fl)
         dust(add, t, cam)
         return f, add
 
 
 class Face:
     def __init__(s, P, D, seed):
-        s.P = P; s.D = D; ch = dict(CHARS[P.get('char', 'man')]); s.light = P.get('light', 'candle'); s.time = P.get('time', 'night')
+        s.P = P; s.D = D; ch = dict(CHARS[P.get('char', 'man')]); s.light = P.get('light', 'candle'); s.time = scene_time(P)
         s.side = P.get('side', 'right' if s.light != 'dawn' else 'left'); ch['light'] = 1 if s.side == 'right' else -1
         if 'age' in P and not isinstance(P['age'], list): ch['age'] = P['age']
         s.ch = ch; env = P.get('env', 'chapel'); sd = P.get('seed', seed)
@@ -200,7 +219,7 @@ class Face:
         s.cam = Cam(1.0, 1.15, 540, 880, (0, 0), (0, -16), D)
         s.emo = EMO[P.get('emotion', 'calm')]; g = P.get('gaze', 'center'); s.g = [GAZE[x] for x in (g if isinstance(g, list) else [g, g])]
         s.agev = P.get('age') if isinstance(P.get('age'), list) else None
-        if s.light == 'dawn' or s.light == 'day': s.ls = (-200 if s.side == 'left' else 1280, 760, 900, LIGHTCOL[s.light], 0.85)
+        if s.light == 'dawn' or s.light == 'day': s.ls = (-200 if s.side == 'left' else 1280, 760, 900, LIGHTCOL[s.light], 0.60 if s.light == 'day' else 1.0)
         else: s.ls = (1180 if s.side == 'right' else -100, 860, 820, LIGHTCOL[s.light], 1.2)
         s.amb = AMBIENT[s.time] if s.time != 'night' else (0.20, 0.25, 0.36)
 

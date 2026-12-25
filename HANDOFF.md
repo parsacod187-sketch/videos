@@ -1,4 +1,14 @@
-# Handoff: History & More (Stand 2026-12-20)
+# Handoff: History & More (Stand 2026-12-25)
+
+## Aktueller Stand (gilt vor allem, was weiter unten steht)
+- Gerendert wird nur noch mit `engine2` (Doku: `engine2/README.md`, Vorlage: `stories/vorlage_v3.json`, 15 Beats, ca. 63 s). `engine/` liefert nur noch die Sprachmodelle.
+- Ablauf: Stories schreiben -> `tools/check_story.py` -> Hook-Stimme -> Vorschau -> Rendern -> `system/qc.py` + `tools/check_audio.py` -> `tools/publish_day.py` -> Instagram -> E-Mails -> `tools/log_event.py`.
+- `tools/publish_day.py` prueft QC und Ton selbst, traegt `queue.json` UND `system/topics.json` ein (Themen NICHT zusaetzlich von Hand anhaengen), committet Stories + Hook-Stimmen und pusht auf main, auch bei losgeloestem HEAD. `--dry-run` zeigt nur, was passieren wuerde.
+- Videos bleiben 4 Tage auf dem Branch `media`. Vorher wurde er taeglich ueberschrieben, dadurch waren die Download-Links aelterer E-Mails tot.
+- Protokoll: `python3 tools/log_event.py ok "Instagram: ..." "E-Mails: ..."` statt status.json von Hand zu aendern (sonst Merge-Konflikt mit dem Upload-Workflow).
+
+---
+# Aelterer Stand (2026-12-20, teilweise ueberholt)
 
 ## Kanal
 - YouTube + Instagram `historyandmore_ai` (Account-ID 17841468538822731). TikTok: manueller Upload durch den Besitzer.

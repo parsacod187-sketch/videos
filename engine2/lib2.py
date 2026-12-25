@@ -274,7 +274,7 @@ def rays_layer(x0=540, y0=500, spread=(-760, 160)):
 
 
 # ---------------------------------------------------------------- Zeichnen: Figuren (Silhouetten mit Randlicht)
-def figure(ctx, x, base, Hh, lit=1, sway=0.0, kneel=0.0, hood=True, shade=0.0):
+def figure(ctx, x, base, Hh, lit=1, sway=0.0, kneel=0.0, hood=True, shade=0.0, rim=1.0):
     ctx.save(); ctx.translate(x, base)
     ctx.scale(1, 1 - kneel * 0.26)
     h = Hh; r = h * 0.085
@@ -289,14 +289,14 @@ def figure(ctx, x, base, Hh, lit=1, sway=0.0, kneel=0.0, hood=True, shade=0.0):
     ctx.curve_to(r * 3.6, hy + r * 3.2, r * 2.6, hy + r * 1.8, r * 0.95, hy + r * 1.5)
     ctx.close_path()
     ctx.set_source(lin(0, hy, 0, 0, [(0, (cb[0] + 22, cb[1] + 18, cb[2] + 20)), (0.5, cb), (1, (cb[0] * .6, cb[1] * .6, cb[2] * .6))])); ctx.fill_preserve()
-    ctx.set_source(lin(h * 0.36 * lit, 0, 0, 0, [(0, (255, 170, 90), 0.95), (0.55, (255, 130, 50), 0.0)])); ctx.fill()
+    ctx.set_source(lin(h * 0.36 * lit, 0, 0, 0, [(0, (255, 170, 90), 0.95 * rim), (0.55, (255, 130, 50), 0.0)])); ctx.fill()
     # Kapuze: Spitzkegel
     ctx.new_path(); ctx.move_to(-r * 1.55, hy + r * 1.6)
     ctx.curve_to(-r * 1.9, hy - r * 0.4, -r * 0.9, hy - r * 1.5, sway * 1.5, hy - r * 2.5)
     ctx.curve_to(r * 0.9, hy - r * 1.5, r * 1.9, hy - r * 0.4, r * 1.55, hy + r * 1.6)
     ctx.curve_to(r * 0.7, hy + r * 2.0, -r * 0.7, hy + r * 2.0, -r * 1.55, hy + r * 1.6); ctx.close_path()
     ctx.set_source_rgb(*((cb[0] + 6) / 255, (cb[1] + 5) / 255, (cb[2] + 8) / 255)); ctx.fill_preserve()
-    ctx.set_source(lin(r * 1.9 * lit, 0, -r * 0.4 * lit, 0, [(0, (255, 185, 110), 1.0), (0.8, (255, 130, 50), 0)])); ctx.fill()
+    ctx.set_source(lin(r * 1.9 * lit, 0, -r * 0.4 * lit, 0, [(0, (255, 185, 110), 1.0 * rim), (0.8, (255, 130, 50), 0)])); ctx.fill()
     # dunkles Gesichtsloch
     ctx.new_path(); ctx.save(); ctx.translate(-r * 0.15 * lit, hy + r * 0.35); ctx.scale(1, 1.25); ctx.arc(0, 0, r * 0.95, 0, 6.3); ctx.restore()
     ctx.set_source_rgba(0.02, 0.02, 0.03, 0.95); ctx.fill()

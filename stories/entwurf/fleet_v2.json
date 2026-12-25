@@ -1,0 +1,305 @@
+{
+ "title": "The Fleet That Never Sailed #shorts",
+ "pill": "The Fleet That Never Sailed",
+ "pill_sub": "a Viking-age tale (fiction)",
+ "description": "For twelve years, distant towns paid tribute to a Viking harbor. Then a boy discovers there is no fleet. Would you expose the bluff? Comment EXPOSE or BLUFF.\n\nOriginal fictional story, AI-generated. #shorts #vikings #darkhistory #storytime",
+ "tags": [
+  "shorts",
+  "dark history",
+  "story",
+  "moral choice",
+  "animation",
+  "plot twist",
+  "vikings"
+ ],
+ "ig_caption": "Twelve years of silver. One rotten fleet. EXPOSE or BLUFF? Comment below #vikings #darkhistory #storytime #moralchoice #plottwist #animation",
+ "topic": "Viking harbor Skarn: fleet is rotten, tribute paid on a bluff; rival fleet arrives (fictional, bluff, moral choice)",
+ "seed": 32,
+ "music": "ref_b",
+ "voice": "af_heart",
+ "turn": 6,
+ "climax": 11,
+ "beats": [
+  {
+   "line": "Every spring, the longship Raven returned heavy with silver.",
+   "keys": [
+    "Raven",
+    "silver"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "fjord",
+     "light": "dawn",
+     "cam": "push",
+     "time": "dawn",
+     "obj": null
+    },
+    {
+     "type": "prop",
+     "prop": "longship",
+     "env": "fjord",
+     "light": "dawn",
+     "cam": "push"
+    },
+    {
+     "type": "prop",
+     "prop": "coins",
+     "env": "hall",
+     "light": "torch",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Yet Skarn had not fought a battle in twelve years.",
+   "keys": [
+    "battle",
+    "twelve"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "fjord",
+     "light": "fire",
+     "density": 1.0,
+     "time": "dusk"
+    }
+   ]
+  },
+  {
+   "line": "Distant towns simply paid to be left alone.",
+   "keys": [
+    "paid",
+    "alone"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "coins",
+     "env": "hall",
+     "light": "candle",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "They feared the forty warships moored in Skarn's fjord.",
+   "keys": [
+    "feared",
+    "forty"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "fjord",
+     "light": "dawn",
+     "cam": "left",
+     "time": "dawn",
+     "obj": null
+    }
+   ],
+   "banner": "40 warships",
+   "banner_color": "blue"
+  },
+  {
+   "line": "But nobody was ever allowed near those ships.",
+   "keys": [
+    "nobody",
+    "near"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "fjord",
+     "light": "torch",
+     "density": 0.8,
+     "time": "night"
+    }
+   ]
+  },
+  {
+   "line": "One night, young Eyvind swam out to them.",
+   "keys": [
+    "night",
+    "Eyvind"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "anchor",
+     "env": "fjord",
+     "light": "moon",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "They were empty shells. Rotten wood and painted shields.",
+   "keys": [
+    "empty",
+    "painted"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "fjord",
+     "light": "moon",
+     "cam": "push",
+     "time": "night",
+     "obj": null
+    }
+   ],
+   "banner": "0 seaworthy",
+   "banner_color": "red"
+  },
+  {
+   "line": "Only the Raven could still sail.",
+   "keys": [
+    "only",
+    "Raven"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "longship",
+     "env": "fjord",
+     "light": "moon",
+     "cam": "push"
+    }
+   ],
+   "banner": "1 real ship",
+   "banner_color": "amber"
+  },
+  {
+   "line": "The chief had traded the fleet for winter grain.",
+   "keys": [
+    "traded",
+    "grain"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "elder",
+     "emotion": "sad",
+     "gaze": "down",
+     "light": "candle",
+     "side": "left",
+     "env": "hall"
+    }
+   ]
+  },
+  {
+   "line": "Since then, Skarn had lived on fear alone.",
+   "keys": [
+    "fear",
+    "alone"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "hall",
+     "light": "torch",
+     "density": 1.2,
+     "time": "night"
+    }
+   ]
+  },
+  {
+   "line": "His lie had fed every child for twelve years.",
+   "keys": [
+    "lie",
+    "child"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "loaf",
+     "env": "hall",
+     "light": "candle",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Now twelve real warships entered the fjord.",
+   "keys": [
+    "real",
+    "warships"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "fjord",
+     "light": "dawn",
+     "cam": "push",
+     "time": "dawn",
+     "obj": null
+    }
+   ],
+   "banner": "12 sails",
+   "banner_color": "red"
+  },
+  {
+   "line": "If Eyvind speaks, the village can still flee.",
+   "keys": [
+    "speaks",
+    "flee"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "fjord",
+     "light": "fire",
+     "density": 1.4,
+     "time": "dusk"
+    }
+   ]
+  },
+  {
+   "line": "If he stays silent, the bluff might hold once more.",
+   "keys": [
+    "silent",
+    "bluff"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "man",
+     "emotion": "worry",
+     "gaze": [
+      "left",
+      "down"
+     ],
+     "light": "dawn",
+     "side": "left",
+     "age": 0.0,
+     "env": "fjord"
+    }
+   ]
+  },
+  {
+   "line": "Would you expose the bluff?",
+   "keys": [],
+   "shots": [
+    {
+     "type": "choice",
+     "env": "fjord",
+     "a": [
+      "EXPOSE",
+      "Everyone flees. Skarn's shield is gone."
+     ],
+     "b": [
+      "BLUFF",
+      "Stay silent. Bet every life on a lie."
+     ],
+     "question": "Would you expose the bluff?"
+    }
+   ]
+  }
+ ],
+ "speed": 0.88,
+ "voice_files": {
+  "0": "voice/raven_2026-12-25.mp3"
+ }
+}
