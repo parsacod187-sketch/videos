@@ -282,6 +282,11 @@
       "t": "2026-12-25T04:19:43.707499+00:00",
       "level": "ok",
       "msg": "2026-12-25: 3 Videos (tulip 1637, Viking fleet, gold creek) QC/Audio OK, Instagram x3 gepostet, E-Mails x3 gesendet, ElevenLabs-Hook x3 ok, YouTube hochgeladen"
+    },
+    {
+      "t": "2026-12-25T12:21:42+00:00",
+      "level": "ok",
+      "msg": "Verbesserungen: Tageslicht-Fehler behoben, neue Bilder (snow, pyramids, railway, mine, fjord; tulip, longship, locomotive, lantern, watch), check_story.py, media-Aufbewahrung 4 Tage, topics.json bereinigt"
     }
   ]
 }
