@@ -1,0 +1,61 @@
+{
+ "baker": {
+  "shirt": "#ffffff",
+  "apron": "#ff8fb0",
+  "pants": "#5a6a8a",
+  "hat": "chef",
+  "stache": "#5a3a22",
+  "skin": "light",
+  "belly": 1
+ },
+ "teacher": {
+  "shirt": "#7b5cff",
+  "hair": "bun",
+  "hairColor": "#7a3b22",
+  "glasses": 1,
+  "lash": 1,
+  "skin": "tan",
+  "pants": "#3a2f5c"
+ },
+ "runner": {
+  "shirt": "#19c37d",
+  "stripes": "#ffffff",
+  "hat": "cap",
+  "hatColor": "#ff7a1a",
+  "skin": "dark",
+  "pants": "#1f2430"
+ },
+ "girl": {
+  "shirt": "#ff5fa2",
+  "hair": "pigtails",
+  "hairColor": "#e8a33d",
+  "lash": 1,
+  "skin": "light",
+  "pants": "#5ec8ff"
+ },
+ "bully": {
+  "shirt": "#23262f",
+  "logo": "X",
+  "hair": "spiky",
+  "hairColor": "#d8402c",
+  "skin": "light",
+  "pants": "#6b7285"
+ },
+ "grandma": {
+  "shirt": "#c78bff",
+  "dress": "#c78bff",
+  "hair": "bun",
+  "hairColor": "#dfe3ea",
+  "glasses": 1,
+  "lash": 1,
+  "skin": "light"
+ },
+ "mom": {
+  "shirt": "#ff8a4c",
+  "hair": "long",
+  "hairColor": "#4a2e1f",
+  "lash": 1,
+  "skin": "tan",
+  "pants": "#3f5fa8"
+ }
+}

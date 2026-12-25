@@ -174,7 +174,7 @@
    "skin": "tan",
    "pants": "#3f5fa8",
    "voice": {
-    "voice": "am_onyx",
+    "voice": "am_fenrir",
     "pitch": 0.9,
     "speed": 1.0
    }
@@ -734,7 +734,7 @@
      "shake": 0.8
     }
    ],
-   "spoken": "Ah, ah, achoo!",
+   "spoken": "Ah. Ah. Ahh-choo!",
    "post": 0.35
   },
   {
@@ -1009,7 +1009,7 @@
      "shake": 0.8
     }
    ],
-   "spoken": "Achoo!",
+   "spoken": "Ah-choo!",
    "post": 0.35
   },
   {
@@ -1196,7 +1196,8 @@
      ],
      "w": 0.7
     }
-   ]
+   ],
+   "spoken": "One more pinch of pepper, and, ah-choo! I was finally me again."
   },
   {
    "say": "I hugged my mom so hard. I said, you won't believe my day.",
@@ -1429,6 +1430,7 @@
     }
    ],
    "who": "momdeep",
+   "spoken": "Woof!",
    "pre": 0.2,
    "post": 0.6
   }

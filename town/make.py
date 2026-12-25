@@ -59,7 +59,7 @@ def build(st, work):
     e = np.convolve(np.abs(vo), np.ones(2400) / 2400, 'same'); duck = 1 / (1 + 7 * e); mix = (vo + .20 * se + .16 * mu * duck)[:n]; f = int(.35 * A.SR); mix[-f:] *= np.linspace(1, 0, f)
     mix = np.tanh(mix * 1.5) / np.tanh(1.5); mix *= .89 / np.abs(mix).max(); sf.write(work + '/mix.wav', mix.astype(np.float32), A.SR); json.dump(dict(total=total, shots=shots, words=words), open(work + '/timeline.json', 'w')); return total
 def main():
-    p = os.path.abspath(sys.argv[1]); st = json.load(open(p)); slug = os.path.splitext(os.path.basename(p))[0]; out = os.path.abspath(os.environ.get('OUT', 'out')); work = f'{out}/{slug}_town'; os.makedirs(work, exist_ok=True); models()
+    p = os.path.abspath(sys.argv[1]); st = json.load(open(p)); st['cast'] = {**json.load(open(HERE + '/cast.json')), **st.get('cast', {})}; slug = os.path.splitext(os.path.basename(p))[0]; out = os.path.abspath(os.environ.get('OUT', 'out')); work = f'{out}/{slug}_town'; os.makedirs(work, exist_ok=True); models()
     json.dump(st, open(work + '/story.json', 'w')); tlp = work + '/timeline.json'
     if not os.path.exists(tlp): json.dump({}, open(tlp, 'w'))
     node = ['node', HERE + '/render.js', work]; names = json.loads(subprocess.run(node + ['names'], capture_output=True, text=True, check=True).stdout.strip().splitlines()[-1]); err, hint = check(st, names)
@@ -71,5 +71,8 @@ def main():
         subprocess.run(['rm', '-rf', work + '/pv']); subprocess.run(node + ['preview'], check=True); subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', work + '/pv/%03d.jpg', '-vf', 'scale=240:-1,tile=8x6', '-frames:v', '1', work + '/preview.jpg'], check=True); return print(work + '/preview.jpg')
     nf = int(total * FPS); h = nf // 2; ps = [subprocess.Popen(node + [str(a), str(b), f'{work}/p{i}.mp4']) for i, (a, b) in enumerate(((0, h), (h, nf)))]
     if any([q.wait() for q in ps]): sys.exit('Render fehlgeschlagen')
-    open(work + '/l.txt', 'w').write('file p0.mp4\nfile p1.mp4\n'); subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'concat', '-i', work + '/l.txt', '-i', work + '/mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', f'{out}/{slug}.mp4'], check=True); print('fertig', f'{out}/{slug}.mp4')
+    open(work + '/l.txt', 'w').write('file p0.mp4\nfile p1.mp4\n'); subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'concat', '-i', work + '/l.txt', '-i', work + '/mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', f'{out}/{slug}.mp4'], check=True)
+    tp = HERE + '/topics.json'; T = json.load(open(tp)) if os.path.exists(tp) else []
+    if slug not in [x['slug'] for x in T]: T.append(dict(slug=slug, title=st['title'], topic=st['topic'])); json.dump(T, open(tp, 'w'), indent=1, ensure_ascii=False)
+    print('fertig', f'{out}/{slug}.mp4')
 if __name__ == '__main__': main()
