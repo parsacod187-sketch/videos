@@ -1,0 +1,285 @@
+{
+ "title": "The Gold Behind Ada's Cabin #shorts",
+ "pill": "The Gold Behind Ada's Cabin",
+ "pill_sub": "a frontier tale (fiction)",
+ "description": "Gold appears every night behind a cabin, and hundreds of miners arrive. Then Ada learns where it really comes from. Would you seal the creek? Comment SEAL or DIG ON.\n\nOriginal fictional story, AI-generated. #shorts #goldrush #darkhistory #storytime",
+ "tags": [
+  "shorts",
+  "dark history",
+  "story",
+  "moral choice",
+  "animation",
+  "plot twist",
+  "gold rush",
+  "frontier"
+ ],
+ "ig_caption": "Gold washed up every night. Then she learned what it cost the valley. SEAL or DIG ON? Comment below #goldrush #darkhistory #storytime #moralchoice #plottwist #animation",
+ "topic": "Frontier gold creek: gold comes from the village spring washing out; seal or dig on (fictional, price of success, moral choice)",
+ "seed": 33,
+ "music": "ref_b",
+ "voice": "af_heart",
+ "turn": 6,
+ "climax": 11,
+ "beats": [
+  {
+   "line": "Every night, gold washed up behind Ada's cabin.",
+   "keys": [
+    "gold",
+    "Ada"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "forest",
+     "light": "fire",
+     "cam": "push",
+     "time": "dusk",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "The creek had never carried a single flake before.",
+   "keys": [
+    "never",
+    "flake"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "coins",
+     "env": "forest",
+     "light": "fire",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Miners camped along the bank, hungry for her luck.",
+   "keys": [
+    "miners",
+    "luck"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "forest",
+     "light": "fire",
+     "density": 1.2,
+     "time": "dusk"
+    }
+   ]
+  },
+  {
+   "line": "Her claim grew richer with every sunrise.",
+   "keys": [
+    "richer"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "forest",
+     "light": "fire",
+     "cam": "left",
+     "time": "dusk",
+     "obj": null
+    }
+   ],
+   "banner": "40 ounces",
+   "banner_color": "amber"
+  },
+  {
+   "line": "Her late father's compass always pointed up the creek.",
+   "keys": [
+    "father",
+    "compass"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "compass",
+     "env": "forest",
+     "light": "fire",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Soon, three hundred miners waited for her signal.",
+   "keys": [
+    "three",
+    "hundred"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "forest",
+     "light": "fire",
+     "density": 1.4,
+     "time": "night"
+    }
+   ],
+   "banner": "300 miners",
+   "banner_color": "amber"
+  },
+  {
+   "line": "But the gold never came from the mountain.",
+   "keys": [
+    "never",
+    "mountain"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "forest",
+     "light": "moon",
+     "cam": "still",
+     "time": "night",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "It came from the village spring, washing out its bed.",
+   "keys": [
+    "village",
+    "spring"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "well",
+     "env": "forest",
+     "light": "moon",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Each nugget meant the village well sank lower.",
+   "keys": [
+    "nugget",
+    "lower"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "old_woman",
+     "emotion": "worry",
+     "gaze": "down",
+     "light": "fire",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "line": "Downstream, farmers now carried water from three miles away.",
+   "keys": [
+    "farmers",
+    "water"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "forest",
+     "light": "torch",
+     "density": 0.9,
+     "time": "dusk"
+    }
+   ],
+   "banner": "Well: 3 feet left",
+   "banner_color": "red"
+  },
+  {
+   "line": "Her father's notes warned: seal the creek before summer.",
+   "keys": [
+    "seal",
+    "summer"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "letter",
+     "env": "forest",
+     "light": "fire",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Summer begins tomorrow, and the spring is nearly gone.",
+   "keys": [
+    "tomorrow",
+    "gone"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "forest",
+     "light": "dawn",
+     "cam": "push",
+     "time": "dawn",
+     "obj": null
+    }
+   ],
+   "banner": "1 day",
+   "banner_color": "red"
+  },
+  {
+   "line": "If she sealed it, the gold and the camp vanish.",
+   "keys": [
+    "sealed",
+    "vanish"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "forest",
+     "light": "fire",
+     "density": 0.8,
+     "time": "dawn"
+    }
+   ]
+  },
+  {
+   "line": "If she dug on, the village would lose its water.",
+   "keys": [
+    "dug",
+    "water"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "farmer",
+     "emotion": "sad",
+     "gaze": "right",
+     "light": "dawn",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "line": "Would you seal the creek?",
+   "keys": [],
+   "shots": [
+    {
+     "type": "choice",
+     "env": "forest",
+     "a": [
+      "SEAL",
+      "Save the village. Lose every ounce."
+     ],
+     "b": [
+      "DIG ON",
+      "Take the gold. The well runs dry."
+     ],
+     "question": "Would you seal the creek?"
+    }
+   ]
+  }
+ ],
+ "speed": 0.88,
+ "voice_files": {
+  "0": "voice/gold_2026-12-25.mp3"
+ }
+}

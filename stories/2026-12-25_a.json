@@ -1,0 +1,286 @@
+{
+ "title": "The Bulb Worth Three Houses (1637) #shorts",
+ "pill": "The Bulb Worth Three Houses",
+ "pill_sub": "inspired by real history",
+ "description": "Haarlem, 1637: a single striped tulip bulb is worth more than a house. Then its owner learns what the stripes really are. Would you sell? Comment SELL or CONFESS.\n\nInspired by real history. Fictional characters, AI-generated. #shorts #darkhistory #storytime #moralchoice",
+ "tags": [
+  "shorts",
+  "dark history",
+  "story",
+  "moral choice",
+  "animation",
+  "plot twist",
+  "tulip mania",
+  "1637"
+ ],
+ "ig_caption": "One tulip bulb cost three houses. Then she learned the secret of its stripes. SELL or CONFESS? Comment below #darkhistory #history #storytime #moralchoice #plottwist #animation",
+ "topic": "1637 tulip mania backdrop; striped bulb is sick and has ruined neighbors' fields; sell or confess (inspired by real history, fictional characters, moral choice)",
+ "seed": 31,
+ "music": "ref_b",
+ "voice": "af_heart",
+ "turn": 6,
+ "climax": 11,
+ "beats": [
+  {
+   "line": "In 1637, one flower bulb cost more than a house.",
+   "keys": [
+    "1637",
+    "house"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "street",
+     "light": "day",
+     "cam": "push",
+     "time": "day",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Haarlem traders shouted prices over a single striped tulip.",
+   "keys": [
+    "striped",
+    "tulip"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "street",
+     "light": "day",
+     "density": 1.2,
+     "time": "day"
+    }
+   ]
+  },
+  {
+   "line": "Marta owned the last bulb and a buyer's contract.",
+   "keys": [
+    "last",
+    "contract"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "letter",
+     "env": "street",
+     "light": "day",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Every morning, merchants offered more gold than the day before.",
+   "keys": [
+    "more",
+    "gold"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "street",
+     "light": "day",
+     "cam": "left",
+     "time": "day",
+     "obj": null
+    }
+   ],
+   "banner": "Price: 3 houses",
+   "banner_color": "amber"
+  },
+  {
+   "line": "Then every rival field bloomed plain and pale.",
+   "keys": [
+    "rival",
+    "pale"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "street",
+     "light": "day",
+     "density": 1.0,
+     "time": "day"
+    }
+   ],
+   "banner": "7 fields failed",
+   "banner_color": "red"
+  },
+  {
+   "line": "Only Marta's flower still wore its famous stripes.",
+   "keys": [
+    "only",
+    "stripes"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "coins",
+     "env": "street",
+     "light": "day",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "But the stripes were never a gift. They were a sickness.",
+   "keys": [
+    "never",
+    "sickness"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "woman",
+     "emotion": "fear",
+     "gaze": "down",
+     "light": "day",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "line": "Each striped bulb weakened a little more every year.",
+   "keys": [
+    "weakened",
+    "year"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "street",
+     "light": "day",
+     "cam": "right",
+     "time": "day",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "Hers would never bloom again after this spring.",
+   "keys": [
+    "never",
+    "spring"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "hourglass",
+     "env": "street",
+     "light": "day",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Her sickness had crept into every neighbor's garden.",
+   "keys": [
+    "crept",
+    "neighbor"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "street",
+     "light": "day",
+     "density": 0.8,
+     "time": "dusk"
+    }
+   ],
+   "banner": "7 fields ruined",
+   "banner_color": "red"
+  },
+  {
+   "line": "The buyer was not a rival. He was a stranger.",
+   "keys": [
+    "stranger"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "stranger",
+     "emotion": "stern",
+     "gaze": "right",
+     "light": "day",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "line": "Tomorrow he pays three houses, in cash.",
+   "keys": [
+    "tomorrow",
+    "three"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "coins",
+     "env": "street",
+     "light": "day",
+     "cam": "push"
+    }
+   ],
+   "banner": "3 houses",
+   "banner_color": "amber"
+  },
+  {
+   "line": "If she sold, a stranger would own a dying bulb.",
+   "keys": [
+    "sold",
+    "dying"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "street",
+     "light": "torch",
+     "cam": "still",
+     "time": "dusk",
+     "obj": null
+    }
+   ]
+  },
+  {
+   "line": "If she told, her neighbors might save their fields.",
+   "keys": [
+    "told",
+    "save"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "elder",
+     "emotion": "sad",
+     "gaze": "left",
+     "light": "day",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "line": "Would you sell?",
+   "keys": [],
+   "shots": [
+    {
+     "type": "choice",
+     "env": "street",
+     "a": [
+      "SELL",
+      "Take three houses. Let the buyer find out."
+     ],
+     "b": [
+      "CONFESS",
+      "Tell the truth. Lose your fortune."
+     ],
+     "question": "Would you sell?"
+    }
+   ]
+  }
+ ],
+ "speed": 0.88,
+ "voice_files": {
+  "0": "voice/tulip_2026-12-25.mp3"
+ }
+}

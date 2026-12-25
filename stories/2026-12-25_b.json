@@ -1,0 +1,284 @@
+{
+ "title": "The Fleet That Never Sailed #shorts",
+ "pill": "The Fleet That Never Sailed",
+ "pill_sub": "a Viking-age tale (fiction)",
+ "description": "For twelve years, distant towns paid tribute to a Viking harbor. Then a boy discovers there is no fleet. Would you expose the bluff? Comment EXPOSE or BLUFF.\n\nOriginal fictional story, AI-generated. #shorts #vikings #darkhistory #storytime",
+ "tags": [
+  "shorts",
+  "dark history",
+  "story",
+  "moral choice",
+  "animation",
+  "plot twist",
+  "vikings"
+ ],
+ "ig_caption": "Twelve years of silver. One rotten fleet. EXPOSE or BLUFF? Comment below #vikings #darkhistory #storytime #moralchoice #plottwist #animation",
+ "topic": "Viking harbor Skarn: fleet is rotten, tribute paid on a bluff; rival fleet arrives (fictional, bluff, moral choice)",
+ "seed": 32,
+ "music": "ref_b",
+ "voice": "af_heart",
+ "turn": 6,
+ "climax": 11,
+ "beats": [
+  {
+   "line": "Every spring, the longship Raven returned heavy with silver.",
+   "keys": [
+    "Raven",
+    "silver"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "harbor",
+     "light": "dawn",
+     "cam": "push",
+     "time": "dawn",
+     "obj": "ship"
+    }
+   ]
+  },
+  {
+   "line": "No Skarn raider had sailed in twelve years.",
+   "keys": [
+    "twelve",
+    "years"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "harbor",
+     "light": "fire",
+     "density": 1.0,
+     "time": "dawn"
+    }
+   ]
+  },
+  {
+   "line": "Still, the chief's hall overflowed with foreign coin.",
+   "keys": [
+    "still",
+    "coin"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "coins",
+     "env": "harbor",
+     "light": "fire",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Distant towns paid tribute without a single battle.",
+   "keys": [
+    "tribute",
+    "battle"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "harbor",
+     "light": "dawn",
+     "cam": "left",
+     "time": "dawn",
+     "obj": null
+    }
+   ],
+   "banner": "12 quiet years",
+   "banner_color": "blue"
+  },
+  {
+   "line": "Young Eyvind wondered why those towns were so afraid.",
+   "keys": [
+    "afraid"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "harbor",
+     "light": "dawn",
+     "density": 0.7,
+     "time": "dawn"
+    }
+   ]
+  },
+  {
+   "line": "At dawn, he crept below the sleeping Raven's deck.",
+   "keys": [
+    "dawn",
+    "deck"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "anchor",
+     "env": "harbor",
+     "light": "dawn",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Her hull was rotten. So was every ship.",
+   "keys": [
+    "rotten",
+    "every"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "harbor",
+     "light": "dawn",
+     "cam": "still",
+     "time": "dawn",
+     "obj": null
+    }
+   ],
+   "banner": "0 seaworthy",
+   "banner_color": "red"
+  },
+  {
+   "line": "The fleet had not left the dock in years.",
+   "keys": [
+    "not",
+    "years"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "harbor",
+     "light": "fire",
+     "density": 1.1,
+     "time": "dusk"
+    }
+   ]
+  },
+  {
+   "line": "The towns feared a fleet that no longer existed.",
+   "keys": [
+    "feared",
+    "existed"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "elder",
+     "emotion": "sad",
+     "gaze": "down",
+     "light": "fire",
+     "side": "left"
+    }
+   ]
+  },
+  {
+   "line": "Each spring, one painted sail carried the chief's threats.",
+   "keys": [
+    "painted",
+    "threats"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "ship",
+     "env": "harbor",
+     "light": "dawn",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "Only the Raven could still sail, and her mast cracked.",
+   "keys": [
+    "only",
+    "cracked"
+   ],
+   "shots": [
+    {
+     "type": "crowd",
+     "env": "harbor",
+     "light": "dawn",
+     "density": 0.9,
+     "time": "dawn"
+    }
+   ],
+   "banner": "1 ship left",
+   "banner_color": "amber"
+  },
+  {
+   "line": "Today, a rival fleet crossed the horizon at last.",
+   "keys": [
+    "rival",
+    "today"
+   ],
+   "shots": [
+    {
+     "type": "wide",
+     "env": "harbor",
+     "light": "dawn",
+     "cam": "push",
+     "time": "dawn",
+     "obj": null
+    }
+   ],
+   "banner": "12 sails",
+   "banner_color": "red"
+  },
+  {
+   "line": "If he told the truth, the village could flee.",
+   "keys": [
+    "truth",
+    "flee"
+   ],
+   "shots": [
+    {
+     "type": "prop",
+     "prop": "coins",
+     "env": "harbor",
+     "light": "dawn",
+     "cam": "push"
+    }
+   ]
+  },
+  {
+   "line": "If he stayed silent, the bluff might scare them off.",
+   "keys": [
+    "silent",
+    "bluff"
+   ],
+   "shots": [
+    {
+     "type": "face",
+     "char": "stranger",
+     "emotion": "worry",
+     "gaze": "left",
+     "light": "dawn",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "line": "Would you expose the bluff?",
+   "keys": [],
+   "shots": [
+    {
+     "type": "choice",
+     "env": "harbor",
+     "a": [
+      "EXPOSE",
+      "Tell everyone. The village flees, poor."
+     ],
+     "b": [
+      "BLUFF",
+      "Keep the lie. Gamble on fear."
+     ],
+     "question": "Would you expose the bluff?"
+    }
+   ]
+  }
+ ],
+ "speed": 0.88,
+ "voice_files": {
+  "0": "voice/raven_2026-12-25.mp3"
+ }
+}
