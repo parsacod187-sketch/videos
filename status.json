@@ -83,6 +83,12 @@
       "pending": 3,
       "uploaded": 3,
       "failed": 0
+    },
+    {
+      "t": "2026-12-25T04:14:10Z",
+      "pending": 3,
+      "uploaded": 3,
+      "failed": 0
     }
   ],
   "events": [
@@ -250,6 +256,21 @@
       "t": "2026-12-24T11:43:29.167315+00:00",
       "level": "ok",
       "msg": "ElevenLabs-Hook: 3 Takes ok; Videos je 63.4 s, QC/Audio OK"
+    },
+    {
+      "t": "2026-12-25T04:14:10Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-25_2026-12-25_a.mp4 -> J559h9GDcEw"
+    },
+    {
+      "t": "2026-12-25T04:14:10Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-25_2026-12-25_b.mp4 -> C-lT02gSbXI"
+    },
+    {
+      "t": "2026-12-25T04:14:10Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-25_2026-12-25_c.mp4 -> kEasykzx9HM"
     }
   ]
 }
