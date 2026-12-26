@@ -95,6 +95,12 @@
       "pending": 0,
       "uploaded": 0,
       "failed": 0
+    },
+    {
+      "t": "2026-12-26T07:05:17Z",
+      "pending": 3,
+      "uploaded": 3,
+      "failed": 0
     }
   ],
   "events": [
@@ -287,6 +293,21 @@
       "t": "2026-12-25T12:21:42+00:00",
       "level": "ok",
       "msg": "Verbesserungen: Tageslicht-Fehler behoben, neue Bilder (snow, pyramids, railway, mine, fjord; tulip, longship, locomotive, lantern, watch), check_story.py, media-Aufbewahrung 4 Tage, topics.json bereinigt"
+    },
+    {
+      "t": "2026-12-26T07:05:17Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-26_2026-12-26_town_a.mp4 -> huqSiowzKEg"
+    },
+    {
+      "t": "2026-12-26T07:05:17Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-26_2026-12-26_town_b.mp4 -> 3OfZBHDvJiM"
+    },
+    {
+      "t": "2026-12-26T07:05:17Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-26_2026-12-26_town_c.mp4 -> Cc8UBNqh8tQ"
     }
   ]
 }
