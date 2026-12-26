@@ -24,15 +24,19 @@
  "description": "In this town, the clock strikes thirteen once a year, and every house ends up somewhere new. This year I stayed awake. What would you do if she found you?\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
  "tags": [
   "shorts",
+  "inthistown",
   "in this town",
   "story",
+  "storytime",
   "scary story",
   "plot twist",
   "animation",
   "3d animation",
-  "storytime"
+  "blocky animation",
+  "cartoon",
+  "fyp"
  ],
- "caption": "The whole town was tiptoeing. All except my house. 🔔 Would YOU have peeked? #inthistown #storytime #plottwist #scarystory #animation",
+ "caption": "The whole town was tiptoeing. All except my house. 🔔 Would YOU have peeked? #inthistown #story #storytime #plottwist #scarystory #animation #3danimation #cartoon #fyp #shorts",
  "cast": {
   "baker": {
    "shirt": "#ffffff",
@@ -129,12 +133,35 @@
    }
   }
  },
- "narrator": {
-  "voice": "am_puck",
-  "pitch": 1.08,
-  "speed": 1.02
- },
  "lines": [
+  {
+   "say": "In this town, the clock strikes thirteen once a year. Everybody hides indoors.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "low",
+      "move": "push",
+      "y": 1
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "clock",
+       "x": 0,
+       "z": -6,
+       "y": 7.5,
+       "scale": 1.8
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "ding",
+      "ding"
+     ]
+    }
+   ]
+  },
   {
    "say": "Last night I peeked during the thirteenth bell. And my whole town was sneaking away.",
    "shots": [
@@ -216,35 +243,7 @@
    ]
   },
   {
-   "say": "In this town, the clock strikes thirteen once a year.",
-   "shots": [
-    {
-     "set": "street",
-     "cam": {
-      "p": "low",
-      "move": "push",
-      "y": 1
-     },
-     "actors": [],
-     "objs": [
-      {
-       "o": "clock",
-       "x": 0,
-       "z": -6,
-       "y": 7.5,
-       "scale": 1.8
-      }
-     ],
-     "time": "night",
-     "sfx": [
-      "ding",
-      "ding"
-     ]
-    }
-   ]
-  },
-  {
-   "say": "Everybody hides indoors with the lights off. Nobody looks outside.",
+   "say": "Lights off. Nobody ever looks outside.",
    "shots": [
     {
      "set": "street",
@@ -473,18 +472,18 @@
       {
        "c": "me",
        "x": 0,
-       "z": 0.2,
-       "anim": "lie",
+       "z": -0.2,
+       "anim": "sit",
        "face": "sleepy",
        "ry": 0,
-       "y": 0.9
+       "y": 0.75
       }
      ],
      "objs": [
       {
        "o": "bed",
        "x": 0,
-       "z": 0.2
+       "z": 0.4
       }
      ],
      "time": "night",
@@ -545,18 +544,18 @@
       {
        "c": "me",
        "x": 0,
-       "z": 0.2,
-       "anim": "lie",
+       "z": -0.2,
+       "anim": "sit",
        "face": "scared",
        "ry": 0,
-       "y": 0.9
+       "y": 0.75
       }
      ],
      "objs": [
       {
        "o": "bed",
        "x": 0,
-       "z": 0.2
+       "z": 0.4
       }
      ],
      "time": "night",
@@ -916,18 +915,18 @@
       {
        "c": "me",
        "x": 0,
-       "z": 0.2,
+       "z": -0.2,
        "anim": "sit",
        "face": "scared",
        "ry": 0,
-       "y": 0.9
+       "y": 0.75
       }
      ],
      "objs": [
       {
        "o": "bed",
        "x": 0,
-       "z": 0.2
+       "z": 0.4
       }
      ],
      "time": "night",
@@ -1016,7 +1015,7 @@
        "anim": "idle",
        "face": "evil",
        "ry": 0,
-       "scale": 1.4
+       "scale": 1
       }
      ],
      "objs": [],

@@ -23,15 +23,19 @@
  "description": "In this town, every gift must be returned doubled by midnight. One smelly sock almost buried us all. Would you have thought of giving nothing?\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
  "tags": [
   "shorts",
+  "inthistown",
   "in this town",
   "story",
+  "storytime",
   "funny story",
   "plot twist",
   "animation",
   "3d animation",
-  "storytime"
+  "blocky animation",
+  "cartoon",
+  "fyp"
  ],
- "caption": "One smelly sock. Ten thousand socks owed. 🧦 Would YOU give nothing? #inthistown #storytime #plottwist #funny #animation",
+ "caption": "One smelly sock. Ten thousand socks owed. 🧦 Would YOU give nothing? #inthistown #story #storytime #plottwist #funny #animation #3danimation #cartoon #fyp #shorts",
  "cast": {
   "baker": {
    "shirt": "#ffffff",
@@ -132,6 +136,44 @@
   }
  },
  "lines": [
+  {
+   "say": "In this town, every gift must be returned doubled by midnight. No refunds.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "full",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": -1.3,
+       "z": 0,
+       "anim": "hold",
+       "face": "happy",
+       "ry": 50,
+       "hold": {
+        "o": "gift",
+        "scale": 0.7
+       }
+      },
+      {
+       "c": "girl",
+       "x": 1.3,
+       "z": 0,
+       "anim": "hold",
+       "face": "shock",
+       "ry": -50
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
   {
    "say": "Someone gave me one smelly sock. Now I owe the whole town ten thousand.",
    "shots": [
@@ -486,44 +528,6 @@
    ]
   },
   {
-   "say": "In this town, every gift must be returned doubled by midnight. No refunds.",
-   "shots": [
-    {
-     "set": "street",
-     "cam": {
-      "p": "full",
-      "move": "push"
-     },
-     "actors": [
-      {
-       "c": "baker",
-       "x": -1.3,
-       "z": 0,
-       "anim": "hold",
-       "face": "happy",
-       "ry": 50,
-       "hold": {
-        "o": "gift",
-        "scale": 0.7
-       }
-      },
-      {
-       "c": "girl",
-       "x": 1.3,
-       "z": 0,
-       "anim": "hold",
-       "face": "shock",
-       "ry": -50
-      }
-     ],
-     "objs": [],
-     "sfx": [
-      "sparkle"
-     ]
-    }
-   ]
-  },
-  {
    "say": "Get one cookie in the morning, and you owe two cookies by night.",
    "shots": [
     {
@@ -671,8 +675,9 @@
        "ry": 0,
        "hold": {
         "o": "gift",
-        "scale": 1.3,
-        "y": 1.3
+        "scale": 0.75,
+        "y": 0.95,
+        "z": 1.1
        }
       }
      ],
@@ -791,8 +796,9 @@
        "ry": 0,
        "hold": {
         "o": "slippers",
-        "scale": 1.1,
-        "y": 1.1
+        "scale": 0.8,
+        "y": 0.8,
+        "z": 1.1
        }
       },
       {
@@ -873,8 +879,9 @@
        "ry": 60,
        "hold": {
         "o": "slippers",
-        "scale": 1.1,
-        "y": 1.1
+        "scale": 0.8,
+        "y": 0.8,
+        "z": 1.1
        }
       },
       {
@@ -886,8 +893,9 @@
        "ry": -60,
        "hold": {
         "o": "slippers",
-        "scale": 1.1,
-        "y": 1.1
+        "scale": 0.8,
+        "y": 0.8,
+        "z": 1.1
        }
       }
      ],
@@ -943,7 +951,7 @@
      "actors": [
       {
        "c": "baker",
-       "x": -1.8,
+       "x": -2.2,
        "z": 0,
        "anim": "run",
        "face": "scared",
@@ -951,15 +959,15 @@
       },
       {
        "c": "teacher",
-       "x": 0.2,
-       "z": -0.8,
+       "x": 0,
+       "z": -1.2,
        "anim": "run",
        "face": "scared",
        "ry": -40
       },
       {
        "c": "girl",
-       "x": 1.8,
+       "x": 2.2,
        "z": 0.4,
        "anim": "run",
        "face": "shock",
@@ -1421,30 +1429,27 @@
      "actors": [
       {
        "c": "teacher",
-       "x": -2,
+       "x": -2.4,
        "z": 0,
        "anim": "scared",
        "face": "scared",
-       "ry": 0,
-       "y": 1
+       "ry": 0
       },
       {
        "c": "mailman",
        "x": 0,
-       "z": -0.5,
+       "z": -1.2,
        "anim": "scared",
        "face": "cry",
-       "ry": 0,
-       "y": 1.5
+       "ry": 0
       },
       {
        "c": "baker",
-       "x": 2,
+       "x": 2.4,
        "z": 0.2,
        "anim": "handsup",
        "face": "shock",
-       "ry": 0,
-       "y": 1
+       "ry": 0
       }
      ],
      "objs": [
@@ -2440,32 +2445,32 @@
      "actors": [
       {
        "c": "baker",
-       "x": -2.2,
-       "z": -0.6,
+       "x": -2.6,
+       "z": -1.2,
        "anim": "cheer",
        "face": "laugh",
        "ry": 0
       },
       {
        "c": "girl",
-       "x": -0.9,
-       "z": 0,
+       "x": -1.3,
+       "z": 0.2,
        "anim": "dance",
        "face": "laugh",
        "ry": 0
       },
       {
        "c": "me",
-       "x": 0.3,
-       "z": 0.4,
+       "x": 0,
+       "z": 0.9,
        "anim": "cheer",
        "face": "smug",
        "ry": 0
       },
       {
        "c": "teacher",
-       "x": 1.5,
-       "z": -0.4,
+       "x": 1.3,
+       "z": -0.6,
        "anim": "cheer",
        "face": "laugh",
        "ry": 0
@@ -2473,7 +2478,7 @@
       {
        "c": "bully",
        "x": 2.6,
-       "z": -0.6,
+       "z": -1.2,
        "anim": "cheer",
        "face": "happy",
        "ry": 0
@@ -2499,7 +2504,7 @@
      "actors": [
       {
        "c": "me",
-       "x": -0.55,
+       "x": -0.85,
        "z": 0.2,
        "anim": "hug",
        "face": "happy",
@@ -2507,7 +2512,7 @@
       },
       {
        "c": "grandma",
-       "x": 0.75,
+       "x": 0.95,
        "z": 0,
        "anim": "hug",
        "face": "love",
@@ -2624,8 +2629,9 @@
        "ry": 0,
        "hold": {
         "o": "slippers",
-        "scale": 1.1,
-        "y": 1.1
+        "scale": 0.8,
+        "y": 0.8,
+        "z": 1.1
        }
       }
      ],

@@ -32,3 +32,14 @@ Pakete: `pip install --break-system-packages soundfile kokoro-onnx sherpa-onnx`.
 - Stammfiguren in `cast.json` (baker teacher runner girl bully grandma mom), eigene Figuren in `cast` der Story: skin light|tan|brown|dark, shirt, pants, shoes, hair short|spiky|long|bun|pigtails|sides|bald, hairColor, hat top|cop|beanie|chef|helmet|cap|crown|party, beard, stache, glasses, mask, tie, badge, apron, stripes, logo, dress, belly, lash, kind dog|pigeon, voice=dict(voice=,pitch=,speed=).
 - Der Erzaehler `me` bekommt in jeder Story ein anderes Aussehen. Stimmen: am_puck (Kind), am_onyx/am_fenrir (tief), am_michael, af_heart, af_bella, af_sky.
 - Fehlt ein Ding oder Ort: in `town.js` bei OBJ/SETS ergaenzen (nur hinzufuegen), nicht um die Luecke herumschreiben.
+
+## Bildfehler vermeiden (Lehren vom 2026-12-26)
+- Nie Steine/Haufen mit `z` >= Figur platzieren: Haufen HINTER oder neben die Figur (z0 negativ, x breit), sonst verdecken sie Gesicht oder die ganze Figur. Figur nie mit `lie` unter Gegenstaenden verstecken.
+- Gehaltene Dinge klein halten (`scale` <= .8, `y` ~ .95, `z` 1.1), sonst verdecken sie das Gesicht.
+- Umarmungen: x der beiden Figuren mindestens 1.7 auseinander. Gruppen: mindestens 1.3 Abstand in x oder unterschiedliches z, sonst durchdringen sich Koerper.
+- Im Bett `sit`, `y=.75`, Figur z -.2, Bett z .4 (wie in beispiel.py), nicht `lie`.
+- Vorschau-Kontaktbogen jeder Story ansehen und auch ein Video-Raster (`ffmpeg -vf fps=1/1.5,tile`) nach dem Rendern.
+## Hashtags (Instagram/TikTok-Caption und YouTube-Tags)
+Immer: #inthistown #story #storytime #plottwist #animation #3danimation #cartoon #fyp #shorts + ein Genre (#funny oder #scarystory). YouTube-Tags zusaetzlich 'inthistown','blocky animation','cartoon','fyp'. NIE #roblox oder andere Spielemarken (Markenregel, make.py bricht ab).
+## PFLICHT: Jedes Video beginnt mit "In this town, ..." (Nutzerwunsch 2026-12-26, nicht verhandelbar)
+Zeile 0 beginnt woertlich mit "In this town," und nennt die Regel. Der verrueckte Moment ("Hook") kommt als Zeile 1. (Aelterer Hinweis "Zeile 0 = verrueckter Moment" gilt nicht mehr.) make.py meldet einen Fehler, wenn Zeile 0 nicht so beginnt.

@@ -4,7 +4,7 @@
 import json, os, re, subprocess, sys, numpy as np, soundfile as sf
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import audio as A
-FPS = 30; NAR = {'voice': 'am_puck', 'pitch': 1.14, 'speed': 1.07}
+FPS = 30; NAR = {'voice': 'af_nova', 'pitch': 1.05, 'speed': 1.08}
 COL = {'me': '#ffffff'}; PALC = ['#ffe14a', '#7de3ff', '#ff9ec4', '#9dff8a']
 def models():
     d = os.path.join(HERE, '..', 'engine', 'models'); os.makedirs(d, exist_ok=True)
@@ -16,6 +16,7 @@ def check(st, names):
     for k in ('title', 'description', 'tags', 'caption', 'topic', 'mood', 'twist'):
         if k not in st: e.append(f'Feld {k} fehlt')
     if 'in this town' not in ' '.join(l['say'].lower() for l in L[:3]): e.append('"In this town" muss in den ersten drei Zeilen vorkommen')
+    if not L[0]['say'].lower().startswith('in this town'): e.append('Zeile 0 muss mit "In this town," beginnen')
     if not 16 <= len(L) <= 30: e.append(f'{len(L)} Zeilen (16-30)')
     if not .4 <= st.get('twist', 0) / len(L) <= .9: h.append('twist (Zeilen-Index) sollte in der zweiten Haelfte liegen')
     if re.search(r'roblox|minecraft|fortnite|lego', json.dumps(st), re.I): e.append('Fremder Markenname in Story, Titel oder Tags')
