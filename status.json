@@ -308,6 +308,11 @@
       "t": "2026-12-26T07:05:17Z",
       "level": "ok",
       "msg": "hochgeladen: media/2026-12-26_2026-12-26_town_c.mp4 -> Cc8UBNqh8tQ"
+    },
+    {
+      "t": "2026-12-26T07:08:38+00:00",
+      "level": "ok",
+      "msg": "2026-12-26: 3 Town-Videos (Promise rocks, Thirteenth bell, Doubled gifts) QC/Town-Check OK, Instagram x3, E-Mails x3, kein ElevenLabs (Town-Format nutzt Kokoro), publish_day prueft Town mit town/check.py"
     }
   ]
 }
