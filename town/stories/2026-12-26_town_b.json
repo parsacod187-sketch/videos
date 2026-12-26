@@ -1,0 +1,1084 @@
+{
+ "title": "In This Town, The Clock Strikes Thirteen 🔔 #shorts",
+ "topic": "Clock strikes 13 once a year; the town sneaks away because a giant girl is counting for hide and seek",
+ "mood": "spooky",
+ "twist": 16,
+ "music_changes": [
+  [
+   8,
+   "silly"
+  ],
+  [
+   10,
+   "spooky"
+  ],
+  [
+   21,
+   "chase"
+  ]
+ ],
+ "silence": [
+  12,
+  13
+ ],
+ "description": "In this town, the clock strikes thirteen once a year, and every house ends up somewhere new. This year I stayed awake. What would you do if she found you?\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
+ "tags": [
+  "shorts",
+  "in this town",
+  "story",
+  "scary story",
+  "plot twist",
+  "animation",
+  "3d animation",
+  "storytime"
+ ],
+ "caption": "The whole town was tiptoeing. All except my house. 🔔 Would YOU have peeked? #inthistown #storytime #plottwist #scarystory #animation",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c",
+   "voice": {
+    "voice": "af_heart",
+    "pitch": 1.0,
+    "speed": 1.05
+   }
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285"
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light",
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 0.92,
+    "speed": 0.98
+   }
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8"
+  },
+  "me": {
+   "shirt": "#6a4cd9",
+   "logo": "M",
+   "hair": "sides",
+   "hairColor": "#e0a040",
+   "skin": "light",
+   "pants": "#2c3550",
+   "shoes": "#ff7b3d"
+  },
+  "dog": {
+   "kind": "dog"
+  },
+  "giant": {
+   "shirt": "#ff7bb5",
+   "hair": "pigtails",
+   "hairColor": "#7a4a22",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#4a6fe0",
+   "voice": {
+    "voice": "af_sky",
+    "pitch": 0.85,
+    "speed": 0.9
+   }
+  }
+ },
+ "narrator": {
+  "voice": "am_puck",
+  "pitch": 1.08,
+  "speed": 1.02
+ },
+ "lines": [
+  {
+   "say": "Last night I peeked during the thirteenth bell. And my whole town was sneaking away.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.6,
+       "anim": "creep",
+       "face": "shock",
+       "ry": 160,
+       "look": [
+        0,
+        -0.2
+       ]
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": [
+        -7,
+        -2
+       ],
+       "z": -6,
+       "color": "#ffb35c"
+      },
+      {
+       "o": "house",
+       "x": [
+        6,
+        2
+       ],
+       "z": -7,
+       "color": "#8fdc7a",
+       "roof": "#3f5fa8"
+      },
+      {
+       "o": "lamp",
+       "x": [
+        -3,
+        0
+       ],
+       "z": -1
+      },
+      {
+       "o": "mailbox",
+       "x": [
+        3,
+        1.2
+       ],
+       "z": 0
+      },
+      {
+       "o": "bench",
+       "x": [
+        0,
+        -2
+       ],
+       "z": -3
+      }
+     ],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      [
+       "riser",
+       0.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "In this town, the clock strikes thirteen once a year.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "low",
+      "move": "push",
+      "y": 1
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "clock",
+       "x": 0,
+       "z": -6,
+       "y": 7.5,
+       "scale": 1.8
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "ding",
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Everybody hides indoors with the lights off. Nobody looks outside.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "left"
+     },
+     "actors": [
+      {
+       "c": "teacher",
+       "x": [
+        -3.4,
+        -1.8
+       ],
+       "z": 0.2,
+       "anim": "run",
+       "face": "scared",
+       "ry": 90
+      },
+      {
+       "c": "baker",
+       "x": [
+        3.4,
+        1.8
+       ],
+       "z": 0.2,
+       "anim": "run",
+       "face": "scared",
+       "ry": -90
+      }
+     ],
+     "objs": [],
+     "time": "sunset"
+    }
+   ]
+  },
+  {
+   "say": "Nobody remembers why. It's tradition, like pie.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": -1.1,
+       "z": 0,
+       "anim": "hold",
+       "face": "happy",
+       "ry": 50,
+       "hold": {
+        "o": "food",
+        "scale": 0.8
+       }
+      },
+      {
+       "c": "me",
+       "x": 1.2,
+       "z": 0,
+       "anim": "eat",
+       "face": "happy",
+       "ry": -50
+      }
+     ],
+     "objs": []
+    }
+   ]
+  },
+  {
+   "say": "But here's the weird part. Every year, the town ends up somewhere new.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "far",
+      "move": "right",
+      "d": 14
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "shop",
+       "x": -4,
+       "z": -3,
+       "text": "BANK"
+      },
+      {
+       "o": "house",
+       "x": 3,
+       "z": -4
+      }
+     ],
+     "time": "day"
+    }
+   ]
+  },
+  {
+   "say": "Last year, the bank was next to the park. This year, it's next to my school.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "shop",
+       "x": 0,
+       "z": -8,
+       "text": "BANK"
+      }
+     ]
+    },
+    {
+     "set": "school",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "shop",
+       "x": -8,
+       "z": -6,
+       "text": "BANK"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Grandma says it's feng shui.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "grandma",
+       "x": 0,
+       "z": 0,
+       "anim": "wave",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": []
+    }
+   ],
+   "who": "grandma"
+  },
+  {
+   "say": "My teacher says it's a very strong wind.",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "teacher",
+       "x": 0,
+       "z": -1,
+       "anim": "point",
+       "face": "neutral",
+       "ry": 0
+      }
+     ],
+     "objs": []
+    }
+   ],
+   "who": "teacher"
+  },
+  {
+   "say": "I'm eleven. I do not believe in wind that strong.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "face",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "neutral",
+        "angry"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "day"
+    }
+   ]
+  },
+  {
+   "say": "So this year, I pretended to sleep. With one eye open.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.2,
+       "anim": "lie",
+       "face": "sleepy",
+       "ry": 0,
+       "y": 0.9
+      }
+     ],
+     "objs": [
+      {
+       "o": "bed",
+       "x": 0,
+       "z": 0.2
+      }
+     ],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "tick"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "One. Two. Three. The bell echoed through the dark.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "low",
+      "move": "push",
+      "y": 1
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "clock",
+       "x": 0,
+       "z": -6,
+       "y": 7.5,
+       "scale": 1.8
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "ding",
+      [
+       "ding",
+       0.8
+      ],
+      [
+       "ding",
+       1.6
+      ]
+     ],
+     "vignette": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Ten. Eleven. Twelve. Then I heard footsteps. Thousands of them.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.2,
+       "anim": "lie",
+       "face": "scared",
+       "ry": 0,
+       "y": 0.9
+      }
+     ],
+     "objs": [
+      {
+       "o": "bed",
+       "x": 0,
+       "z": 0.2
+      }
+     ],
+     "time": "night",
+     "vignette": 0.55,
+     "sfx": [
+      "heartbeat",
+      [
+       "heartbeat",
+       0.7
+      ],
+      [
+       "tick",
+       1.2
+      ]
+     ]
+    }
+   ],
+   "post": 0.2
+  },
+  {
+   "say": "Thirteen.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "far",
+      "move": "push",
+      "d": 16
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "clock",
+       "x": 0,
+       "z": -6,
+       "y": 7.5,
+       "scale": 1.8
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "boom"
+     ],
+     "flash": 1,
+     "vignette": 0.4
+    }
+   ],
+   "pre": 0.1,
+   "post": 0.8
+  },
+  {
+   "say": "I looked out my window. Every house was walking.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "left",
+      "d": 12
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "house",
+       "x": [
+        -7,
+        -2
+       ],
+       "z": -6,
+       "color": "#ffb35c"
+      },
+      {
+       "o": "house",
+       "x": [
+        6,
+        2
+       ],
+       "z": -7,
+       "color": "#8fdc7a",
+       "roof": "#3f5fa8"
+      },
+      {
+       "o": "lamp",
+       "x": [
+        -3,
+        0
+       ],
+       "z": -1
+      },
+      {
+       "o": "mailbox",
+       "x": [
+        3,
+        1.2
+       ],
+       "z": 0
+      },
+      {
+       "o": "bench",
+       "x": [
+        0,
+        -2
+       ],
+       "z": -3
+      }
+     ],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      [
+       "riser",
+       0.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "On tiptoe. The lamps, the benches, even the mailbox.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "dog",
+       "x": [
+        -1.8,
+        -0.4
+       ],
+       "z": 0.6,
+       "anim": "creep",
+       "face": "scared",
+       "ry": 60
+      }
+     ],
+     "objs": [
+      {
+       "o": "lamp",
+       "x": [
+        -0.2,
+        1.8
+       ],
+       "z": -1
+      },
+      {
+       "o": "mailbox",
+       "x": [
+        1.6,
+        3.2
+       ],
+       "z": 0.2
+      },
+      {
+       "o": "bench",
+       "x": [
+        0.2,
+        2.6
+       ],
+       "z": -2.4
+      }
+     ],
+     "time": "night",
+     "vignette": 0.4
+    }
+   ]
+  },
+  {
+   "say": "They were all sneaking away from the hill.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "right",
+      "d": 13
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "house",
+       "x": [
+        2,
+        -3
+       ],
+       "z": -7
+      },
+      {
+       "o": "house",
+       "x": [
+        -6,
+        -9
+       ],
+       "z": -7
+      },
+      {
+       "o": "tree",
+       "x": [
+        5,
+        2.5
+       ],
+       "z": -4
+      }
+     ],
+     "time": "night"
+    }
+   ]
+  },
+  {
+   "say": "Because behind it stood a giant girl, with her eyes shut tight.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "far",
+      "move": "rise",
+      "d": 17,
+      "y": 1.2,
+      "rise": 2
+     },
+     "actors": [
+      {
+       "c": "giant",
+       "x": 0,
+       "z": -10,
+       "anim": "idle",
+       "face": "sleepy",
+       "ry": 0,
+       "scale": 4.2,
+       "y": -4.5
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.45,
+     "sfx": [
+      [
+       "boom",
+       0.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "She was counting. The bell was her voice.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "far",
+      "move": "push",
+      "d": 15,
+      "y": 2
+     },
+     "actors": [
+      {
+       "c": "giant",
+       "x": 0,
+       "z": -10,
+       "anim": "idle",
+       "face": [
+        "sleepy",
+        "sleepy"
+       ],
+       "ry": 0,
+       "scale": 4.2,
+       "y": -4.5
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      "ding"
+     ],
+     "vignette": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Hide and seek. My town has been hiding for hundreds of years.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "high",
+      "move": "pull",
+      "d": 14
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "house",
+       "x": [
+        -7,
+        -2
+       ],
+       "z": -6,
+       "color": "#ffb35c"
+      },
+      {
+       "o": "house",
+       "x": [
+        6,
+        2
+       ],
+       "z": -7,
+       "color": "#8fdc7a",
+       "roof": "#3f5fa8"
+      },
+      {
+       "o": "lamp",
+       "x": [
+        -3,
+        0
+       ],
+       "z": -1
+      },
+      {
+       "o": "mailbox",
+       "x": [
+        3,
+        1.2
+       ],
+       "z": 0
+      },
+      {
+       "o": "bench",
+       "x": [
+        0,
+        -2
+       ],
+       "z": -3
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Houses only move when everybody inside is asleep. I was awake.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "scared",
+       "ry": 0,
+       "y": 0.9
+      }
+     ],
+     "objs": [
+      {
+       "o": "bed",
+       "x": 0,
+       "z": 0.2
+      }
+     ],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      "heartbeat"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "So my house stayed. All alone, on an empty street.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "far",
+      "move": "pull",
+      "d": 16
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "house",
+       "x": 0,
+       "z": -4,
+       "color": "#6a4cd9",
+       "roof": "#c4483c"
+      }
+     ],
+     "time": "night",
+     "vignette": 0.5
+    }
+   ]
+  },
+  {
+   "say": "The giant opened her eyes. Right at my window.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "far",
+      "move": "push",
+      "d": 16,
+      "y": 2
+     },
+     "actors": [
+      {
+       "c": "giant",
+       "x": 0,
+       "z": -10,
+       "anim": "idle",
+       "face": [
+        "neutral",
+        "happy"
+       ],
+       "ry": 0,
+       "scale": 4.2,
+       "y": -4.5
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      "boom"
+     ],
+     "vignette": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Found you.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "face",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "giant",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "evil",
+       "ry": 0,
+       "scale": 1.4
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.6
+    }
+   ],
+   "who": "giant",
+   "pre": 0.15,
+   "post": 0.45
+  },
+  {
+   "say": "Now it's your turn to hide. I'll count to thirteen.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "far",
+      "move": "rise",
+      "d": 17,
+      "y": 1.5,
+      "rise": 3
+     },
+     "actors": [
+      {
+       "c": "giant",
+       "x": 0,
+       "z": -10,
+       "anim": "idle",
+       "face": [
+        "happy",
+        "sleepy"
+       ],
+       "ry": 0,
+       "scale": 4.2,
+       "y": -4.5
+      },
+      {
+       "c": "me",
+       "x": 0,
+       "z": [
+        2,
+        -1
+       ],
+       "anim": "run",
+       "face": "scared",
+       "ry": 180
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.45,
+     "sfx": [
+      [
+       "ding",
+       0.4
+      ]
+     ]
+    }
+   ],
+   "who": "giant",
+   "post": 0.6
+  }
+ ]
+}

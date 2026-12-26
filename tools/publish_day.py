@@ -18,14 +18,14 @@ def main():
     today = datetime.date.today(); queue = json.load(open("queue.json")); topics = json.load(open("system/topics.json")); out = []; new = {}; add = ["queue.json", "system/topics.json"]
     for story_path, mp4 in pairs:
         st = json.load(open(story_path)); slug = os.path.splitext(os.path.basename(story_path))[0]; name = f"{today}_{slug}.mp4"
-        bad = [r.stdout.strip() for r in (subprocess.run(["python3", *c], capture_output=True, text=True) for c in (["system/qc.py", mp4, "shorts"], ["tools/check_audio.py", mp4])) if r.returncode]
+        bad = [r.stdout.strip() for r in (subprocess.run(["python3", *c], capture_output=True, text=True) for c in (["system/qc.py", mp4, "shorts"], ["town/check.py", story_path, mp4] if "lines" in st else ["tools/check_audio.py", mp4])) if r.returncode]
         if bad: print("abgelehnt:", slug, "; ".join(bad), file=sys.stderr); continue
         if any(i["title"] == st["title"] or i["file"].endswith(f"_{slug}.mp4") for i in queue): print("schon in der Warteschlange:", slug, file=sys.stderr); continue
         new[name] = os.path.abspath(mp4); add += [story_path] + [os.path.join("engine2", v) for v in st.get("voice_files", {}).values()]
         queue.append({"file": f"media/{name}", "kind": "shorts", "title": st["title"], "description": st["description"], "tags": st.get("tags", []),
-                      "privacy": "public", "uploaded": False, "ig_caption": st.get("ig_caption", "")})
+                      "privacy": "public", "uploaded": False, "ig_caption": st.get("ig_caption") or st.get("caption", "")})
         topics.append({"date": today.isoformat(), "topic": st.get("topic", st["title"]), "format": "short", "tags": st.get("tags", [])})
-        out.append({"slug": slug, "url": f"https://raw.githubusercontent.com/{REPO}/media/{name}", "ig_caption": st.get("ig_caption", ""), "title": st["title"]})
+        out.append({"slug": slug, "url": f"https://raw.githubusercontent.com/{REPO}/media/{name}", "ig_caption": st.get("ig_caption") or st.get("caption", ""), "title": st["title"]})
     if not out: sys.exit("nichts zu veroeffentlichen")
     # neuer media-Stand = letzte Tage + noch offene Uploads + neue Videos, als ein Commit ohne Vorgaenger
     sh("git", "fetch", "-q", "--depth", "1", "origin", "+refs/heads/media:refs/remotes/origin/media"); old = sh("git", "rev-parse", "refs/remotes/origin/media")
