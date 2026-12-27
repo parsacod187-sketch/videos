@@ -113,6 +113,12 @@
       "pending": 0,
       "uploaded": 0,
       "failed": 0
+    },
+    {
+      "t": "2026-12-27T09:11:37Z",
+      "pending": 3,
+      "uploaded": 3,
+      "failed": 0
     }
   ],
   "events": [
@@ -325,6 +331,21 @@
       "t": "2026-12-26T07:08:38+00:00",
       "level": "ok",
       "msg": "2026-12-26: 3 Town-Videos (Promise rocks, Thirteenth bell, Doubled gifts) QC/Town-Check OK, Instagram x3, E-Mails x3, kein ElevenLabs (Town-Format nutzt Kokoro), publish_day prueft Town mit town/check.py"
+    },
+    {
+      "t": "2026-12-27T09:11:37Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-27_2026-12-27_town_a.mp4 -> 1XwA_YWBpuM"
+    },
+    {
+      "t": "2026-12-27T09:11:37Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-27_2026-12-27_town_b.mp4 -> GtpG11ul5Kg"
+    },
+    {
+      "t": "2026-12-27T09:11:37Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-27_2026-12-27_town_c.mp4 -> TAJe-cpKcXo"
     }
   ]
 }
