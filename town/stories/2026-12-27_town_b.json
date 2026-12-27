@@ -1,0 +1,1088 @@
+{
+ "title": "In This Town, Never Answer The Fourth Knock 🚪 #shorts",
+ "topic": "Nobody answers a fourth knock; it is you from tomorrow trying to warn you; a fifth knock follows",
+ "mood": "spooky",
+ "twist": 17,
+ "music_changes": [
+  [
+   8,
+   "spooky"
+  ],
+  [
+   14,
+   "chase"
+  ],
+  [
+   18,
+   "sweet"
+  ],
+  [
+   23,
+   "spooky"
+  ]
+ ],
+ "silence": [
+  10,
+  11,
+  12
+ ],
+ "description": "In this town, nobody ever opens the door for a fourth knock. Last night I did. The one outside wore my face and my scarf. Would you have opened the door?\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
+ "tags": [
+  "shorts",
+  "inthistown",
+  "in this town",
+  "story",
+  "storytime",
+  "scary story",
+  "plot twist",
+  "animation",
+  "3d animation",
+  "blocky animation",
+  "cartoon",
+  "fyp"
+ ],
+ "caption": "Four knocks. I opened the door. He had my face. 🚪 Would YOU have opened it? #inthistown #story #storytime #plottwist #scarystory #animation #3danimation #cartoon #fyp #shorts",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1,
+   "voice": {
+    "voice": "af_sky",
+    "pitch": 1.0,
+    "speed": 1.05
+   }
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c",
+   "voice": {
+    "voice": "af_heart",
+    "pitch": 1.0,
+    "speed": 1.05
+   }
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285",
+   "voice": {
+    "voice": "am_michael",
+    "pitch": 1.05,
+    "speed": 1.1
+   }
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light",
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 0.92,
+    "speed": 0.98
+   }
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8"
+  },
+  "me": {
+   "shirt": "#e8453c",
+   "logo": "N",
+   "hair": "short",
+   "hairColor": "#2a1c18",
+   "skin": "light",
+   "pants": "#2f3d6b",
+   "shoes": "#ffd93d",
+   "stripes": "#5ec8ff"
+  },
+  "me2": {
+   "shirt": "#e8453c",
+   "logo": "N",
+   "hair": "short",
+   "hairColor": "#2a1c18",
+   "skin": "light",
+   "pants": "#2f3d6b",
+   "shoes": "#ffd93d",
+   "stripes": "#5ec8ff",
+   "voice": {
+    "voice": "am_puck",
+    "pitch": 0.85,
+    "speed": 0.9
+   }
+  },
+  "dog": {
+   "kind": "dog"
+  }
+ },
+ "lines": [
+  {
+   "say": "In this town, nobody ever opens the door for a fourth knock.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": 0,
+       "z": 0,
+       "anim": "point",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "door",
+       "x": 1.8,
+       "z": -1
+      },
+      {
+       "o": "house",
+       "x": -4,
+       "z": -6
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "door"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Last night I opened the door. And the kid outside was wearing my face.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.2,
+       "z": 0.4,
+       "anim": "scared",
+       "face": "shock",
+       "ry": 40
+      },
+      {
+       "c": "me2",
+       "x": 1.3,
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": -40
+      }
+     ],
+     "objs": [
+      {
+       "o": "door",
+       "x": 0,
+       "z": -2.5
+      }
+     ],
+     "time": "night",
+     "vignette": 0.45,
+     "sfx": [
+      [
+       "riser",
+       0.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Three knocks is the mailman. Or a neighbor. Or a friend with cake.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "happy",
+       "ry": 0,
+       "hold": {
+        "o": "cake",
+        "scale": 0.6,
+        "y": 0.95,
+        "z": 1.1
+       }
+      }
+     ],
+     "objs": [
+      {
+       "o": "door",
+       "x": 2,
+       "z": -2
+      }
+     ],
+     "time": "inside",
+     "sfx": [
+      "door",
+      "door",
+      "door"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Four knocks is something else. Nobody here has ever checked.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "teacher",
+       "x": -1.6,
+       "z": 0,
+       "anim": "idle",
+       "face": "scared",
+       "ry": 40
+      },
+      {
+       "c": "baker",
+       "x": 1.6,
+       "z": 0,
+       "anim": "idle",
+       "face": "scared",
+       "ry": -40
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": 0,
+       "z": -6
+      }
+     ],
+     "time": "sunset"
+    }
+   ]
+  },
+  {
+   "say": "Mrs. Pell ignored a fourth knock last month. Next morning, a tree fell on her porch.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "grandma",
+       "x": 1,
+       "z": 0,
+       "anim": "scared",
+       "face": "shock",
+       "ry": -40
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": -2,
+       "z": -3
+      },
+      {
+       "o": "tree",
+       "x": -1.6,
+       "z": -1,
+       "rz": 75
+      }
+     ],
+     "time": "day",
+     "sfx": [
+      "thud"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The baker ignored one in spring. Next morning, his shop was full of soup.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": 0,
+       "z": 0,
+       "anim": "handsup",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "shop",
+       "x": 0,
+       "z": -4,
+       "text": "BAKERY"
+      },
+      {
+       "o": "food",
+       "x": -1.6,
+       "z": 0.4
+      },
+      {
+       "o": "food",
+       "x": 1.7,
+       "z": 0.2
+      }
+     ],
+     "time": "day",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Everyone calls that a coincidence. Everyone here loves coincidences.",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "teacher",
+       "x": 0,
+       "z": -1,
+       "anim": "point",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": []
+    }
+   ],
+   "who": "teacher"
+  },
+  {
+   "say": "I'm eleven. I always wear my grandma's blue scarf.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "inside"
+    }
+   ]
+  },
+  {
+   "say": "Last night, my parents were out. The house was dark, and I was alone with the dog.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -0.9,
+       "z": 0,
+       "anim": "sit",
+       "face": "scared",
+       "ry": 40,
+       "y": 0.1
+      },
+      {
+       "c": "dog",
+       "x": 1.3,
+       "z": 0.4,
+       "anim": "idle",
+       "face": "scared",
+       "ry": -40
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Knock. Knock. Knock. Three knocks. I relaxed.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.5,
+       "z": 0.6,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 40
+      },
+      {
+       "c": "dog",
+       "x": 1.5,
+       "z": 0.6,
+       "anim": "idle",
+       "face": "happy",
+       "ry": -40
+      }
+     ],
+     "objs": [
+      {
+       "o": "door",
+       "x": 0,
+       "z": -3
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "door",
+      [
+       "door",
+       0.6
+      ],
+      [
+       "door",
+       1.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then I heard it.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "freeze",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.6,
+     "sfx": [
+      "heartbeat"
+     ]
+    }
+   ],
+   "post": 0.6
+  },
+  {
+   "say": "Knock.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "face",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.65,
+     "sfx": [
+      "door",
+      "boom"
+     ],
+     "flash": 1
+    }
+   ],
+   "pre": 0.2,
+   "post": 0.8
+  },
+  {
+   "say": "The dog ran under the bed. Then a voice said, quickly, open up.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0.2,
+       "anim": "scared",
+       "face": "scared",
+       "ry": 40
+      }
+     ],
+     "objs": [
+      {
+       "o": "door",
+       "x": 1.8,
+       "z": -2.5
+      },
+      {
+       "o": "bed",
+       "x": -2.4,
+       "z": -0.6
+      }
+     ],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      [
+       "riser",
+       0.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "It was my voice. But older. Tired.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "scared",
+        "shock"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.5
+    }
+   ]
+  },
+  {
+   "say": "I thought about the tree. And the soup. And I opened the door.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.2,
+       "anim": "creep",
+       "face": "scared",
+       "ry": 160
+      }
+     ],
+     "objs": [
+      {
+       "o": "door",
+       "x": 0,
+       "z": -2.5
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "door"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "He wore my blue scarf. With a burnt corner.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.3,
+       "z": 0.6,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 40
+      },
+      {
+       "c": "me2",
+       "x": 1.2,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "sad",
+       "ry": -40
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4
+    }
+   ]
+  },
+  {
+   "say": "My scarf has no burnt corner. Not yet.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "face",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "shock",
+        "scared"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      "heartbeat"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I'm you, from tomorrow. A fourth knock is always yourself, trying to save you.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me2",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night"
+    }
+   ],
+   "who": "me2"
+  },
+  {
+   "say": "That's why nobody ever hears the warning. Nobody ever opens the door.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "far",
+      "move": "pull",
+      "d": 15
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "house",
+       "x": -5,
+       "z": -6,
+       "color": "#ffb35c"
+      },
+      {
+       "o": "house",
+       "x": 0,
+       "z": -7,
+       "color": "#8fdc7a"
+      },
+      {
+       "o": "house",
+       "x": 5,
+       "z": -6,
+       "color": "#6a4cd9"
+      }
+     ],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "He had only a few seconds. His hands were already fading.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me2",
+       "x": [
+        0,
+        0
+       ],
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      "whoosh"
+     ],
+     "vignette": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Don't go to the kitchen at noon. And don't trust the toaster.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me2",
+       "x": 0,
+       "z": 0,
+       "anim": "point",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4
+    }
+   ],
+   "who": "me2",
+   "post": 0.3
+  },
+  {
+   "say": "Then he faded away, like smoke from a candle.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.2,
+       "z": 0.6,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 40
+      },
+      {
+       "c": "me2",
+       "x": 1.2,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "sad",
+       "ry": -40
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "fx": "smoke",
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I locked the door. I swear. I sat on the floor for hours.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "scared",
+       "ry": 0,
+       "y": 0.1
+      },
+      {
+       "c": "dog",
+       "x": 1.4,
+       "z": 0.6,
+       "anim": "idle",
+       "face": "scared",
+       "ry": -40
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.45
+    }
+   ]
+  },
+  {
+   "say": "In the morning, nothing happened. I almost forgot all of it.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.2,
+       "anim": "eat",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "table",
+       "x": 0,
+       "z": 1
+      },
+      {
+       "o": "food",
+       "x": 0.8,
+       "z": 1,
+       "y": 1.45
+      }
+     ],
+     "time": "day"
+    }
+   ]
+  },
+  {
+   "say": "Then at noon, I smelled something burning. From the toaster.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "fx": "smoke",
+     "fxat": [
+      1,
+      1,
+      1
+     ],
+     "sfx": [
+      "riser"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I ran. And that night, someone knocked. Knock. Knock. Knock. Knock. Knock.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.2,
+       "anim": "scared",
+       "face": "scared",
+       "ry": 160
+      }
+     ],
+     "objs": [
+      {
+       "o": "door",
+       "x": 0,
+       "z": -2.5
+      }
+     ],
+     "time": "night",
+     "vignette": 0.6,
+     "sfx": [
+      "door",
+      [
+       "door",
+       0.4
+      ],
+      [
+       "door",
+       0.8
+      ],
+      [
+       "door",
+       1.2
+      ],
+      [
+       "door",
+       1.6
+      ]
+     ]
+    }
+   ],
+   "post": 0.6
+  }
+ ]
+}

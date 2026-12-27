@@ -1,0 +1,1248 @@
+{
+ "title": "In This Town, My Pigeon Became The Mayor 🐦 #shorts",
+ "topic": "Whoever sits in the mayor's chair first rules for a day; pigeon mayor Gary bans Mondays; she only sat first because she follows my cookie crumbs",
+ "mood": "silly",
+ "twist": 19,
+ "music_changes": [
+  [
+   8,
+   "chase"
+  ],
+  [
+   17,
+   "spooky"
+  ],
+  [
+   21,
+   "sweet"
+  ]
+ ],
+ "silence": [
+  18
+ ],
+ "description": "In this town, whoever sits in the mayor's chair first becomes mayor for one day. Today it's my pigeon. She banned Mondays. Would you have given her the cookie?\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
+ "tags": [
+  "shorts",
+  "inthistown",
+  "in this town",
+  "story",
+  "storytime",
+  "funny story",
+  "plot twist",
+  "animation",
+  "3d animation",
+  "blocky animation",
+  "cartoon",
+  "fyp"
+ ],
+ "caption": "My pigeon is the mayor. She banned Mondays. 🐦 Would YOU hand her a cookie? #inthistown #story #storytime #plottwist #funny #animation #3danimation #cartoon #fyp #shorts",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1,
+   "voice": {
+    "voice": "af_sky",
+    "pitch": 1.0,
+    "speed": 1.05
+   }
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c",
+   "voice": {
+    "voice": "af_heart",
+    "pitch": 1.0,
+    "speed": 1.05
+   }
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285",
+   "voice": {
+    "voice": "am_michael",
+    "pitch": 1.05,
+    "speed": 1.1
+   }
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light",
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 0.92,
+    "speed": 0.98
+   }
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8"
+  },
+  "me": {
+   "shirt": "#ff9f1c",
+   "logo": "G",
+   "hair": "spiky",
+   "hairColor": "#3b2a1a",
+   "skin": "tan",
+   "pants": "#2d6a4f",
+   "shoes": "#ffffff"
+  },
+  "gary": {
+   "kind": "pigeon"
+  },
+  "baby": {
+   "shirt": "#9bd8ff",
+   "skin": "light",
+   "hair": "bald",
+   "pants": "#ffffff",
+   "belly": 1,
+   "voice": {
+    "voice": "am_puck",
+    "pitch": 1.3,
+    "speed": 1.0
+   }
+  },
+  "dog": {
+   "kind": "dog"
+  },
+  "janitor": {
+   "shirt": "#6b7280",
+   "pants": "#374151",
+   "hat": "cap",
+   "skin": "brown",
+   "stache": "#2a1c18"
+  }
+ },
+ "lines": [
+  {
+   "say": "In this town, whoever sits in the mayor's chair first is mayor until midnight.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": -1.8,
+       "z": 0,
+       "anim": "point",
+       "face": "happy",
+       "ry": 40
+      },
+      {
+       "c": "teacher",
+       "x": 1.8,
+       "z": 0,
+       "anim": "point",
+       "face": "neutral",
+       "ry": -40
+      }
+     ],
+     "objs": [
+      {
+       "o": "chair",
+       "x": 0,
+       "z": -1,
+       "scale": 1.2
+      }
+     ],
+     "sfx": [
+      [
+       "ding",
+       0.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Today the mayor is my pigeon. She just banned Mondays.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "gary",
+       "x": 0,
+       "z": 0.4,
+       "anim": "idle",
+       "face": "smug",
+       "ry": 0,
+       "scale": 1.2,
+       "y": 1.0
+      }
+     ],
+     "objs": [
+      {
+       "o": "chair",
+       "x": 0,
+       "z": -0.6,
+       "scale": 1.3
+      }
+     ],
+     "fx": "confetti",
+     "sfx": [
+      "cheer"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The mayor makes one law. Any law. Everyone must obey.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "teacher",
+       "x": 0,
+       "z": 0,
+       "anim": "point",
+       "face": "angry",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "megaphone",
+       "x": 1.4,
+       "z": 0.6
+      }
+     ]
+    }
+   ],
+   "who": "teacher"
+  },
+  {
+   "say": "Yesterday it was a baby. His law: everything is nap time.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "baby",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "sleepy",
+       "ry": 0,
+       "y": 0.4,
+       "scale": 0.6
+      }
+     ],
+     "objs": [
+      {
+       "o": "chair",
+       "x": 0,
+       "z": -0.6,
+       "scale": 1.3
+      }
+     ]
+    },
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": -1.6,
+       "z": 0,
+       "anim": "lie",
+       "face": "sleepy",
+       "ry": 0
+      },
+      {
+       "c": "teacher",
+       "x": 1.2,
+       "z": 0.4,
+       "anim": "sit",
+       "face": "sleepy",
+       "ry": 0,
+       "y": 0.2
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "tick"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The day before, a dog. Every lamppost became a holy place.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "dog",
+       "x": -1,
+       "z": 0,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 50
+      },
+      {
+       "c": "runner",
+       "x": 1.2,
+       "z": 0,
+       "anim": "wave",
+       "face": "shock",
+       "ry": -50
+      }
+     ],
+     "objs": [
+      {
+       "o": "lamp",
+       "x": -0.2,
+       "z": -1.2,
+       "scale": 1.2
+      },
+      {
+       "o": "lamp",
+       "x": 2.4,
+       "z": -2
+      }
+     ],
+     "sfx": [
+      [
+       "bark",
+       0.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "So every morning, the whole town races to the chair. It's a marathon.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "left"
+     },
+     "actors": [
+      {
+       "c": "runner",
+       "x": [
+        -2.8,
+        2.2
+       ],
+       "z": 0,
+       "anim": "run",
+       "face": "happy",
+       "ry": 90
+      },
+      {
+       "c": "baker",
+       "x": [
+        -2.4,
+        1.2
+       ],
+       "z": -0.9,
+       "anim": "run",
+       "face": "scared",
+       "ry": 90
+      },
+      {
+       "c": "girl",
+       "x": [
+        -3,
+        1.6
+       ],
+       "z": 0.7,
+       "anim": "run",
+       "face": "shock",
+       "ry": 90
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I'm eleven, and fast. But I have a pigeon named Gary.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -0.9,
+       "z": 0,
+       "anim": "wave",
+       "face": "happy",
+       "ry": 40
+      },
+      {
+       "c": "gary",
+       "x": 1,
+       "z": 0.4,
+       "anim": "idle",
+       "face": "happy",
+       "ry": -40,
+       "scale": 1.1
+      }
+     ],
+     "objs": []
+    }
+   ]
+  },
+  {
+   "say": "Gary follows me everywhere. I think it's because she loves me.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": [
+        -1.6,
+        0.4
+       ],
+       "z": 0,
+       "anim": "walk",
+       "face": "love",
+       "ry": 0
+      },
+      {
+       "c": "gary",
+       "x": [
+        -2.4,
+        -0.6
+       ],
+       "z": 0.9,
+       "anim": "walk",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "fx": "hearts",
+     "fxat": [
+      0,
+      2,
+      0
+     ],
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "This morning, Gary beat the whole town to the chair.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "wide",
+      "move": "pull"
+     },
+     "actors": [
+      {
+       "c": "gary",
+       "x": 0,
+       "z": 0.6,
+       "anim": "cheer",
+       "face": "smug",
+       "ry": 0,
+       "scale": 1.2,
+       "y": 1.0
+      },
+      {
+       "c": "baker",
+       "x": -2.2,
+       "z": -0.2,
+       "anim": "shock",
+       "face": "shock",
+       "ry": 40
+      },
+      {
+       "c": "teacher",
+       "x": 2.1,
+       "z": -0.2,
+       "anim": "scared",
+       "face": "shock",
+       "ry": -40
+      }
+     ],
+     "objs": [
+      {
+       "o": "chair",
+       "x": 0,
+       "z": -0.6,
+       "scale": 1.3
+      }
+     ],
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Her first law? No more Mondays. Everyone cheered.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "gary",
+       "x": 0,
+       "z": 0.4,
+       "anim": "idle",
+       "face": "smug",
+       "ry": 0,
+       "scale": 1.2,
+       "y": 1.0
+      },
+      {
+       "c": "girl",
+       "x": -1.7,
+       "z": 0.4,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": 30
+      }
+     ],
+     "objs": [
+      {
+       "o": "chair",
+       "x": 0,
+       "z": -0.6,
+       "scale": 1.3
+      }
+     ],
+     "fx": "confetti",
+     "sfx": [
+      "cheer"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Her second law? Every roof belongs to pigeons.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "high",
+      "move": "pull",
+      "d": 13
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1,
+       "anim": "scared",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": -5,
+       "z": -5
+      },
+      {
+       "o": "house",
+       "x": 5,
+       "z": -5
+      }
+     ],
+     "fx": "dust",
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Her third law? Humans must say, coo, before every sentence.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": -1.1,
+       "z": 0,
+       "anim": "point",
+       "face": "shock",
+       "ry": 60,
+       "tag": "coo"
+      },
+      {
+       "c": "teacher",
+       "x": 1.2,
+       "z": 0,
+       "anim": "point",
+       "face": "angry",
+       "ry": -60,
+       "tag": "COO"
+      }
+     ],
+     "objs": []
+    }
+   ],
+   "who": "baker"
+  },
+  {
+   "say": "Coo, this is a disaster. Coo, who let a bird run the town?",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "teacher",
+       "x": 0,
+       "z": -1,
+       "anim": "point",
+       "face": "angry",
+       "ry": 0
+      }
+     ],
+     "objs": []
+    }
+   ],
+   "who": "teacher"
+  },
+  {
+   "say": "The town blamed me. Because she's my pigeon.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.2,
+       "anim": "scared",
+       "face": "sad",
+       "ry": 0
+      },
+      {
+       "c": "baker",
+       "x": -2.3,
+       "z": -0.6,
+       "anim": "point",
+       "face": "angry",
+       "ry": 40
+      },
+      {
+       "c": "teacher",
+       "x": -0.8,
+       "z": -1.2,
+       "anim": "point",
+       "face": "angry",
+       "ry": 15
+      },
+      {
+       "c": "bully",
+       "x": 0.9,
+       "z": -1.2,
+       "anim": "point",
+       "face": "smug",
+       "ry": -15
+      },
+      {
+       "c": "grandma",
+       "x": 2.3,
+       "z": -0.4,
+       "anim": "point",
+       "face": "angry",
+       "ry": -40
+      }
+     ],
+     "objs": []
+    }
+   ]
+  },
+  {
+   "say": "I had until midnight to take the chair back. Or live in the street forever.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "face",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "shock",
+        "angry"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "sfx": [
+      [
+       "tick",
+       0.2
+      ],
+      [
+       "tick",
+       0.8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "But a mayor can't be moved. It's a rule. She had to leave on her own.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "gary",
+       "x": 0,
+       "z": 0.4,
+       "anim": "idle",
+       "face": "smug",
+       "ry": 0,
+       "scale": 1.2,
+       "y": 1.0
+      }
+     ],
+     "objs": [
+      {
+       "o": "chair",
+       "x": 0,
+       "z": -0.6,
+       "scale": 1.3
+      }
+     ],
+     "time": "sunset"
+    }
+   ]
+  },
+  {
+   "say": "So I went home. I got my cookie. I am a genius.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.2,
+       "anim": "hold",
+       "face": "evil",
+       "ry": 0,
+       "hold": {
+        "o": "food",
+        "scale": 0.6,
+        "y": 1.0,
+        "z": 1.1
+       }
+      }
+     ],
+     "objs": [
+      {
+       "o": "table",
+       "x": 0,
+       "z": -1
+      }
+     ],
+     "time": "inside"
+    }
+   ]
+  },
+  {
+   "say": "I held it high. I walked toward the town hall. Gary followed.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "left"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": [
+        -2.6,
+        -0.6
+       ],
+       "z": 0,
+       "anim": "walk",
+       "face": "smug",
+       "ry": 90,
+       "hold": {
+        "o": "food",
+        "scale": 0.6,
+        "y": 1.0,
+        "z": 1.1
+       }
+      },
+      {
+       "c": "gary",
+       "x": [
+        -3,
+        -1.4
+       ],
+       "z": 0.8,
+       "anim": "walk",
+       "face": "happy",
+       "ry": 90,
+       "scale": 1.1
+      }
+     ],
+     "objs": [],
+     "time": "night"
+    }
+   ]
+  },
+  {
+   "say": "And that's when I got it. She never beat anyone to the chair.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "face",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      "riser"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Every morning, I walk past the chair with cookie crumbs in my pocket.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.4,
+       "anim": "walk",
+       "face": "shock",
+       "ry": 0
+      },
+      {
+       "c": "gary",
+       "x": -1.4,
+       "z": 0.6,
+       "anim": "walk",
+       "face": "happy",
+       "ry": 40
+      }
+     ],
+     "objs": [
+      {
+       "o": "chair",
+       "x": 1.8,
+       "z": -1,
+       "scale": 1.3
+      }
+     ],
+     "time": "day"
+    },
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "gary",
+       "x": 0,
+       "z": 0,
+       "anim": "eat",
+       "face": "happy",
+       "ry": 0,
+       "y": 0.7,
+       "scale": 1.3
+      }
+     ],
+     "objs": [
+      {
+       "o": "chair",
+       "x": 0,
+       "z": -1.2,
+       "scale": 1.3
+      }
+     ],
+     "time": "day"
+    }
+   ]
+  },
+  {
+   "say": "Gary just follows my pocket. Whoever feeds her is the real mayor.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.4,
+       "anim": "idle",
+       "face": "evil",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "chair",
+       "x": 1.8,
+       "z": -1,
+       "scale": 1.3
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "boom"
+     ]
+    }
+   ],
+   "post": 0.5
+  },
+  {
+   "say": "At 11:59, I dropped the cookie. Gary hopped off the chair.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "gary",
+       "x": [
+        0,
+        -1.8
+       ],
+       "z": 0.2,
+       "anim": "walk",
+       "face": "happy",
+       "ry": 0,
+       "scale": 1.2
+      },
+      {
+       "c": "me",
+       "x": -2,
+       "z": 0.6,
+       "anim": "point",
+       "face": "smug",
+       "ry": 70,
+       "hold": {
+        "o": "food",
+        "scale": 0.5,
+        "y": 1.0,
+        "z": 1.1
+       }
+      }
+     ],
+     "objs": [
+      {
+       "o": "chair",
+       "x": 0,
+       "z": -0.8,
+       "scale": 1.3
+      },
+      {
+       "o": "clock",
+       "x": 2.4,
+       "z": -3,
+       "y": 2
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "tick",
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Midnight. The chair was empty. And I was closest.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.4,
+       "anim": "idle",
+       "face": "evil",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "chair",
+       "x": 0,
+       "z": -0.8,
+       "scale": 1.3
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      [
+       "ding",
+       0.1
+      ]
+     ]
+    }
+   ],
+   "post": 0.2
+  },
+  {
+   "say": "I sat down. The town cheered. I was mayor.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "laugh",
+       "ry": 0,
+       "y": 0.8
+      }
+     ],
+     "objs": [
+      {
+       "o": "chair",
+       "x": 0,
+       "z": -0.4,
+       "scale": 1.3
+      }
+     ],
+     "fx": "confetti",
+     "sfx": [
+      "cheer",
+      "pop"
+     ],
+     "flash": 1
+    }
+   ]
+  },
+  {
+   "say": "My first law was easy. No more Mondays. Wait. Gary already did that.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "laugh",
+        "shock"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": []
+    }
+   ],
+   "post": 0.2
+  },
+  {
+   "say": "So I banned pigeons. Then, outside, something very large said, coo.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "far",
+      "move": "rise",
+      "d": 16,
+      "y": 1.5,
+      "rise": 3
+     },
+     "actors": [
+      {
+       "c": "gary",
+       "x": 0,
+       "z": -8,
+       "anim": "idle",
+       "face": "evil",
+       "ry": 0,
+       "scale": 6,
+       "y": -1
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.45,
+     "sfx": [
+      "boom",
+      [
+       "riser",
+       0.2
+      ]
+     ]
+    }
+   ],
+   "post": 0.6
+  }
+ ]
+}

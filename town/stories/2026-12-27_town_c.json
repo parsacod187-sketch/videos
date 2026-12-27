@@ -1,0 +1,1020 @@
+{
+ "title": "In This Town, Everyone Must Lie On Thursdays 🎂 #shorts",
+ "topic": "Every Thursday everyone must lie; everyone says they forgot my birthday; their lies mean a surprise party; grandma's pony cliffhanger",
+ "mood": "sweet",
+ "twist": 17,
+ "music_changes": [
+  [
+   7,
+   "sweet"
+  ],
+  [
+   13,
+   "chase"
+  ],
+  [
+   17,
+   "silly"
+  ],
+  [
+   23,
+   "chase"
+  ]
+ ],
+ "silence": [
+  16
+ ],
+ "description": "In this town, everyone must lie on Thursdays, even the weather report. Today is my birthday, and everyone says they forgot. Would you have believed them?\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
+ "tags": [
+  "shorts",
+  "inthistown",
+  "in this town",
+  "story",
+  "storytime",
+  "funny story",
+  "plot twist",
+  "animation",
+  "3d animation",
+  "blocky animation",
+  "cartoon",
+  "fyp"
+ ],
+ "caption": "Everyone forgot my birthday. Or did they? 🎂 Would YOU have believed them? #inthistown #story #storytime #plottwist #funny #animation #3danimation #cartoon #fyp #shorts",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1,
+   "voice": {
+    "voice": "af_sky",
+    "pitch": 1.0,
+    "speed": 1.05
+   }
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c",
+   "voice": {
+    "voice": "af_heart",
+    "pitch": 1.0,
+    "speed": 1.05
+   }
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285",
+   "voice": {
+    "voice": "am_michael",
+    "pitch": 1.05,
+    "speed": 1.1
+   }
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light",
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 0.92,
+    "speed": 0.98
+   }
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8"
+  },
+  "me": {
+   "shirt": "#7b5cff",
+   "logo": "B",
+   "hair": "pigtails",
+   "hairColor": "#3a2a20",
+   "lash": 1,
+   "skin": "brown",
+   "pants": "#f4b400",
+   "shoes": "#ff5a7a"
+  }
+ },
+ "lines": [
+  {
+   "say": "In this town, everyone must lie on Thursdays. Even the weather report.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "teacher",
+       "x": -1.8,
+       "z": 0,
+       "anim": "point",
+       "face": "smug",
+       "ry": 40
+      },
+      {
+       "c": "baker",
+       "x": 1.8,
+       "z": 0,
+       "anim": "point",
+       "face": "smug",
+       "ry": -40
+      }
+     ],
+     "objs": [
+      {
+       "o": "sign",
+       "x": 0,
+       "z": -2,
+       "text": "THURSDAY"
+      }
+     ],
+     "sfx": [
+      [
+       "ding",
+       0.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "It's my birthday, and my whole family just said they forgot it.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.2,
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 50
+      },
+      {
+       "c": "mom",
+       "x": 1.2,
+       "z": 0,
+       "anim": "idle",
+       "face": "smug",
+       "ry": -50
+      }
+     ],
+     "objs": [
+      {
+       "o": "table",
+       "x": 0,
+       "z": 1.4
+      }
+     ],
+     "time": "inside",
+     "sfx": [
+      [
+       "wah",
+       0.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Today's forecast: sunny and warm, says the guy in the pouring rain.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "runner",
+       "x": 0,
+       "z": 0,
+       "anim": "point",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "storm",
+     "fx": "rain",
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Ask for directions, and you must walk the opposite way. Everyone knows that.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "left"
+     },
+     "actors": [
+      {
+       "c": "girl",
+       "x": -1,
+       "z": 0,
+       "anim": "point",
+       "face": "smug",
+       "ry": 90
+      },
+      {
+       "c": "me",
+       "x": [
+        1.3,
+        -0.2
+       ],
+       "z": 0,
+       "anim": "walk",
+       "face": "neutral",
+       "ry": -90
+      }
+     ],
+     "objs": []
+    }
+   ]
+  },
+  {
+   "say": "Say, I'm fine, thanks. That means you're having the worst day ever.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "grandma",
+       "x": 0,
+       "z": 0,
+       "anim": "cry",
+       "face": "laugh",
+       "ry": 0
+      }
+     ],
+     "objs": []
+    }
+   ]
+  },
+  {
+   "say": "On Thursdays, the whole town sounds like a bad joke. I love it.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "far",
+      "move": "rise",
+      "d": 14,
+      "rise": 2
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": -2,
+       "z": 0,
+       "anim": "laugh",
+       "face": "laugh",
+       "ry": 0
+      },
+      {
+       "c": "teacher",
+       "x": 2,
+       "z": 0,
+       "anim": "laugh",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": []
+    }
+   ]
+  },
+  {
+   "say": "But Thursday is also my birthday, this year. Which is not great.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "bed",
+       "x": 2,
+       "z": -0.4
+      }
+     ],
+     "time": "inside"
+    }
+   ]
+  },
+  {
+   "say": "Mom said, I'm going to the office today. She had flour on her sleeve.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": 0,
+       "z": 0,
+       "anim": "wave",
+       "face": "smug",
+       "ry": 0,
+       "apron": 1
+      }
+     ],
+     "objs": [
+      {
+       "o": "door",
+       "x": 2.2,
+       "z": -2
+      }
+     ],
+     "time": "inside"
+    }
+   ]
+  },
+  {
+   "say": "Dad said, I hate surprises. Then he laughed and hid a balloon.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "runner",
+       "x": 0,
+       "z": 0,
+       "anim": "wave",
+       "face": "smug",
+       "ry": 0,
+       "hold": {
+        "o": "balloon",
+        "scale": 0.6,
+        "y": 1.3,
+        "z": -0.4
+       }
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The baker said, Your cake order? Never heard of it.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "shop",
+       "x": 2.2,
+       "z": -3,
+       "text": "BAKERY"
+      }
+     ]
+    }
+   ],
+   "who": "baker"
+  },
+  {
+   "say": "I felt so sad. Everyone had forgotten me.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "far",
+      "move": "pull",
+      "d": 13
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "cry",
+       "ry": 0,
+       "y": 0.0
+      }
+     ],
+     "objs": [
+      {
+       "o": "bench",
+       "x": 0,
+       "z": -0.8
+      }
+     ],
+     "time": "sunset",
+     "sfx": [
+      [
+       "wah",
+       0.6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Even Grandma said, I did not knit you a sweater. Honest.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "grandma",
+       "x": -1.1,
+       "z": 0,
+       "anim": "idle",
+       "face": "smug",
+       "ry": 60
+      },
+      {
+       "c": "me",
+       "x": 1.2,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "sad",
+       "ry": -60
+      }
+     ],
+     "objs": []
+    }
+   ]
+  },
+  {
+   "say": "Even Brick the bully said, I really, really hate you.",
+   "shots": [
+    {
+     "set": "school",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "bully",
+       "x": -1.1,
+       "z": 0,
+       "anim": "point",
+       "face": "smug",
+       "ry": 60
+      },
+      {
+       "c": "me",
+       "x": 1.2,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "sad",
+       "ry": -60
+      }
+     ],
+     "objs": []
+    }
+   ],
+   "who": "bully"
+  },
+  {
+   "say": "Then he said, Please don't come to the park at three. I mean it.",
+   "shots": [
+    {
+     "set": "school",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "bully",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "evil",
+       "ry": 0
+      }
+     ],
+     "objs": []
+    }
+   ],
+   "who": "bully"
+  },
+  {
+   "say": "Then I remembered. Today is Thursday. Everybody is lying.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "face",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "sad",
+        "shock"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I forgot your birthday means, I remember it. Obviously!",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The flour, the balloon, the cake order. Everything was a clue.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": -2,
+       "z": -0.4,
+       "anim": "wave",
+       "face": "smug",
+       "ry": 30
+      },
+      {
+       "c": "runner",
+       "x": 0,
+       "z": -1,
+       "anim": "wave",
+       "face": "smug",
+       "ry": 0
+      },
+      {
+       "c": "baker",
+       "x": 2,
+       "z": -0.4,
+       "anim": "wave",
+       "face": "smug",
+       "ry": -30
+      }
+     ],
+     "objs": [
+      {
+       "o": "balloon",
+       "x": -1,
+       "z": -3,
+       "y": 3
+      },
+      {
+       "o": "cake",
+       "x": 1.4,
+       "z": -2
+      }
+     ],
+     "fx": "sparkle"
+    }
+   ]
+  },
+  {
+   "say": "So I did exactly what they told me not to. I went to the park at three.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "left"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": [
+        -2.8,
+        2.2
+       ],
+       "z": 0,
+       "anim": "run",
+       "face": "happy",
+       "ry": 90
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "SURPRISE!",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.2,
+       "anim": "cheer",
+       "face": "shock",
+       "ry": 0
+      },
+      {
+       "c": "baker",
+       "x": -2.3,
+       "z": -0.6,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": 30
+      },
+      {
+       "c": "grandma",
+       "x": 2.2,
+       "z": -0.8,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": -30
+      },
+      {
+       "c": "bully",
+       "x": -0.9,
+       "z": -1.4,
+       "anim": "cheer",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "mom",
+       "x": 0.9,
+       "z": -1.4,
+       "anim": "cheer",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "balloon",
+       "x": -1.8,
+       "z": -2,
+       "y": 3
+      },
+      {
+       "o": "balloon",
+       "x": 1.8,
+       "z": -2.2,
+       "y": 3.4,
+       "color": "#4aa3ff"
+      },
+      {
+       "o": "table",
+       "x": 0,
+       "z": -3.2
+      },
+      {
+       "o": "cake",
+       "x": 0,
+       "z": -3.2,
+       "y": 1.4
+      }
+     ],
+     "fx": "confetti",
+     "sfx": [
+      "cheer",
+      "pop",
+      "pop"
+     ],
+     "flash": 1
+    }
+   ]
+  },
+  {
+   "say": "Brick had made the cake. He hates baking. Which means he loves it.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "bully",
+       "x": -1,
+       "z": 0,
+       "anim": "hold",
+       "face": "smug",
+       "ry": 40,
+       "hold": {
+        "o": "cake",
+        "scale": 0.6,
+        "y": 0.95,
+        "z": 1.1
+       }
+      },
+      {
+       "c": "me",
+       "x": 1.2,
+       "z": 0,
+       "anim": "laugh",
+       "face": "love",
+       "ry": -50
+      }
+     ],
+     "objs": [],
+     "fx": "hearts",
+     "fxat": [
+      0,
+      2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "say": "He said, Happy birthday. And I know exactly what he meant.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "bully",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "ding"
+     ]
+    }
+   ],
+   "who": "bully"
+  },
+  {
+   "say": "It was the best Thursday in town history.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "far",
+      "move": "rise",
+      "d": 15,
+      "rise": 3
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.4,
+       "anim": "dance",
+       "face": "laugh",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "balloon",
+       "x": -2,
+       "z": -2,
+       "y": 3
+      },
+      {
+       "o": "balloon",
+       "x": 2,
+       "z": -2,
+       "y": 3.4
+      }
+     ],
+     "fx": "confetti",
+     "sfx": [
+      "cheer"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then Grandma said, There is definitely no pony for you. None at all.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "grandma",
+       "x": -1.1,
+       "z": 0,
+       "anim": "point",
+       "face": "smug",
+       "ry": 60
+      },
+      {
+       "c": "me",
+       "x": 1.2,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "shock",
+       "ry": -60
+      }
+     ],
+     "objs": []
+    }
+   ],
+   "who": "grandma"
+  },
+  {
+   "say": "Behind the trees, something neighed. And it was wearing a bow.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "far",
+      "move": "push",
+      "d": 15,
+      "y": 1.5
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 180
+      }
+     ],
+     "objs": [
+      {
+       "o": "tree",
+       "x": -3,
+       "z": -6
+      },
+      {
+       "o": "tree",
+       "x": 3,
+       "z": -6.5
+      },
+      {
+       "o": "balloon",
+       "x": 0,
+       "z": -7,
+       "y": 2,
+       "color": "#ff5a7a"
+      }
+     ],
+     "vignette": 0.4,
+     "sfx": [
+      "boom",
+      [
+       "riser",
+       0.2
+      ]
+     ]
+    }
+   ],
+   "post": 0.6
+  }
+ ]
+}
