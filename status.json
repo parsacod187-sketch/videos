@@ -125,6 +125,12 @@
       "pending": 0,
       "uploaded": 0,
       "failed": 0
+    },
+    {
+      "t": "2026-12-28T09:48:40Z",
+      "pending": 3,
+      "uploaded": 3,
+      "failed": 0
     }
   ],
   "events": [
@@ -362,6 +368,21 @@
       "t": "2026-12-27T09:14:31+00:00",
       "level": "ok",
       "msg": "E-Mails: 3 von 3 gesendet"
+    },
+    {
+      "t": "2026-12-28T09:48:40Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-28_2026-12-28_town_a.mp4 -> 2lUOEZBN9H0"
+    },
+    {
+      "t": "2026-12-28T09:48:40Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-28_2026-12-28_town_b.mp4 -> c2JuBPjVO7E"
+    },
+    {
+      "t": "2026-12-28T09:48:40Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2026-12-28_2026-12-28_town_c.mp4 -> Al1SU6OMy8g"
     }
   ]
 }
