@@ -1,0 +1,1081 @@
+{
+ "title": "In This Town, The Biggest Hat Controls The Weather 🎩 #shorts",
+ "topic": "Monday's biggest hat controls the weather; the mayor's floating hat is a UFO; town stacks hats on narrator; aliens just wanted to say hi; a moon-sized hat arrives",
+ "mood": "chase",
+ "twist": 15,
+ "music_changes": [
+  [
+   7,
+   "chase"
+  ],
+  [
+   15,
+   "silly"
+  ],
+  [
+   20,
+   "sweet"
+  ],
+  [
+   23,
+   "spooky"
+  ]
+ ],
+ "silence": [
+  14
+ ],
+ "description": "In this town, whoever wears the biggest hat on Monday controls the weather. The mayor's hat floats, hums, and has tiny lights. Would you have noticed?\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
+ "tags": [
+  "shorts",
+  "inthistown",
+  "in this town",
+  "story",
+  "storytime",
+  "funny story",
+  "plot twist",
+  "animation",
+  "3d animation",
+  "blocky animation",
+  "cartoon",
+  "fyp"
+ ],
+ "caption": "The mayor's hat floats. And hums. 🎩 Would YOU have noticed? #inthistown #story #storytime #plottwist #funny #animation #3danimation #cartoon #fyp #shorts",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1,
+   "voice": {
+    "voice": "af_sky",
+    "pitch": 1.0,
+    "speed": 1.05
+   }
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c",
+   "voice": {
+    "voice": "af_heart",
+    "pitch": 1.0,
+    "speed": 1.05
+   }
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285",
+   "voice": {
+    "voice": "am_michael",
+    "pitch": 1.05,
+    "speed": 1.1
+   }
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light",
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 0.92,
+    "speed": 0.98
+   }
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8"
+  },
+  "me": {
+   "shirt": "#ff5a7a",
+   "logo": "K",
+   "hair": "short",
+   "hairColor": "#1a1a1a",
+   "skin": "tan",
+   "pants": "#4aa3ff",
+   "shoes": "#ffffff",
+   "glasses": 1
+  },
+  "mayor": {
+   "shirt": "#7b2d26",
+   "pants": "#2b2d42",
+   "hat": "top",
+   "skin": "light",
+   "tie": "#ffd23f",
+   "belly": 1,
+   "voice": {
+    "voice": "am_fenrir",
+    "pitch": 0.9,
+    "speed": 0.95
+   }
+  }
+ },
+ "lines": [
+  {
+   "say": "In this town, whoever wears the biggest hat on Monday controls the weather.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mayor",
+       "x": 0,
+       "z": 0,
+       "anim": "point",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "ufo",
+       "x": 0,
+       "z": -0.5,
+       "y": 3.4,
+       "scale": 0.8
+      }
+     ],
+     "time": "day",
+     "sfx": [
+      [
+       "ding",
+       0.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Right now it's snowing pancakes, and the whole town is sticky.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "pull"
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": -2,
+       "z": 0,
+       "anim": "eat",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "girl",
+       "x": -0.4,
+       "z": 0,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": 0
+      },
+      {
+       "c": "runner",
+       "x": 1.3,
+       "z": 0,
+       "anim": "eat",
+       "face": "laugh",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "fx": "snow",
+     "sfx": [
+      "pop",
+      "cheer"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Last Monday, Mrs. Pell wore a flower pot. It drizzled on her roses. So cute.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "grandma",
+       "x": 0,
+       "z": 0,
+       "anim": "cheer",
+       "face": "happy",
+       "ry": 0,
+       "hat": "party"
+      }
+     ],
+     "objs": [
+      {
+       "o": "flower",
+       "x": 1.8,
+       "z": -0.6
+      }
+     ],
+     "time": "day",
+     "fx": "rain",
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The week before, the baker wore a cake. It rained sprinkles.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": 0,
+       "z": 0,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": 0,
+       "hat": "chef"
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "fx": "confetti",
+     "sfx": [
+      "cheer"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Every Monday, the whole town builds the biggest hat. It's a hat race.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "left"
+     },
+     "actors": [
+      {
+       "c": "girl",
+       "x": [
+        -2.8,
+        1.4
+       ],
+       "z": 0,
+       "anim": "run",
+       "face": "happy",
+       "ry": 90,
+       "hat": "cap"
+      },
+      {
+       "c": "bully",
+       "x": [
+        -1.6,
+        2.2
+       ],
+       "z": 0.5,
+       "anim": "run",
+       "face": "angry",
+       "ry": 90,
+       "hat": "top"
+      },
+      {
+       "c": "runner",
+       "x": [
+        -0.4,
+        2.6
+       ],
+       "z": -0.4,
+       "anim": "run",
+       "face": "shock",
+       "ry": 90,
+       "hat": "helmet"
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I'm eleven. My hat is a paper bag. It has never won.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.2,
+       "anim": "hold",
+       "face": "sad",
+       "ry": 0,
+       "hold": {
+        "o": "food",
+        "scale": 0.5,
+        "y": 1.0,
+        "z": 1.1
+       }
+      }
+     ],
+     "objs": [
+      {
+       "o": "table",
+       "x": 0,
+       "z": 1
+      }
+     ],
+     "time": "inside",
+     "sfx": [
+      [
+       "wah",
+       0.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "But every week, the mayor wins. His hat is the biggest, and the weirdest.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mayor",
+       "x": 0,
+       "z": 0.4,
+       "anim": "cheer",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "ufo",
+       "x": 0,
+       "z": -0.5,
+       "y": 3.4,
+       "scale": 0.8
+      }
+     ],
+     "time": "day",
+     "sfx": [
+      "cheer"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "It's round and silver. It hums a little. And it always hovers above his head.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "close",
+      "move": "rise",
+      "rise": 2,
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mayor",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "ufo",
+       "x": 0,
+       "z": -0.3,
+       "y": 3.6,
+       "scale": 0.7
+      }
+     ],
+     "time": "day",
+     "sfx": [
+      [
+       "riser",
+       0.1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The mayor said, it's a very strong hat. Very strong.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "face",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mayor",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "day"
+    }
+   ],
+   "who": "mayor"
+  },
+  {
+   "say": "This Monday, he chose pancakes for snow. And honestly, I was fine with that.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "girl",
+       "x": 0,
+       "z": 0,
+       "anim": "eat",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "fx": "snow",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then he wanted snow forever. No Tuesday. No Wednesday. Only snow Mondays.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mayor",
+       "x": 0,
+       "z": 0.4,
+       "anim": "point",
+       "face": "evil",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "ufo",
+       "x": 0,
+       "z": -0.5,
+       "y": 3.4,
+       "scale": 0.8
+      }
+     ],
+     "time": "storm",
+     "fx": "snow",
+     "vignette": 0.4,
+     "sfx": [
+      "boom"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The pancakes got deeper. The school roof creaked. Someone had to beat his hat.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "pull"
+     },
+     "actors": [
+      {
+       "c": "teacher",
+       "x": -1.8,
+       "z": 0.4,
+       "anim": "scared",
+       "face": "shock",
+       "ry": 30
+      },
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.8,
+       "anim": "idle",
+       "face": "scared",
+       "ry": 0
+      },
+      {
+       "c": "girl",
+       "x": 1.8,
+       "z": 0.4,
+       "anim": "scared",
+       "face": "shock",
+       "ry": -30
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": -4,
+       "z": -5
+      },
+      {
+       "o": "house",
+       "x": 4,
+       "z": -5
+      }
+     ],
+     "time": "storm",
+     "fx": "snow",
+     "shake": 0.3
+    }
+   ]
+  },
+  {
+   "say": "I couldn't make a bigger hat. But I knew one thing. Hats can be stacked.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "sad",
+        "smug"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "storm",
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I begged everyone. The baker's chef hat. Grandma's pot. The bully's bucket.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": -2,
+       "z": 0,
+       "anim": "hold",
+       "face": "happy",
+       "ry": 0,
+       "hat": "chef"
+      },
+      {
+       "c": "grandma",
+       "x": -0.6,
+       "z": 0,
+       "anim": "hold",
+       "face": "happy",
+       "ry": 0,
+       "hat": "party"
+      },
+      {
+       "c": "bully",
+       "x": 0.8,
+       "z": 0,
+       "anim": "hold",
+       "face": "smug",
+       "ry": 0,
+       "hat": "top"
+      },
+      {
+       "c": "me",
+       "x": 2.1,
+       "z": 0,
+       "anim": "point",
+       "face": "happy",
+       "ry": -50
+      }
+     ],
+     "objs": [],
+     "time": "storm",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "A tower of hats, taller than the town hall. And I stood under it.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "high",
+      "move": "rise",
+      "d": 15
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.4,
+       "anim": "strain",
+       "face": "happy",
+       "ry": 0,
+       "hat": "party"
+      }
+     ],
+     "objs": [
+      {
+       "o": "crate",
+       "x": 0,
+       "z": -0.4,
+       "y": 1.8,
+       "scale": 1.5
+      },
+      {
+       "o": "crate",
+       "x": 0,
+       "z": -0.4,
+       "y": 3.2,
+       "scale": 1.3
+      },
+      {
+       "o": "crate",
+       "x": 0,
+       "z": -0.4,
+       "y": 4.4,
+       "scale": 1.1
+      }
+     ],
+     "time": "storm",
+     "shake": 0.2,
+     "sfx": [
+      "thud",
+      "thud",
+      "thud"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The mayor's hat shook. Then it opened a little door. And a tiny green face looked out.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mayor",
+       "x": 0,
+       "z": 0,
+       "anim": "freeze",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "ufo",
+       "x": 0,
+       "z": -0.3,
+       "y": 3.6,
+       "scale": 0.7
+      }
+     ],
+     "time": "storm",
+     "vignette": 0.45,
+     "sfx": [
+      "sparkle",
+      "riser"
+     ]
+    }
+   ],
+   "post": 0.4
+  },
+  {
+   "say": "It was a UFO! The mayor was never in charge. His hat was parked over his head.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "wide",
+      "move": "pull"
+     },
+     "actors": [
+      {
+       "c": "mayor",
+       "x": -1.4,
+       "z": 0,
+       "anim": "handsup",
+       "face": "shock",
+       "ry": 40
+      }
+     ],
+     "objs": [
+      {
+       "o": "ufo",
+       "x": 0,
+       "z": -1,
+       "y": 2.8,
+       "scale": 1.1
+      }
+     ],
+     "time": "storm",
+     "flash": 1,
+     "sfx": [
+      "boom",
+      "pop"
+     ],
+     "big": {
+      "text": "UFO!",
+      "color": "#8ff0c8"
+     }
+    }
+   ]
+  },
+  {
+   "say": "They'd been steering the weather all along. They loved pancakes and confetti.",
+   "shots": [
+    {
+     "set": "sky",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "ufo",
+       "x": 0,
+       "z": -1,
+       "y": 1,
+       "scale": 1.1
+      }
+     ],
+     "time": "day",
+     "fx": "confetti",
+     "sfx": [
+      "cheer"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I said, I'm the biggest hat now. So I choose the weather. Sunshine, please.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.4,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "crate",
+       "x": 0,
+       "z": -0.4,
+       "y": 2.4,
+       "scale": 1.4
+      }
+     ],
+     "time": "day",
+     "fx": "sparkle",
+     "sfx": [
+      "sparkle",
+      "cheer"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The clouds cleared. The pancakes melted. And the aliens waved, hello.",
+   "shots": [
+    {
+     "set": "sky",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "ufo",
+       "x": -1.2,
+       "z": -1,
+       "y": 1,
+       "scale": 0.9
+      },
+      {
+       "o": "ufo",
+       "x": 1.4,
+       "z": -1.4,
+       "y": 1.6,
+       "scale": 0.7
+      }
+     ],
+     "time": "day",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "They only wanted to say hi. And they only had a hat, because it was fashion.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.1,
+       "z": 0,
+       "anim": "wave",
+       "face": "happy",
+       "ry": 60
+      },
+      {
+       "c": "mayor",
+       "x": 1.4,
+       "z": 0,
+       "anim": "wave",
+       "face": "laugh",
+       "ry": -60
+      }
+     ],
+     "objs": [
+      {
+       "o": "ufo",
+       "x": 0.2,
+       "z": -1.4,
+       "y": 3,
+       "scale": 0.8
+      }
+     ],
+     "time": "day",
+     "fx": "hearts",
+     "fxat": [
+      0,
+      2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The whole town cheered. I was Weather Boss for one whole Monday.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "far",
+      "move": "rise",
+      "d": 15,
+      "rise": 3
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.4,
+       "anim": "dance",
+       "face": "laugh",
+       "ry": 0,
+       "hat": "party"
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "fx": "confetti",
+     "sfx": [
+      "cheer"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then my phone buzzed. It said, tomorrow, biggest hat takes Tuesday too.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "shock",
+       "ry": 0,
+       "hold": {
+        "o": "phone",
+        "scale": 0.5,
+        "y": 1.0,
+        "z": 1.1
+       }
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I looked up. Something the size of the moon was wearing a hat.",
+   "shots": [
+    {
+     "set": "sky",
+     "cam": {
+      "p": "far",
+      "move": "pull",
+      "d": 18,
+      "y": 2
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "ufo",
+       "x": 0,
+       "z": -8,
+       "y": 6,
+       "scale": 7
+      }
+     ],
+     "time": "night",
+     "vignette": 0.5,
+     "shake": 0.3,
+     "sfx": [
+      "boom",
+      [
+       "riser",
+       0.2
+      ]
+     ]
+    }
+   ],
+   "post": 0.6
+  }
+ ]
+}
