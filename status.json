@@ -420,6 +420,16 @@
       "t": "2026-12-29T09:11:15Z",
       "level": "ok",
       "msg": "hochgeladen: media/2026-12-29_2026-12-29_town_c.mp4 -> M0G6kf6OGm8"
+    },
+    {
+      "t": "2026-12-29T09:13:38+00:00",
+      "level": "ok",
+      "msg": "Instagram: 3 Reels veroeffentlicht (2026-12-29 a/b/c)"
+    },
+    {
+      "t": "2026-12-29T09:13:38+00:00",
+      "level": "ok",
+      "msg": "E-Mails: 3 gesendet"
     }
   ]
 }
