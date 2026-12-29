@@ -52,3 +52,11 @@ Zeile 0 beginnt woertlich mit "In this town," und nennt die Regel. Der verrueckt
 - Kein Like-Aufruf im Video: letzte 2 s Text "Like if you'd peek!" einblenden.
 - Instagram-Posts mit share_to_feed=false erreichen weniger; erwaegen, auf true zu stellen (Owner-Entscheidung).
 - YouTube-Zahlen: Windsor-Quota war erschoepft, spaeter pruefen (Likes/Views je Video, Abschlussrate).
+
+## PFLICHT bei jedem Video: Animation und Ton pruefen und beheben (Nutzerwunsch 2026-12-29)
+Gilt zusaetzlich zu qc.py/check.py; Fehler werden in der Story korrigiert und das Video einmal neu gerendert, bevor es hochgeladen wird.
+1. Raster dichter ansehen: `ffmpeg -i video.mp4 -vf "fps=1/1.5,scale=216:-1,tile=9x6" -frames:v 1 raster.png`; verdaechtige Kacheln einzeln in Originalgroesse ansehen (`ffmpeg -ss <sek> -i video.mp4 -frames:v 1 f.png`).
+2. Typische Fehler: Figuren ineinander oder in Gegenstaenden; Figur schwebt oder steckt im Boden; Gesicht verdeckt (Haufen, gehaltener Gegenstand, Hut/UFO, zu nahe Kamera); Figur falsch herum (ry); falscher Gesichtsausdruck zur Zeile; Gegenstand fehlt, der gesagt wird; leeres oder fast leeres Bild (Zeile ohne sichtbare Figur/Objekt); zweimal dieselbe Einstellung; Text-Untertitel verdeckt Gesicht; Kamera schneidet Kopf ab; Effekte (Rauch/Konfetti) verdecken Bild ueber mehrere Sekunden.
+3. Bekannte Schwaechen beheben: Letzte Einstellung nicht leer lassen (Figur ins Bild); Gegenstaende mit `scale`/`y` so setzen, dass sie weder schweben noch Gesichter verdecken; bei Hut-/UFO-Dingen Abstand zum Kopf pruefen.
+4. Ton: Hintergrundmusik und Effekte sind in make.py eingebaut (Musik ca. 0,16 mit Ducking unter der Stimme, Effekte 0,20) und muessen nur Hintergrund bleiben: Jede Story braucht `mood`, `music_changes` an Wendepunkten und mehrere `sfx` (pop, ding, whoosh, thud, riser, cheer) an den Pointen; `silence` nur vor Pointen. Check.py-Meldung "schlecht verstaendlich" = Stimme zu leise gegen Musik/Effekte: sfx an der Stelle entfernen oder `speed`/`spoken` anpassen. Musik nie lauter machen als Stimme; Gesamt ca. -15 LUFS bleibt.
+5. Pro Video im Bericht eine Zeile: welche Fehler gefunden und behoben wurden.
