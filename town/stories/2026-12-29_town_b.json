@@ -1,0 +1,1028 @@
+{
+ "title": "In This Town, You Must Feed Your Shadow 🌙 #shorts",
+ "topic": "Everyone feeds their shadow a cookie at sunset; grandma has no shadow; shadows leave when you are lonely; grandma's shadow waits in the lighthouse; an ownerless shadow knocks",
+ "mood": "spooky",
+ "twist": 10,
+ "music_changes": [
+  [
+   7,
+   "spooky"
+  ],
+  [
+   10,
+   "sweet"
+  ],
+  [
+   16,
+   "silly"
+  ],
+  [
+   18,
+   "spooky"
+  ]
+ ],
+ "silence": [
+  9
+ ],
+ "description": "In this town, you must feed your shadow a cookie at sunset. Last night mine stood up and walked away. I followed it to the old lighthouse. Would you feed the stranger at the window, or lock it?\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
+ "tags": [
+  "shorts",
+  "inthistown",
+  "in this town",
+  "story",
+  "storytime",
+  "scary story",
+  "plot twist",
+  "animation",
+  "3d animation",
+  "blocky animation",
+  "cartoon",
+  "fyp"
+ ],
+ "caption": "My shadow just walked off. And it took my pillow. 🌙 Would you FEED the stranger or LOCK the window? #inthistown #story #storytime #plottwist #animation #3danimation #cartoon #fyp #shorts #scarystory",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1,
+   "voice": {
+    "voice": "af_sky",
+    "pitch": 1.0,
+    "speed": 1.05
+   }
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c",
+   "voice": {
+    "voice": "af_heart",
+    "pitch": 1.0,
+    "speed": 1.05
+   }
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285",
+   "voice": {
+    "voice": "am_michael",
+    "pitch": 1.05,
+    "speed": 1.1
+   }
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light",
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 0.92,
+    "speed": 0.98
+   }
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8"
+  },
+  "me": {
+   "shirt": "#e63946",
+   "logo": "S",
+   "hair": "long",
+   "hairColor": "#2a1c18",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#2b2d42",
+   "shoes": "#ffffff"
+  },
+  "sh": {
+   "skin": "#2a2438",
+   "shirt": "#1c1826",
+   "pants": "#1c1826",
+   "shoes": "#1c1826",
+   "hair": "long",
+   "hairColor": "#1c1826",
+   "voice": {
+    "voice": "am_onyx",
+    "pitch": 0.8,
+    "speed": 0.9
+   },
+   "lash": 1
+  },
+  "sg": {
+   "skin": "#3a3450",
+   "shirt": "#241f32",
+   "pants": "#241f32",
+   "shoes": "#241f32",
+   "hair": "bun",
+   "hairColor": "#241f32",
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 0.85,
+    "speed": 0.9
+   }
+  }
+ },
+ "lines": [
+  {
+   "say": "In this town, you must feed your shadow a cookie at sunset.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": -1.7,
+       "z": 0,
+       "anim": "hold",
+       "face": "happy",
+       "ry": 40,
+       "hold": {
+        "o": "food",
+        "scale": 0.45,
+        "y": 0.95,
+        "z": 1.1
+       }
+      },
+      {
+       "c": "girl",
+       "x": 1.7,
+       "z": 0,
+       "anim": "point",
+       "face": "happy",
+       "ry": -40
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "sfx": [
+      [
+       "ding",
+       0.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "My shadow just walked away. And it took my pillow.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.4,
+       "z": 0.6,
+       "anim": "sit",
+       "face": "scared",
+       "ry": 30,
+       "y": 0.75
+      },
+      {
+       "c": "sh",
+       "x": 1.8,
+       "z": -0.4,
+       "anim": "walk",
+       "face": "happy",
+       "ry": -70
+      }
+     ],
+     "objs": [
+      {
+       "o": "bed",
+       "x": -1.4,
+       "z": -0.2
+      }
+     ],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      [
+       "riser",
+       0.2
+      ],
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Drop a cookie on the ground. Your shadow eats it. Nobody knows how.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.4,
+       "anim": "point",
+       "face": "neutral",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "food",
+       "x": 1.1,
+       "z": 0.9,
+       "scale": 0.4,
+       "color": "#c98a4b"
+      }
+     ],
+     "time": "sunset",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Skip it, and your shadow sulks. It stretches. It droops.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "runner",
+       "x": -0.8,
+       "z": 0,
+       "anim": "sit",
+       "face": "sad",
+       "ry": 40
+      },
+      {
+       "c": "sg",
+       "x": 1.3,
+       "z": -0.3,
+       "anim": "sit",
+       "face": "sad",
+       "ry": -40,
+       "scale": 0.7
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "sfx": [
+      [
+       "wah",
+       0.4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Everyone has a shadow. Except my grandma.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "grandma",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "vignette": 0.35,
+     "sfx": [
+      [
+       "riser",
+       0.1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I asked why. She said, long story. Eat your cookie.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "grandma",
+       "x": -1.2,
+       "z": 0,
+       "anim": "point",
+       "face": "sad",
+       "ry": 50
+      },
+      {
+       "c": "me",
+       "x": 1.2,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": -50
+      }
+     ],
+     "objs": [
+      {
+       "o": "table",
+       "x": 0,
+       "z": -1.2
+      }
+     ],
+     "time": "inside"
+    }
+   ]
+  },
+  {
+   "say": "I'm nine. I never miss a cookie. Chocolate chip, every sunset.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "eat",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Last night, my shadow stood up. It was taller than me.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "wide",
+      "move": "pull",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.3,
+       "z": 0.5,
+       "anim": "sit",
+       "face": "shock",
+       "ry": 0,
+       "y": 0.75
+      },
+      {
+       "c": "sh",
+       "x": 1.3,
+       "z": -0.5,
+       "anim": "idle",
+       "face": "happy",
+       "ry": -30,
+       "scale": 1.3
+      }
+     ],
+     "objs": [
+      {
+       "o": "bed",
+       "x": -1.3,
+       "z": -0.2
+      }
+     ],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      "boom"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "It waved, then walked out the window. I followed, in my pajamas.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "left"
+     },
+     "actors": [
+      {
+       "c": "sh",
+       "x": [
+        -2,
+        1.4
+       ],
+       "z": 0,
+       "anim": "walk",
+       "face": "happy",
+       "ry": 90
+      },
+      {
+       "c": "me",
+       "x": [
+        -2.8,
+        0.4
+       ],
+       "z": 0.4,
+       "anim": "creep",
+       "face": "scared",
+       "ry": 90
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.45,
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "It led me to the old lighthouse at the edge of town.",
+   "shots": [
+    {
+     "set": "sky",
+     "cam": {
+      "p": "far",
+      "move": "rise",
+      "d": 15,
+      "rise": 2
+     },
+     "actors": [
+      {
+       "c": "sh",
+       "x": -1,
+       "z": 0,
+       "anim": "walk",
+       "face": "happy",
+       "ry": 90
+      },
+      {
+       "c": "me",
+       "x": 0.3,
+       "z": 0.3,
+       "anim": "creep",
+       "face": "scared",
+       "ry": 90
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": 2.6,
+       "z": -6,
+       "scale": 1.6
+      },
+      {
+       "o": "lamp",
+       "x": 2.6,
+       "z": -3,
+       "scale": 1.4
+      }
+     ],
+     "time": "night",
+     "vignette": 0.45
+    }
+   ]
+  },
+  {
+   "say": "Inside waited a second shadow. Smaller. Very old. Very sad.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "sg",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "sad",
+       "ry": 0,
+       "scale": 0.7,
+       "y": 0.4
+      },
+      {
+       "c": "sh",
+       "x": -1.9,
+       "z": 0.3,
+       "anim": "point",
+       "face": "happy",
+       "ry": 60,
+       "scale": 1.1
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      [
+       "riser",
+       0.1
+      ]
+     ]
+    }
+   ],
+   "post": 0.3
+  },
+  {
+   "say": "It was grandma's. She stopped feeding it the day grandpa left.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "sg",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 0,
+       "scale": 0.9
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.45,
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Shadows don't leave when they're hungry. They leave when you're lonely.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night"
+    }
+   ]
+  },
+  {
+   "say": "Mine wasn't skipping dinner. It was sharing my cookies with hers.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "sh",
+       "x": -1.2,
+       "z": 0,
+       "anim": "hold",
+       "face": "happy",
+       "ry": 60,
+       "hold": {
+        "o": "food",
+        "scale": 0.45,
+        "y": 0.95,
+        "z": 1.1
+       }
+      },
+      {
+       "c": "sg",
+       "x": 1.3,
+       "z": 0.1,
+       "anim": "sit",
+       "face": "happy",
+       "ry": -60,
+       "scale": 0.7,
+       "y": 0.3
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I carried her shadow home, gently, like a sleepy cat.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "left"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": [
+        -2,
+        1.6
+       ],
+       "z": 0,
+       "anim": "hold",
+       "face": "happy",
+       "ry": 90,
+       "hold": {
+        "o": "gift",
+        "scale": 0.6,
+        "y": 0.95,
+        "z": 1.1
+       }
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "fx": "sparkle",
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Grandma opened the door. Her shadow dropped down and hugged her feet.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "grandma",
+       "x": 0,
+       "z": 0,
+       "anim": "cry",
+       "face": "love",
+       "ry": 0
+      },
+      {
+       "c": "sg",
+       "x": 0.3,
+       "z": 0.9,
+       "anim": "hug",
+       "face": "happy",
+       "ry": 0,
+       "scale": 0.6,
+       "y": 0.3
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "fx": "hearts",
+     "fxat": [
+      0,
+      2,
+      0
+     ],
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "She baked a whole tray. Three shadows, one table, nine cookies.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "grandma",
+       "x": -1.7,
+       "z": 0,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": 0
+      },
+      {
+       "c": "me",
+       "x": 0.1,
+       "z": 0,
+       "anim": "eat",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "sh",
+       "x": 1.9,
+       "z": 0,
+       "anim": "eat",
+       "face": "happy",
+       "ry": -30
+      }
+     ],
+     "objs": [
+      {
+       "o": "table",
+       "x": 0,
+       "z": -1.3
+      }
+     ],
+     "time": "inside",
+     "fx": "confetti",
+     "sfx": [
+      "cheer"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Honestly? Best sunset ever.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "far",
+      "move": "pull",
+      "d": 15
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0,
+       "anim": "cheer",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "grandma",
+       "x": 1,
+       "z": 0,
+       "anim": "cheer",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "fx": "hearts",
+     "fxat": [
+      0,
+      2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then my shadow pointed at the window. Another shadow stood outside.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "sh",
+       "x": -1.3,
+       "z": 0,
+       "anim": "point",
+       "face": "scared",
+       "ry": 60
+      },
+      {
+       "c": "me",
+       "x": 0.3,
+       "z": 0.3,
+       "anim": "scared",
+       "face": "scared",
+       "ry": 0
+      },
+      {
+       "c": "grandma",
+       "x": 1.7,
+       "z": 0,
+       "anim": "scared",
+       "face": "shock",
+       "ry": -40
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      "boom",
+      [
+       "riser",
+       0.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "It had no owner. And it looked very, very hungry.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "sh",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "evil",
+       "ry": 0,
+       "scale": 1.2
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.6,
+     "sfx": [
+      "heartbeat"
+     ]
+    }
+   ],
+   "post": 0.4
+  },
+  {
+   "say": "It slid one finger down the glass. Two cookies, it mouthed.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "face",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "freeze",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.6,
+     "sfx": [
+      [
+       "pop",
+       0.3
+      ]
+     ]
+    }
+   ],
+   "post": 0.3
+  },
+  {
+   "say": "Would you feed it? Or lock the window?",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0,
+       "anim": "hold",
+       "face": "scared",
+       "ry": 40,
+       "hold": {
+        "o": "food",
+        "scale": 0.45,
+        "y": 0.95,
+        "z": 1.1
+       }
+      },
+      {
+       "c": "sh",
+       "x": 1.2,
+       "z": 0,
+       "anim": "point",
+       "face": "scared",
+       "ry": -40
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.5,
+     "big": {
+      "text": "Like if you'd feed!",
+      "color": "#ffd23f",
+      "size": 100,
+      "y": 330
+     }
+    }
+   ]
+  }
+ ]
+}
