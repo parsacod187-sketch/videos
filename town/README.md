@@ -43,3 +43,12 @@ Pakete: `pip install --break-system-packages soundfile kokoro-onnx sherpa-onnx`.
 Immer: #inthistown #story #storytime #plottwist #animation #3danimation #cartoon #fyp #shorts + ein Genre (#funny oder #scarystory). YouTube-Tags zusaetzlich 'inthistown','blocky animation','cartoon','fyp'. NIE #roblox oder andere Spielemarken (Markenregel, make.py bricht ab).
 ## PFLICHT: Jedes Video beginnt mit "In this town, ..." (Nutzerwunsch 2026-12-26, nicht verhandelbar)
 Zeile 0 beginnt woertlich mit "In this town," und nennt die Regel. Der verrueckte Moment ("Hook") kommt als Zeile 1. (Aelterer Hinweis "Zeile 0 = verrueckter Moment" gilt nicht mehr.) make.py meldet einen Fehler, wenn Zeile 0 nicht so beginnt.
+
+## Lehren aus Instagram-Zahlen (2026-12-29, Windsor, 12 Reels)
+- Skip-Rate 25-30 % ist gut, aber mittlere Sehzeit nur ca. 25-35 s bei 90 s Laenge: Die meisten sehen nur das erste Drittel. Likes kommen erst nach der Pointe, die kaum jemand erreicht. -> Twist frueher (Zeile 12-14 statt 16-17), Ziel 60-70 s statt 90 s, Zeilen <= 12 Woerter.
+- Interaktionen nur 1-3 % der Views; nur Silly-Video mit Tier (Pigeon-Mayor, 1719 Views, 42 Interaktionen) ragt heraus. -> Mehr Tier-/Silly-Geschichten, Tiere in Zeile 0/1 sichtbar.
+- Die Frage "Would YOU..." steht nur in der Caption. -> Letzte gesprochene Zeile endet mit A-oder-B-Frage ("Pizza or cheese? Comment!") und Frage als Bildtext (big=dict(text=...)).
+- Gesprochene Zeile 1 (Hook) muss in 2 s Spannung zeigen; Zeile 0 (Regel) kuerzer, max. 10 Woerter.
+- Kein Like-Aufruf im Video: letzte 2 s Text "Like if you'd peek!" einblenden.
+- Instagram-Posts mit share_to_feed=false erreichen weniger; erwaegen, auf true zu stellen (Owner-Entscheidung).
+- YouTube-Zahlen: Windsor-Quota war erschoepft, spaeter pruefen (Likes/Views je Video, Abschlussrate).
