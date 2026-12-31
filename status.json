@@ -149,6 +149,12 @@
       "pending": 0,
       "uploaded": 0,
       "failed": 0
+    },
+    {
+      "t": "2026-12-31T08:17:07Z",
+      "pending": 0,
+      "uploaded": 0,
+      "failed": 0
     }
   ],
   "events": [
