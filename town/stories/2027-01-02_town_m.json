@@ -1,0 +1,551 @@
+{
+ "format": "meme",
+ "title": "In This Town, Petryk Ignores EVERYONE 🐰🥬 #shorts",
+ "topic": "Meme: hare Petryk ignores every call for cabbage while washing his ears; he only reacts when someone whispers that the cabbage is gone, then dances",
+ "mood": "silly",
+ "twist": 6,
+ "music_changes": [
+  [
+   4,
+   "chase"
+  ],
+  [
+   6,
+   "spooky"
+  ],
+  [
+   8,
+   "silly"
+  ]
+ ],
+ "silence": [
+  5,
+  7
+ ],
+ "description": "Petryk! Cabbage! Nobody in this town can make him look. Until somebody whispers. Be honest, who in your life is Petryk?\n\nOriginal animated parody of the rabbit-and-cabbage meme. Blocky 3D animation and voices made with AI and code.",
+ "tags": [
+  "shorts",
+  "petryk",
+  "petryk meme",
+  "patrick rabbit meme",
+  "rabbit meme",
+  "funny animals",
+  "meme",
+  "funny",
+  "animation",
+  "3d animation",
+  "in this town",
+  "blocky animation"
+ ],
+ "caption": "Petryk. Cabbage. PETRYK. 🐰🥬 Tag your Petryk. #petryk #meme #funny #rabbit #animation #shorts",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c"
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285"
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light"
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8"
+  },
+  "me": {
+   "shirt": "#ff5fa2",
+   "logo": "C",
+   "hair": "pigtails",
+   "hairColor": "#e8c15a",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#3a3f55",
+   "shoes": "#ffffff",
+   "voice": {
+    "voice": "af_sky",
+    "pitch": 1.12,
+    "speed": 1.05
+   }
+  },
+  "hare": {
+   "kind": "hare"
+  },
+  "mayor": {
+   "shirt": "#2b2f3d",
+   "tie": "#c0273d",
+   "hat": "top",
+   "skin": "light",
+   "stache": "#8a8f9c",
+   "belly": 1,
+   "pants": "#2b2f3d",
+   "voice": {
+    "voice": "am_fenrir",
+    "pitch": 0.95,
+    "speed": 1.1
+   }
+  },
+  "all": {
+   "voice": {
+    "voice": "am_michael",
+    "pitch": 1.05,
+    "speed": 1.1
+   }
+  }
+ },
+ "publish_at": "2027-01-02T16:00:00Z",
+ "lines": [
+  {
+   "say": "In this town, nobody can make Petryk look! Petryk! Cabbage!",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "mid",
+      "move": "zoom"
+     },
+     "actors": [
+      {
+       "c": "hare",
+       "x": 0.9,
+       "z": 0.5,
+       "anim": "groom",
+       "face": "smug",
+       "ry": 15,
+       "look": [
+        0,
+        0
+       ]
+      },
+      {
+       "c": "me",
+       "x": -1.2,
+       "z": 0,
+       "anim": "hold",
+       "face": "happy",
+       "ry": 45,
+       "hold": {
+        "o": "cabbage",
+        "scale": 0.75,
+        "y": 1.1,
+        "z": 1.15
+       }
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "boom"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Nothing. He's washing his ear.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "hare",
+       "x": 0,
+       "z": 0,
+       "anim": "groom",
+       "face": "sleepy",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      [
+       "wah",
+       0.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Petryk! Cabbage!",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mayor",
+       "x": -1.3,
+       "z": -0.2,
+       "anim": "hold",
+       "face": "angry",
+       "ry": 45,
+       "hold": {
+        "o": "megaphone",
+        "scale": 0.6,
+        "y": 1.5,
+        "z": 1.1
+       }
+      },
+      {
+       "c": "hare",
+       "x": 1.1,
+       "z": 0.5,
+       "anim": "groom",
+       "face": "smug",
+       "ry": 10,
+       "look": [
+        0,
+        0
+       ]
+      }
+     ],
+     "objs": [],
+     "shake": 0.8,
+     "sfx": [
+      "boom"
+     ]
+    }
+   ],
+   "who": "mayor"
+  },
+  {
+   "say": "Nothing. Other ear.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "close",
+      "move": "pull",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "hare",
+       "x": 0,
+       "z": 0,
+       "anim": "groom",
+       "face": "smug",
+       "ry": -12,
+       "ph": 0.4
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      [
+       "wah",
+       0.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Petryk!",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "wide",
+      "move": "pull"
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": -2.1,
+       "z": -1.2,
+       "anim": "handsup",
+       "face": "angry",
+       "ry": 0
+      },
+      {
+       "c": "runner",
+       "x": 1.0,
+       "z": -1.9,
+       "anim": "handsup",
+       "face": "angry",
+       "ry": 0
+      },
+      {
+       "c": "mayor",
+       "x": 2.9,
+       "z": -0.6,
+       "anim": "handsup",
+       "face": "angry",
+       "ry": -20
+      },
+      {
+       "c": "hare",
+       "x": -0.2,
+       "z": 1.3,
+       "anim": "groom",
+       "face": "smug",
+       "ry": 5,
+       "look": [
+        0,
+        0
+       ]
+      }
+     ],
+     "objs": [],
+     "shake": 1,
+     "shakedecay": 0,
+     "sfx": [
+      "siren",
+      "boom"
+     ],
+     "big": {
+      "text": "PETRYK!!!"
+     }
+    }
+   ],
+   "who": "all"
+  },
+  {
+   "say": "He yawned.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "face",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "hare",
+       "x": 0,
+       "z": 0,
+       "anim": "lie",
+       "face": [
+        "sleepy",
+        "laugh"
+       ],
+       "ry": 0,
+       "faceat": 0.2
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "ding"
+     ]
+    }
+   ],
+   "pre": 0.15,
+   "post": 0.25
+  },
+  {
+   "say": "So I whispered. Fine. I'll eat it myself.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "smug",
+       "ry": 0,
+       "hold": {
+        "o": "cabbage",
+        "scale": 0.6,
+        "y": 1.0,
+        "z": 1.15
+       }
+      }
+     ],
+     "objs": []
+    }
+   ],
+   "speed": 1.0,
+   "gain": 0.8,
+   "post": 0.2
+  },
+  {
+   "say": "He heard that.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "face",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "hare",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "evil",
+       "ry": [
+        70,
+        0
+       ],
+       "dur": 0.3,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.5,
+     "flash": 1,
+     "shake": 0.6,
+     "sfx": [
+      "boom",
+      "riser"
+     ]
+    }
+   ],
+   "pre": 0.45,
+   "post": 0.3
+  },
+  {
+   "say": "Oh no. He's doing the dance!",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "mid",
+      "move": "none"
+     },
+     "actors": [
+      {
+       "c": "hare",
+       "x": 0,
+       "z": 0.4,
+       "anim": "dance",
+       "face": "laugh",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "cabbage",
+       "x": -1.5,
+       "z": 0
+      },
+      {
+       "o": "cabbage",
+       "x": 1.5,
+       "z": 0
+      }
+     ],
+     "fx": "confetti",
+     "sfx": [
+      "cheer"
+     ]
+    }
+   ],
+   "post": 1.6
+  },
+  {
+   "say": "Okay. Again. Petryk! Cabbage!",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "hare",
+       "x": 0.9,
+       "z": 0.5,
+       "anim": "groom",
+       "face": "smug",
+       "ry": 15,
+       "look": [
+        0,
+        0
+       ]
+      },
+      {
+       "c": "me",
+       "x": -1.2,
+       "z": 0,
+       "anim": "hold",
+       "face": "happy",
+       "ry": 45,
+       "hold": {
+        "o": "cabbage",
+        "scale": 0.75,
+        "y": 1.1,
+        "z": 1.15
+       }
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "pop"
+     ],
+     "big": {
+      "text": "TAG YOUR PETRYK",
+      "color": "#ffd23f",
+      "size": 100,
+      "y": 330
+     }
+    }
+   ],
+   "post": 0.3
+  }
+ ]
+}

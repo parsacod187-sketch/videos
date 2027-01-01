@@ -1,0 +1,727 @@
+{
+ "title": "In This Town, The Goose Is The Police 🚨 #shorts",
+ "topic": "Goose is the police; grandma gets arrested on purpose because jail has a pool and pizza; kid only gets warnings, steals the hat and becomes the police",
+ "mood": "chase",
+ "twist": 8,
+ "music_changes": [
+  [
+   1,
+   "silly"
+  ],
+  [
+   6,
+   "spooky"
+  ],
+  [
+   8,
+   "silly"
+  ]
+ ],
+ "silence": [
+  7
+ ],
+ "description": "In this town, the goose is the police, and she just arrested my grandma. Then I saw what's inside that jail. Who would you arrest first, the goose or Grandma?\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
+ "tags": [
+  "shorts",
+  "inthistown",
+  "in this town",
+  "story",
+  "storytime",
+  "plot twist",
+  "animation",
+  "3d animation",
+  "blocky animation",
+  "cartoon",
+  "funny animals",
+  "fyp",
+  "funny story",
+  "goose"
+ ],
+ "caption": "The goose arrested my grandma. Again. 🚨 Arrest A: the goose or B: Grandma? #inthistown #story #storytime #plottwist #animation #3danimation #cartoon #fyp #shorts #funny",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c"
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285"
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light"
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8"
+  },
+  "me": {
+   "shirt": "#ffcf3f",
+   "logo": "T",
+   "hair": "spiky",
+   "hairColor": "#3a2415",
+   "skin": "tan",
+   "pants": "#2b6cb0",
+   "shoes": "#ffffff"
+  },
+  "goose": {
+   "kind": "goose",
+   "hat": "cop"
+  }
+ },
+ "publish_at": "2027-01-02T08:00:00Z",
+ "lines": [
+  {
+   "say": "In this town, the goose is the police! And she just arrested my grandma!",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "zoom"
+     },
+     "actors": [
+      {
+       "c": "grandma",
+       "x": -1,
+       "z": 0,
+       "anim": "handsup",
+       "face": "shock",
+       "ry": 25
+      },
+      {
+       "c": "goose",
+       "x": 1.2,
+       "z": 0.5,
+       "anim": "angry",
+       "face": "angry",
+       "ry": -45,
+       "scale": 1.15
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "sfx": [
+      "boom",
+      "siren"
+     ],
+     "shake": 0.5,
+     "big": {
+      "text": "ARRESTED!"
+     }
+    }
+   ]
+  },
+  {
+   "say": "For jaywalking. In slippers.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "grandma",
+       "x": [
+        -2,
+        0.6
+       ],
+       "z": 0,
+       "anim": "walk",
+       "face": "smug",
+       "ry": 90
+      },
+      {
+       "c": "goose",
+       "x": 2.5,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "angry",
+       "ry": -70
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "But Grandma didn't cry. She winked at me. And she'd already packed a suitcase.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "grandma",
+       "x": 0,
+       "z": 0,
+       "anim": "wave",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": []
+    },
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "grandma",
+       "x": -0.8,
+       "z": 0,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 20
+      }
+     ],
+     "objs": [
+      {
+       "o": "suitcase",
+       "x": 0.9,
+       "z": 0.2
+      }
+     ],
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Next day, the goose got my teacher. For chewing too loud.",
+   "shots": [
+    {
+     "set": "school",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "teacher",
+       "x": -1.1,
+       "z": 0,
+       "anim": "handsup",
+       "face": "laugh",
+       "ry": 30
+      },
+      {
+       "c": "goose",
+       "x": 1.2,
+       "z": 0.4,
+       "anim": "angry",
+       "face": "angry",
+       "ry": -50
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "siren"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "She screamed, finally!",
+   "shots": [
+    {
+     "set": "school",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "teacher",
+       "x": 0,
+       "z": 0,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "cheer"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "By Friday, half the town was in jail. So I went to break Grandma out.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "scared",
+       "ry": 0,
+       "look": [
+        0.5,
+        0
+       ]
+      }
+     ],
+     "objs": [],
+     "time": "sunset"
+    },
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": [
+        -1,
+        1
+       ],
+       "z": 0,
+       "anim": "creep",
+       "face": "scared",
+       "ry": 90
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.5
+    }
+   ]
+  },
+  {
+   "say": "I opened the door. And I saw...",
+   "shots": [
+    {
+     "set": "jail",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "neutral",
+        "shock"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.5,
+     "sfx": [
+      "door",
+      [
+       "riser",
+       0.4
+      ]
+     ]
+    }
+   ],
+   "post": 0.35
+  },
+  {
+   "say": "A swimming pool! Pizza! Grandma on the dance floor!",
+   "shots": [
+    {
+     "set": "jail",
+     "cam": {
+      "p": "wide",
+      "move": "pull"
+     },
+     "actors": [
+      {
+       "c": "grandma",
+       "x": -0.9,
+       "z": 1.0,
+       "anim": "dance",
+       "face": "laugh",
+       "ry": 0
+      },
+      {
+       "c": "teacher",
+       "x": 1.3,
+       "z": 0.7,
+       "anim": "dance",
+       "face": "laugh",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "pool",
+       "x": 0,
+       "z": -2.6
+      },
+      {
+       "o": "pizza",
+       "x": -2.5,
+       "z": 0.9
+      },
+      {
+       "o": "pizza",
+       "x": 2.7,
+       "z": 0.9
+      }
+     ],
+     "fx": "confetti",
+     "time": "inside",
+     "flash": 1,
+     "sfx": [
+      "boom",
+      "cheer"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Jail is the best place in town. They all got arrested on purpose!",
+   "shots": [
+    {
+     "set": "jail",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.4,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I wanted in. So I jumped on the flowers. Right in front of her.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.1,
+       "z": 0.3,
+       "anim": "jump",
+       "face": "smug",
+       "ry": 30
+      },
+      {
+       "c": "goose",
+       "x": 1.4,
+       "z": 0.3,
+       "anim": "idle",
+       "face": "angry",
+       "ry": -50
+      }
+     ],
+     "objs": [
+      {
+       "o": "flower",
+       "x": -1.9,
+       "z": 1.2,
+       "scale": 0.7
+      }
+     ],
+     "sfx": [
+      "boing",
+      [
+       "boing",
+       0.8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "She stared at me. She wrote a ticket. It said... warning.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "goose",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": []
+    },
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "cry",
+       "ry": 0,
+       "hold": {
+        "o": "paper",
+        "text": "WARNING",
+        "scale": 0.5,
+        "y": 1.3,
+        "z": 1.15
+       }
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "wah"
+     ],
+     "big": {
+      "text": "WARNING",
+      "color": "#ffd23f",
+      "size": 150
+     }
+    }
+   ]
+  },
+  {
+   "say": "A warning! So I did the worst thing I could think of. I stole her hat.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": [
+        -1.8,
+        1.6
+       ],
+       "z": 0,
+       "anim": "run",
+       "face": "laugh",
+       "ry": 90
+      },
+      {
+       "c": "goose",
+       "x": [
+        -3.4,
+        -0.6
+       ],
+       "z": 1.6,
+       "anim": "run",
+       "face": "shock",
+       "ry": 90,
+       "look_": {
+        "hat": null
+       }
+      }
+     ],
+     "objs": [],
+     "shake": 0.3,
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I put it on. And the whole town saluted. Uh oh.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "wide",
+      "move": "pull"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.2,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 0,
+       "look_": {
+        "hat": "cop"
+       }
+      },
+      {
+       "c": "baker",
+       "x": -2,
+       "z": -0.6,
+       "anim": "wave",
+       "face": "happy",
+       "ry": 20
+      },
+      {
+       "c": "runner",
+       "x": 2,
+       "z": -0.6,
+       "anim": "wave",
+       "face": "happy",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "ding",
+      "boom"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Who do I arrest first? A, the goose. Or B, Grandma?",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.9,
+       "anim": "point",
+       "face": "smug",
+       "ry": 0,
+       "look_": {
+        "hat": "cop"
+       }
+      },
+      {
+       "c": "goose",
+       "x": -1.9,
+       "z": 0,
+       "anim": "idle",
+       "face": "scared",
+       "ry": 30,
+       "look_": {
+        "hat": null
+       }
+      },
+      {
+       "c": "grandma",
+       "x": 1.9,
+       "z": -0.3,
+       "anim": "handsup",
+       "face": "laugh",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "siren"
+     ],
+     "big": {
+      "text": "A or B?",
+      "color": "#ffd23f",
+      "size": 100,
+      "y": 330
+     }
+    }
+   ]
+  }
+ ]
+}

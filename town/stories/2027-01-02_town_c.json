@@ -1,0 +1,725 @@
+{
+ "title": "In This Town, Cats Run The School 🐱 #shorts",
+ "topic": "Cats are the teachers; they teach staring at the corner; something in the corner only moves when nobody looks; cats hold it there by staring",
+ "mood": "silly",
+ "twist": 8,
+ "music_changes": [
+  [
+   6,
+   "spooky"
+  ]
+ ],
+ "silence": [
+  5,
+  7
+ ],
+ "description": "In this town, cats run the school, and mine just gave me an F. Then I learned why cats stare at empty corners. Would you keep staring, or look away?\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
+ "tags": [
+  "shorts",
+  "inthistown",
+  "in this town",
+  "story",
+  "storytime",
+  "plot twist",
+  "animation",
+  "3d animation",
+  "blocky animation",
+  "cartoon",
+  "funny animals",
+  "fyp",
+  "cat",
+  "funny cat",
+  "scary story"
+ ],
+ "caption": "Now you know why cats stare at nothing. 🐱 A: keep staring or B: look away? #inthistown #story #storytime #plottwist #animation #3danimation #cartoon #fyp #shorts #scarystory",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c"
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285"
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light"
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8"
+  },
+  "me": {
+   "shirt": "#2ec4b6",
+   "logo": "L",
+   "hair": "short",
+   "hairColor": "#c9682c",
+   "skin": "light",
+   "pants": "#3a3f55",
+   "shoes": "#ffffff"
+  },
+  "cat": {
+   "kind": "cat",
+   "glasses": 1,
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 0.85,
+    "speed": 0.95
+   }
+  },
+  "c2": {
+   "kind": "cat",
+   "color": "#8a8f9c",
+   "color2": "#f4f4f4"
+  },
+  "c3": {
+   "kind": "cat",
+   "color": "#3a3f4c",
+   "color2": "#8a8f9c"
+  }
+ },
+ "publish_at": "2027-01-02T12:00:00Z",
+ "lines": [
+  {
+   "say": "In this town, cats run the school! And mine just gave me an F!",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "mid",
+      "move": "zoom"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0,
+       "anim": "hold",
+       "face": "shock",
+       "ry": 20,
+       "hold": {
+        "o": "paper",
+        "text": "F",
+        "ink": "#e5383b",
+        "scale": 0.55,
+        "y": 1.2,
+        "z": 1.15
+       }
+      },
+      {
+       "c": "cat",
+       "x": 1.2,
+       "z": 0.3,
+       "anim": "sit",
+       "face": "smug",
+       "ry": -35,
+       "scale": 1.25
+      }
+     ],
+     "objs": [],
+     "setopt": {
+      "board": "MEOW = A+"
+     },
+     "sfx": [
+      "boom",
+      "wah"
+     ],
+     "shake": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Lesson one. Push something off the table. Slowly. Look them in the eyes.",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "cat",
+       "x": -0.9,
+       "z": -0.3,
+       "anim": "point",
+       "face": "smug",
+       "ry": 40,
+       "y": 1.42,
+       "scale": 0.9
+      }
+     ],
+     "objs": [
+      {
+       "o": "table",
+       "x": -0.4,
+       "z": -0.3,
+       "w": 3.4
+      },
+      {
+       "o": "vase",
+       "x": [
+        0.5,
+        1.75
+       ],
+       "z": -0.1,
+       "y": [
+        1.45,
+        0
+       ],
+       "rz": [
+        0,
+        -95
+       ],
+       "t0": 1.3,
+       "dur": 0.6,
+       "ease": "in",
+       "scale": 0.9
+      }
+     ],
+     "sfx": [
+      [
+       "thud",
+       1.85
+      ],
+      [
+       "freeze",
+       1.9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Lesson two. Nap. I snored. Minus ten points.",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "c2",
+       "x": -1.5,
+       "z": 0,
+       "anim": "lie",
+       "face": "sleepy",
+       "ry": 30
+      },
+      {
+       "c": "me",
+       "x": 1.3,
+       "z": -0.4,
+       "anim": "sit",
+       "face": "sleepy",
+       "ry": -10
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      [
+       "wah",
+       1.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Lesson three. Stare at the corner. And never, ever look away.",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "cat",
+       "x": -1.7,
+       "z": 0,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": 120,
+       "look": [
+        0,
+        0
+       ],
+       "noblink": 1
+      },
+      {
+       "c": "c2",
+       "x": 0,
+       "z": 0.5,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": 120,
+       "look": [
+        0,
+        0
+       ],
+       "noblink": 1
+      },
+      {
+       "c": "c3",
+       "x": 1.7,
+       "z": 0.9,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": 120,
+       "look": [
+        0,
+        0
+       ],
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I asked why. Nobody answered. I stared for an hour. Then my nose itched.",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "neutral",
+        "sad"
+       ],
+       "ry": 10,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "tick",
+      [
+       "tick",
+       0.5
+      ],
+      [
+       "tick",
+       1.0
+      ],
+      [
+       "tick",
+       1.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I looked away. For one second.",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "face",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": [
+        0,
+        -35
+       ]
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4
+    }
+   ],
+   "post": 0.3
+  },
+  {
+   "say": "And every cat in the room screamed.",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "wide",
+      "move": "zoom"
+     },
+     "actors": [
+      {
+       "c": "cat",
+       "x": -1.6,
+       "z": 0.3,
+       "anim": "scared",
+       "face": "shock",
+       "ry": 0
+      },
+      {
+       "c": "c2",
+       "x": 0,
+       "z": 0.8,
+       "anim": "scared",
+       "face": "shock",
+       "ry": 0
+      },
+      {
+       "c": "c3",
+       "x": 1.6,
+       "z": 0.3,
+       "anim": "scared",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "flash": 1,
+     "shake": 0.9,
+     "sfx": [
+      "boom",
+      "siren"
+     ],
+     "big": {
+      "text": "MEOOOW!"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Something in the corner had moved.",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "wide",
+      "move": "push",
+      "x": 1.6
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.8,
+       "anim": "scared",
+       "face": "scared",
+       "ry": 150
+      }
+     ],
+     "objs": [
+      {
+       "o": "eye2",
+       "x": 2.9,
+       "z": -3.6,
+       "y": 2.6
+      }
+     ],
+     "time": "spooky",
+     "vignette": 0.75,
+     "sfx": [
+      "heartbeat",
+      [
+       "riser",
+       0.3
+      ]
+     ]
+    }
+   ],
+   "post": 0.35
+  },
+  {
+   "say": "Cats don't stare at nothing. They're holding it there.",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "cat",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.5,
+     "sfx": [
+      "boom"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "It only moves when nobody's looking.",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -0.9,
+       "z": 0.7,
+       "anim": "idle",
+       "face": "scared",
+       "ry": 155
+      }
+     ],
+     "objs": [
+      {
+       "o": "eye2",
+       "x": [
+        2.4,
+        1.3
+       ],
+       "z": [
+        -3.8,
+        -2.2
+       ],
+       "y": 2.6,
+       "scale": [
+        0.8,
+        1.2
+       ]
+      }
+     ],
+     "time": "spooky",
+     "vignette": 0.75,
+     "sfx": [
+      "heartbeat",
+      [
+       "heartbeat",
+       0.9
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The teacher handed me a coffee. Your turn, she said. Night shift.",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "cat",
+       "x": -1,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": 40,
+       "scale": 1.2
+      },
+      {
+       "c": "me",
+       "x": 1.1,
+       "z": 0,
+       "anim": "hold",
+       "face": "shock",
+       "ry": -35,
+       "hold": {
+        "o": "bowl",
+        "scale": 0.45,
+        "y": 1.3,
+        "z": 1.1
+       }
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "That was Monday. I haven't blinked since.",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "face",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "freeze",
+       "face": "shock",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      "tick",
+      [
+       "tick",
+       0.6
+      ],
+      [
+       "tick",
+       1.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And now you've seen it too. So it knows you. ",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "mid",
+      "move": "zoom"
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "eye2",
+       "x": 0,
+       "z": 0,
+       "y": 2.3,
+       "scale": 1.6
+      }
+     ],
+     "time": "spooky",
+     "vignette": 0.8,
+     "sfx": [
+      "boom"
+     ]
+    }
+   ],
+   "post": 0.2
+  },
+  {
+   "say": "A, keep staring? Or B, look away? Choose fast!",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -0.9,
+       "z": 0,
+       "anim": "point",
+       "face": "scared",
+       "ry": 0
+      },
+      {
+       "c": "cat",
+       "x": 1.1,
+       "z": 0.3,
+       "anim": "sit",
+       "face": "shock",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.45,
+     "sfx": [
+      "riser"
+     ],
+     "big": {
+      "text": "A or B?",
+      "color": "#ffd23f",
+      "size": 100,
+      "y": 330
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 // node render.js <work> preview|<von> <bis> <out.mp4>  (liest work/story.json + work/timeline.json)
 const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path'), { spawn } = require('child_process');
-const [, , work, a, b, outp] = process.argv, FPS = 30; let sink = null;
+const [, , work, a, b, outp] = process.argv, FPS = JSON.parse(fs.readFileSync(work + '/story.json')).format === 'long' ? 24 : 30; let sink = null;
 const srv = http.createServer((q, r) => {
   if (q.method === 'POST') { const c = []; q.on('data', d => c.push(d)); q.on('end', async () => { await sink(Buffer.concat(c), q.url); r.end('ok'); }); return; }
   const p = path.join(__dirname, path.normalize(q.url.split('?')[0]));
@@ -14,6 +14,7 @@ srv.listen(0, async () => {
   const st = JSON.parse(fs.readFileSync(work + '/story.json')), tl = JSON.parse(fs.readFileSync(work + '/timeline.json'));
   if (a === 'names') { console.log(JSON.stringify(await g.evaluate(() => window.NAMES))); await br.close(); process.exit(0); }
   await g.evaluate(([s, t]) => window.init(s, t), [st, tl]);
+  if (a === 'audit') { console.log(JSON.stringify(await g.evaluate(() => window.audit()))); await br.close(); process.exit(bad); }
   if (a === 'preview') { fs.mkdirSync(work + '/pv', { recursive: true }); sink = async (d, u) => fs.writeFileSync(`${work}/pv/${u.slice(1)}.jpg`, d); for (let i = 0; i < tl.shots.length; i++) { const s = tl.shots[i]; await g.evaluate(([t, u]) => window.shoot(t, u), [s.t0 + (s.t1 - s.t0) * .62, '/' + String(i).padStart(3, '0')]); } }
   else {
     const ff = spawn('ffmpeg', ['-loglevel', 'error', '-y', '-f', 'image2pipe', '-c:v', 'mjpeg', '-r', FPS, '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20', '-maxrate', '6000k', '-bufsize', '12000k', '-g', '60', '-pix_fmt', 'yuv420p', outp], { stdio: ['pipe', 'inherit', 'inherit'] });

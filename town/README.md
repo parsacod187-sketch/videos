@@ -1,4 +1,30 @@
 # "In this town..."-Videos (Kloetzchen-3D, seit 2026-12-25)
+# NEUE REGELN ab 2027-01-02 (gehen allen aelteren Abschnitten unten vor)
+## Tagesprogramm (Nutzerwunsch 2027-01-01)
+Nur YouTube, KEIN Instagram mehr. Pro Tag 4 Shorts "In this town", 1 Meme-Short (`format='meme'`), 1 langes Video 16:9 (`format='long'`, ab 5 Min). Feld `publish_at` (UTC) fuer den FOLGETAG: Shorts 9, 11, 13, 15, 17 Uhr Berlin, langes Video 20 Uhr Berlin (= 14 Uhr New York, 19 Uhr London).
+Keine Mindestlaenge von 60 s mehr: Shorts 20-75 s, Ziel 30-45 s, 13-16 Zeilen. Meme 18-58 s, Ziel 20-30 s.
+## Opener (wichtigste Stellschraube: 36-59 % wischen sofort weg, danach faellt die Kurve bis Sekunde 10-15 am staerksten)
+- Zeile 0 = Regel UND verrueckter Moment in einem Satz, beginnt mit "In this town, ...": "In this town, the goose is the police! And she just arrested my grandma!"
+- Erstes Bild zeigt den Moment schon in Bewegung (Gesichter gross, `sfx=['boom']`, `shake`, `big=dict(text='ARRESTED!')`), nie eine ruhige Totale.
+- Keine Beispielreihe danach, sofort der Konflikt. Jede Zeile bringt etwas Neues. Hinweis auf die Wendung frueh sichtbar einbauen.
+- Schluss: A-oder-B-Frage ("A, ...? Or B, ...?") mit `big='A or B?'`, letzte Zeile so, dass der Neustart passt.
+- Tiere als Hauptfigur in mindestens 4 von 5 Shorts.
+## Engine (neu, rechnet selbst)
+- Regie `stage()`: Figuren und Dinge werden auseinandergeschoben, `walk/run/creep` laeuft immer wirklich, Blickrichtung = Laufrichtung, wer `x` oder `z` als [von,bis] hat, geht statt zu rutschen. Haeuser/Laeden rutschen automatisch an die Strassenzeile und ersetzen Stadthaeuser.
+- Kamera `fitCam()`: Koepfe samt Hut immer im Bild, nicht unter Untertitel oder Bildtext. `nofit=1` schaltet es fuer reine Gegenstands-Bilder ab.
+- PRUEFUNG `audit`: make.py meldet "BILDFEHLER Zeile n: ..." (steckt in, Gesicht verdeckt, Kopf abgeschnitten, Untertitel verdeckt, leeres Bild) und rendert nicht, bevor "BILD OK" steht. Trotzdem Kontaktbogen `preview1.jpg` (lang: 1-4) ansehen: Was gesagt wird, muss zu sehen sein.
+- anim auch als Liste: `['walk','point']` (Wechsel am Ziel, weich ueberblendet; `at=` Sekunde). Neu: phone, shrug, cry; Tiere: sit, lie, eat, groom, dance, jump, angry. Wer spricht, gestikuliert und bewegt den Mund nach dem Ton.
+- Tiere `kind`: dog cat hare cow (color, color2, scarf, glasses, hat), pigeon goose chicken owl (color, scarf, glasses, hat).
+- Neue Dinge: backpack cabbage paper(text=,ink=) key watch lantern suitcase scarf specs tophat mirror frame(who=|text=) pizza pool mic bowl(fill=) vase fence bus coop nest eye2(Wesen mit gelben Augen). Neue Orte: road yard lake farm cellar parlor. `street` = Platz vor der Strasse, `road` = auf der Strasse.
+- `noblink=1`, `look=[0,0]` (kein automatischer Blickkontakt), `look_=dict(hat=None)` (Aussehen nur in dieser Einstellung), `nocol=1` (keine Kollision), `bg=1` (zaehlt nicht fuer die Kamera).
+- Stimme: af_heart (Satz fuer Satz, Ausrufe schneller und hoeher). Kurze Saetze mit ! und ? klingen am lebendigsten. TTS wird in /tmp/tts_cache gespeichert.
+- Musik: eigene Beats mit Bass und Hook-Melodie (silly, chase, spooky, sweet). Keine fremden Songs einbauen.
+- Waehrend eines Renders town/ nicht aendern: vorher nach /tmp/b kopieren (engine/models verlinken) und dort rendern.
+- Langes Video: `{CHAPTERS}` in der Beschreibung wird durch Kapitelmarken ersetzt (Zeilen "Night one." usw.). Datei fuer GitHub unter 95 MB halten, sonst mit `-crf 23` neu packen.
+Muster: `town/tag_2027-01-02.py` (Shorts, Meme), `town/tag_2027-01-02_long.py` (lang).
+## YouTube-Limit
+6 Uploads pro Tag (API). Reihenfolge beim Veroeffentlichen = Warteschlange: a, b, long, c, d, m. Was nicht mehr passt, laedt der Workflow am naechsten Morgen um 7:17 UTC hoch, rechtzeitig fuer 13 Uhr.
+
 Eigene Figuren und eigene Stadt, komplett selbst gerendert (three.js), Erzaehler lokal (Kokoro), Musik und Effekte selbst synthetisiert. Kostet nichts.
 Alles im Video ist ENGLISCH. NIE "Roblox", andere Spielemarken, deren Logos oder Original-Figuren verwenden (Titel, Tags, Schilder, Text): Roblox erlaubt Logo und klassische Avatare in kommerziellen Inhalten nicht. make.py bricht dann ab.
 

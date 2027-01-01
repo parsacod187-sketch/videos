@@ -37,7 +37,7 @@ for item in pending:
         item["failed"] = "QC: " + "; ".join(errs); failures += 1; log("error", f"{item['file']} abgelehnt: {item['failed']}"); continue
     body = {"snippet": {"title": item["title"][:100], "description": item.get("description", ""), "tags": item.get("tags", []), "categoryId": "22"},
             "status": {"privacyStatus": item.get("privacy", "public"), "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}
-    if item.get("publish_at"):
+    if item.get("publish_at") and item["publish_at"] > (datetime.datetime.utcnow() + datetime.timedelta(minutes=5)).isoformat(timespec="seconds") + "Z":  # geplante Zeit schon vorbei: sofort oeffentlich
         body["status"]["privacyStatus"] = "private"; body["status"]["publishAt"] = item["publish_at"]
     for attempt in range(1, 4):
         try:

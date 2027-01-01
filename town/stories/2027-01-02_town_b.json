@@ -1,0 +1,773 @@
+{
+ "title": "In This Town, Every Dog Gets Ten Words 🐶 #shorts",
+ "topic": "Every dog can speak exactly ten words in its life; mine stayed silent six years, uses nine to comfort me and saves the last one: run",
+ "mood": "sweet",
+ "twist": 12,
+ "music_changes": [
+  [
+   1,
+   "silly"
+  ],
+  [
+   3,
+   "sweet"
+  ],
+  [
+   12,
+   "spooky"
+  ]
+ ],
+ "silence": [
+  11,
+  13
+ ],
+ "description": "In this town, every dog gets exactly ten words. Mine stayed silent for six years. Then he used them all in one night. Would you open the door, or trust the dog?\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
+ "tags": [
+  "shorts",
+  "inthistown",
+  "in this town",
+  "story",
+  "storytime",
+  "plot twist",
+  "animation",
+  "3d animation",
+  "blocky animation",
+  "cartoon",
+  "funny animals",
+  "fyp",
+  "dog",
+  "talking dog",
+  "scary story"
+ ],
+ "caption": "My dog saved his last word for six years. 🐶 A: open the door or B: trust him? #inthistown #story #storytime #plottwist #animation #3danimation #cartoon #fyp #shorts #scarystory",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c"
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285"
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light"
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8"
+  },
+  "me": {
+   "shirt": "#5ec8ff",
+   "logo": "K",
+   "hair": "long",
+   "hairColor": "#3a2415",
+   "lash": 1,
+   "skin": "brown",
+   "pants": "#7b5cff",
+   "shoes": "#ffffff"
+  },
+  "dog": {
+   "kind": "dog",
+   "voice": {
+    "voice": "am_onyx",
+    "pitch": 0.95,
+    "speed": 0.9
+   }
+  },
+  "d2": {
+   "kind": "dog",
+   "color": "#8a8f9c",
+   "voice": {
+    "voice": "am_puck",
+    "pitch": 1.2,
+    "speed": 1.15
+   }
+  },
+  "d3": {
+   "kind": "dog",
+   "color": "#f4f4f4",
+   "color2": "#c9ced8",
+   "voice": {
+    "voice": "am_puck",
+    "pitch": 1.1,
+    "speed": 1.1
+   }
+  }
+ },
+ "publish_at": "2027-01-02T10:00:00Z",
+ "lines": [
+  {
+   "say": "In this town, dogs can talk! But each dog only gets ten words. Ever.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "face",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "d2",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "shock",
+       "ry": -10,
+       "noblink": 1,
+       "tag": [
+        "10",
+        "9"
+       ],
+       "tagcolor": "#ffd23f"
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "boom",
+      "pop"
+     ],
+     "flash": 1
+    }
+   ]
+  },
+  {
+   "say": "Ball! Ball! Ball! Ball!",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "d2",
+       "x": 0,
+       "z": 0,
+       "anim": "jump",
+       "face": "laugh",
+       "ry": -15,
+       "tag": [
+        "9",
+        "8",
+        "7",
+        "6",
+        "5"
+       ],
+       "tagcolor": "#ffd23f"
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "tick",
+      [
+       "tick",
+       0.5
+      ],
+      [
+       "tick",
+       1.0
+      ],
+      [
+       "tick",
+       1.5
+      ]
+     ]
+    }
+   ],
+   "who": "d2"
+  },
+  {
+   "say": "Most dogs waste them in one minute. But mine? Six years. Not a single word.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "d2",
+       "x": -1.4,
+       "z": 0,
+       "anim": "sit",
+       "face": "sad",
+       "ry": 20,
+       "tag": [
+        "1",
+        "0"
+       ],
+       "tagcolor": "#ffd23f"
+      },
+      {
+       "c": "d3",
+       "x": 1.4,
+       "z": 0,
+       "anim": "sit",
+       "face": "sad",
+       "ry": -20,
+       "tag": "0",
+       "tagcolor": "#ff4655"
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "wah"
+     ]
+    },
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 40
+      },
+      {
+       "c": "dog",
+       "x": 1.1,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": -25,
+       "tag": "10",
+       "tagcolor": "#ffd23f"
+      }
+     ],
+     "objs": []
+    }
+   ]
+  },
+  {
+   "say": "I begged him. Say my name! Say anything!",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.1,
+       "z": 0,
+       "anim": "handsup",
+       "face": "cry",
+       "ry": 60
+      },
+      {
+       "c": "dog",
+       "x": 1.1,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": -40,
+       "tag": "10",
+       "tagcolor": "#ffd23f"
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "He just sat there. Every night. Watching my bedroom door.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "dog",
+       "x": 0.5,
+       "z": 0.9,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": 75,
+       "look": [
+        0,
+        0
+       ]
+      }
+     ],
+     "objs": [
+      {
+       "o": "bed",
+       "x": -2.3,
+       "z": -0.6
+      },
+      {
+       "o": "door",
+       "x": 3.4,
+       "z": -3.9
+      }
+     ],
+     "time": "night",
+     "vignette": 0.4
+    }
+   ]
+  },
+  {
+   "say": "I thought he didn't like me.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      [
+       "wah",
+       0.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then last night I was crying. And he opened his mouth.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0,
+       "anim": "cry",
+       "face": "cry",
+       "ry": 40
+      },
+      {
+       "c": "dog",
+       "x": 1.2,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": -50,
+       "tag": "10",
+       "tagcolor": "#ffd23f"
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4
+    }
+   ],
+   "post": 0.25
+  },
+  {
+   "say": "I hear you.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "dog",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "love",
+       "ry": -12,
+       "tag": [
+        "9",
+        "8",
+        "7"
+       ],
+       "tagcolor": "#ffd23f"
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "tick"
+     ]
+    }
+   ],
+   "who": "dog",
+   "post": 0.25
+  },
+  {
+   "say": "I always stay.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "cry",
+        "shock"
+       ],
+       "ry": 40
+      },
+      {
+       "c": "dog",
+       "x": 1.2,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "love",
+       "ry": -50,
+       "tag": [
+        "6",
+        "5",
+        "4"
+       ],
+       "tagcolor": "#ffd23f"
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "tick"
+     ]
+    }
+   ],
+   "who": "dog",
+   "post": 0.2
+  },
+  {
+   "say": "Best friend. Ever.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "dog",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "happy",
+       "ry": 12,
+       "tag": [
+        "3",
+        "2",
+        "1"
+       ],
+       "tagcolor": "#ffd23f"
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "fx": "hearts",
+     "fxat": [
+      0,
+      1.6,
+      0
+     ],
+     "sfx": [
+      "tick"
+     ]
+    }
+   ],
+   "who": "dog",
+   "post": 0.15
+  },
+  {
+   "say": "I hugged him so hard. He had one word left.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -0.9,
+       "z": 0,
+       "anim": "hug",
+       "face": "love",
+       "ry": 80
+      },
+      {
+       "c": "dog",
+       "x": 0.9,
+       "z": 0.1,
+       "anim": "sit",
+       "face": "love",
+       "ry": -70,
+       "tag": "1",
+       "tagcolor": "#ff4655"
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "He saved it for six years. Then he turned. And looked at my door.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.8,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 50
+      },
+      {
+       "c": "dog",
+       "x": 0.2,
+       "z": 0.5,
+       "anim": "sit",
+       "face": "scared",
+       "ry": 70,
+       "tag": "1",
+       "tagcolor": "#ff4655",
+       "look": [
+        0,
+        0
+       ]
+      }
+     ],
+     "objs": [
+      {
+       "o": "door",
+       "x": 2.8,
+       "z": -3.9
+      }
+     ],
+     "time": "night",
+     "vignette": 0.6,
+     "sfx": [
+      "heartbeat",
+      [
+       "heartbeat",
+       1.1
+      ]
+     ]
+    }
+   ],
+   "post": 0.3
+  },
+  {
+   "say": "Run!",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "face",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "dog",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "scared",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.5,
+     "flash": 1,
+     "shake": 0.9,
+     "sfx": [
+      "boom"
+     ],
+     "big": {
+      "text": "RUN!"
+     }
+    }
+   ],
+   "who": "dog",
+   "post": 0.35
+  },
+  {
+   "say": "The handle is moving.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.2,
+       "z": 1.4,
+       "anim": "scared",
+       "face": "scared",
+       "ry": 140
+      }
+     ],
+     "objs": [
+      {
+       "o": "door",
+       "x": 1.3,
+       "z": -3.6
+      }
+     ],
+     "time": "spooky",
+     "vignette": 0.65,
+     "sfx": [
+      "door",
+      "heartbeat"
+     ]
+    }
+   ],
+   "post": 0.2
+  },
+  {
+   "say": "A, open it? Or B, trust my dog? Quick!",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0,
+       "anim": "scared",
+       "face": "scared",
+       "ry": 15
+      },
+      {
+       "c": "dog",
+       "x": 1.1,
+       "z": 0.2,
+       "anim": "scared",
+       "face": "scared",
+       "ry": -15
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.5,
+     "sfx": [
+      "riser"
+     ],
+     "big": {
+      "text": "A or B?",
+      "color": "#ffd23f",
+      "size": 100,
+      "y": 330
+     }
+    }
+   ]
+  }
+ ]
+}

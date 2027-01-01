@@ -1,0 +1,5661 @@
+{
+ "format": "long",
+ "narrator": {
+  "speed": 1.05
+ },
+ "title": "I Survived 7 Nights In A Town Where Animals Make The Rules",
+ "topic": "Long story: Sam must survive seven nights with seven animal rules; six items form the costume of Aunt Olive, a job somebody has to keep; he gives the job to the lonely goose; hare drives the bus to rule eight",
+ "mood": "spooky",
+ "twist": 109,
+ "music_changes": [
+  [
+   2,
+   "silly"
+  ],
+  [
+   7,
+   "spooky"
+  ],
+  [
+   23,
+   "silly"
+  ],
+  [
+   30,
+   "spooky"
+  ],
+  [
+   37,
+   "silly"
+  ],
+  [
+   46,
+   "spooky"
+  ],
+  [
+   49,
+   "chase"
+  ],
+  [
+   56,
+   "sweet"
+  ],
+  [
+   60,
+   "spooky"
+  ],
+  [
+   64,
+   "silly"
+  ],
+  [
+   68,
+   "spooky"
+  ],
+  [
+   79,
+   "silly"
+  ],
+  [
+   90,
+   "spooky"
+  ],
+  [
+   92,
+   "spooky"
+  ],
+  [
+   117,
+   "sweet"
+  ],
+  [
+   122,
+   "silly"
+  ],
+  [
+   132,
+   "spooky"
+  ]
+ ],
+ "silence": [
+  67,
+  71
+ ],
+ "publish_at": "2027-01-02T19:00:00Z",
+ "description": "Seven nights. Seven rules. Break one, and you never go home.\n\nSam thinks he is just visiting his Aunt Olive. But in this town, the animals make the rules, and rule number seven has been scratched out. With claws.\n\nWhat should Sam do next: A, pull the emergency brake, or B, read rule eight? Your comments decide part two.\n\n{CHAPTERS}\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
+ "tags": [
+  "in this town",
+  "7 nights",
+  "animals make the rules",
+  "scary story",
+  "funny story",
+  "animated story",
+  "storytime",
+  "3d animation",
+  "blocky animation",
+  "cartoon story",
+  "plot twist",
+  "rules story",
+  "talking animals",
+  "spooky story",
+  "animation"
+ ],
+ "caption": "7 nights. 7 animal rules. 1 missing aunt.",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c"
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285"
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light"
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8",
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 1.0,
+    "speed": 1.05
+   }
+  },
+  "me": {
+   "shirt": "#ffcf3f",
+   "logo": "S",
+   "hair": "short",
+   "hairColor": "#5a3320",
+   "skin": "tan",
+   "pants": "#2f6fd6",
+   "shoes": "#ffffff"
+  },
+  "dog": {
+   "kind": "dog",
+   "color": "#8a5a34",
+   "scarf": "#d62839",
+   "voice": {
+    "voice": "am_fenrir",
+    "pitch": 0.9,
+    "speed": 0.95
+   }
+  },
+  "dogn": {
+   "kind": "dog",
+   "color": "#8a5a34",
+   "voice": {
+    "voice": "am_fenrir",
+    "pitch": 0.9,
+    "speed": 0.95
+   }
+  },
+  "d2": {
+   "kind": "dog"
+  },
+  "d3": {
+   "kind": "dog",
+   "color": "#5c6070"
+  },
+  "d4": {
+   "kind": "dog",
+   "color": "#f0e6d6",
+   "color2": "#c9b79c"
+  },
+  "cat": {
+   "kind": "cat",
+   "color": "#3a3f4c",
+   "color2": "#c9ced8",
+   "voice": {
+    "voice": "am_onyx",
+    "pitch": 0.95,
+    "speed": 0.95
+   }
+  },
+  "goose": {
+   "kind": "goose",
+   "hat": "top"
+  },
+  "goosen": {
+   "kind": "goose"
+  },
+  "gaunt": {
+   "kind": "goose",
+   "hat": "top",
+   "glasses": 1,
+   "scarf": "#d62839"
+  },
+  "p1": {
+   "kind": "pigeon"
+  },
+  "p2": {
+   "kind": "pigeon",
+   "color": "#a7afc2"
+  },
+  "hare": {
+   "kind": "hare",
+   "voice": {
+    "voice": "am_puck",
+    "pitch": 1.08,
+    "speed": 1.05
+   }
+  },
+  "owl": {
+   "kind": "owl",
+   "voice": {
+    "voice": "am_onyx",
+    "pitch": 0.85,
+    "speed": 0.85
+   }
+  },
+  "cow": {
+   "kind": "cow"
+  },
+  "aunt": {
+   "shirt": "#5b3f8c",
+   "pants": "#3a2f5c",
+   "dress": "#5b3f8c",
+   "hair": "long",
+   "hairColor": "#dfe3ea",
+   "skin": "light",
+   "lash": 1,
+   "hat": "top",
+   "glasses": 1,
+   "tie": "#d62839"
+  },
+  "aunt0": {
+   "shirt": "#5b3f8c",
+   "pants": "#3a2f5c",
+   "dress": "#5b3f8c",
+   "hair": "long",
+   "hairColor": "#dfe3ea",
+   "skin": "light",
+   "lash": 1
+  },
+  "olive": {
+   "shirt": "#ff8fb6",
+   "pants": "#ff8fb6",
+   "dress": "#ff8fb6",
+   "hair": "long",
+   "hairColor": "#dfe3ea",
+   "skin": "light",
+   "lash": 1,
+   "voice": {
+    "voice": "bf_emma",
+    "pitch": 1.0,
+    "speed": 1.0
+   }
+  },
+  "a1": {
+   "shirt": "#5b3f8c",
+   "pants": "#3a2f5c",
+   "dress": "#5b3f8c",
+   "hair": "long",
+   "hairColor": "#7a3b22",
+   "skin": "tan",
+   "lash": 1,
+   "hat": "top",
+   "glasses": 1,
+   "tie": "#d62839"
+  },
+  "a2": {
+   "shirt": "#5b3f8c",
+   "pants": "#3a2f5c",
+   "dress": "#5b3f8c",
+   "hair": "long",
+   "hairColor": "#2a1c18",
+   "skin": "dark",
+   "lash": 1,
+   "hat": "top",
+   "glasses": 1,
+   "tie": "#d62839"
+  },
+  "a3": {
+   "shirt": "#5b3f8c",
+   "pants": "#3a2f5c",
+   "dress": "#5b3f8c",
+   "hair": "bun",
+   "hairColor": "#e8a33d",
+   "skin": "light",
+   "lash": 1,
+   "hat": "top",
+   "glasses": 1,
+   "tie": "#d62839"
+  }
+ },
+ "lines": [
+  {
+   "say": "In this town, the animals make the rules. And I just broke rule number seven!",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "wide",
+      "move": "zoom"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.6,
+       "anim": "handsup",
+       "face": "scared",
+       "ry": 0
+      },
+      {
+       "c": "dog",
+       "x": -3.4,
+       "z": 0,
+       "anim": "sit",
+       "face": "angry",
+       "ry": 35
+      },
+      {
+       "c": "cat",
+       "x": -1.9,
+       "z": -1,
+       "anim": "sit",
+       "face": "angry",
+       "ry": 20
+      },
+      {
+       "c": "goose",
+       "x": 1.9,
+       "z": -1,
+       "anim": "idle",
+       "face": "angry",
+       "ry": -20
+      },
+      {
+       "c": "hare",
+       "x": 3.4,
+       "z": 0,
+       "anim": "sit",
+       "face": "angry",
+       "ry": -35
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.45,
+     "sfx": [
+      "boom",
+      "riser"
+     ],
+     "shake": 0.6,
+     "big": {
+      "text": "RULE 7",
+      "size": 130
+     }
+    }
+   ]
+  },
+  {
+   "say": "Seven nights. Seven rules. Break one, and you never go home.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "scared",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.45,
+     "sfx": [
+      "heartbeat",
+      [
+       "heartbeat",
+       1.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I had no idea. I thought I was just visiting my aunt.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "suitcase",
+       "x": -1.5,
+       "z": 0.2
+      }
+     ],
+     "time": "day",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ],
+   "post": 0.3
+  },
+  {
+   "say": "It started with a text from Mom.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "phone",
+       "face": "neutral",
+       "ry": 0,
+       "hold": {
+        "o": "phone",
+        "scale": 0.4,
+        "x": 0.5,
+        "y": 2.3,
+        "z": 0.95
+       }
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Pack a bag. You're staying with Aunt Olive for a week.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0.6,
+       "z": 0,
+       "anim": "hold",
+       "face": "shock",
+       "ry": -15,
+       "hold": {
+        "o": "phone",
+        "scale": 0.6,
+        "y": 1.25,
+        "z": 1.12
+       }
+      }
+     ],
+     "objs": [
+      {
+       "o": "bed",
+       "x": -2.6,
+       "z": -1.2
+      },
+      {
+       "o": "suitcase",
+       "x": 2.6,
+       "z": 0.2
+      }
+     ],
+     "time": "inside"
+    }
+   ]
+  },
+  {
+   "say": "Weird. I'd never heard of an Aunt Olive.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "shrug",
+       "face": "neutral",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The bus dropped me off at sunset. Then it drove away. Really fast.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "wide",
+      "move": "push",
+      "d": 11
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 2.6,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 150
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": [
+        -1,
+        16
+       ],
+       "z": -1.2,
+       "ease": "in",
+       "nocol": 1,
+       "bg": 1
+      }
+     ],
+     "time": "sunset",
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The street was empty. No people. Not one.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "far",
+      "move": "pull",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "neutral",
+        "scared"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "vignette": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Only animals. And all of them were watching me.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "left"
+     },
+     "actors": [
+      {
+       "c": "d2",
+       "x": -3,
+       "z": 0,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": 20
+      },
+      {
+       "c": "cat",
+       "x": -1,
+       "z": -0.6,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": 10
+      },
+      {
+       "c": "goosen",
+       "x": 1,
+       "z": -0.4,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": -10
+      },
+      {
+       "c": "hare",
+       "x": 3,
+       "z": 0,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "vignette": 0.4,
+     "sfx": [
+      [
+       "riser",
+       0.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Aunt Olive's house was blue. The front door was wide open.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "far",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": [
+        4.2,
+        1.4
+       ],
+       "anim": "walk",
+       "face": "neutral",
+       "ry": 180
+      }
+     ],
+     "objs": [],
+     "time": "sunset"
+    }
+   ]
+  },
+  {
+   "say": "Hello? Nobody answered. But the soup on the table was still hot.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.8,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 40
+      }
+     ],
+     "objs": [
+      {
+       "o": "table",
+       "x": 1.4,
+       "z": -0.4
+      },
+      {
+       "o": "bowl",
+       "x": 1.4,
+       "z": -0.2,
+       "y": 1.46
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "door"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "On the wall hung a painting. A woman with a scarf, glasses, and a top hat.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "y": 1.5,
+      "d": 6.5,
+      "nofit": 1
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "frame",
+       "x": 0,
+       "z": -4.6,
+       "y": 4.1,
+       "who": "aunt",
+       "face": "neutral",
+       "scale": 1.15
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And under it was a note. Seven nights, seven rules.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "neutral",
+       "ry": 0,
+       "hold": {
+        "o": "paper",
+        "text": "7 RULES",
+        "scale": 0.52,
+        "y": 1.8,
+        "z": 1.15
+       }
+      }
+     ],
+     "objs": [],
+     "time": "night"
+    }
+   ]
+  },
+  {
+   "say": "Rule one. Say good evening to every dog.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "dog",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "big": {
+      "text": "1. GREET THE DOGS",
+      "size": 90,
+      "color": "#ffd23f",
+      "y": 120
+     },
+     "sfx": [
+      "tick"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Rule two. Never sit in the cat's chair.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "cat",
+       "x": 0,
+       "z": -0.5,
+       "anim": "sit",
+       "face": "smug",
+       "ry": 0,
+       "y": 1.18
+      }
+     ],
+     "objs": [
+      {
+       "o": "chair",
+       "x": 0,
+       "z": -0.6,
+       "color": "#3f8f5a",
+       "scale": 1.25
+      }
+     ],
+     "time": "night",
+     "big": {
+      "text": "2. THE CAT'S CHAIR",
+      "size": 90,
+      "color": "#ffd23f",
+      "y": 120
+     },
+     "sfx": [
+      "tick"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Rule three. Pay the goose with a compliment.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "goose",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "angry",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "big": {
+      "text": "3. PAY THE GOOSE",
+      "size": 90,
+      "color": "#ffd23f",
+      "y": 120
+     },
+     "sfx": [
+      "tick"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Rule four. When the pigeons freeze, you freeze.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "p1",
+       "x": -1.3,
+       "z": 0,
+       "anim": "freeze",
+       "face": "neutral",
+       "ry": 0
+      },
+      {
+       "c": "p2",
+       "x": 0,
+       "z": 0.3,
+       "anim": "freeze",
+       "face": "neutral",
+       "ry": 0
+      },
+      {
+       "c": "p1",
+       "x": 1.3,
+       "z": 0,
+       "anim": "freeze",
+       "face": "neutral",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "big": {
+      "text": "4. FREEZE",
+      "size": 90,
+      "color": "#ffd23f",
+      "y": 120
+     },
+     "sfx": [
+      "tick"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Rule five. Never open the door for the hare.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "hare",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "big": {
+      "text": "5. NOT THE HARE",
+      "size": 90,
+      "color": "#ffd23f",
+      "y": 120
+     },
+     "sfx": [
+      "tick"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Rule six. Do not answer the owl.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "owl",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "big": {
+      "text": "6. NO ANSWERS",
+      "size": 90,
+      "color": "#ffd23f",
+      "y": 120
+     },
+     "sfx": [
+      "tick"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And rule seven was scratched out. With claws.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "shock",
+       "ry": 0,
+       "hold": {
+        "o": "paper",
+        "text": "7. //////",
+        "ink": "#b3202a",
+        "scale": 0.52,
+        "y": 1.62,
+        "z": 1.15
+       }
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.5,
+     "big": {
+      "text": "7. ???",
+      "size": 110,
+      "y": 120
+     },
+     "sfx": [
+      "boom"
+     ]
+    }
+   ],
+   "post": 0.3
+  },
+  {
+   "say": "I laughed. Cute joke. Then something scratched at the door.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "laugh",
+       "face": [
+        "laugh",
+        "shock"
+       ],
+       "ry": 0,
+       "faceat": 0.6
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.3,
+     "sfx": [
+      [
+       "door",
+       1.9
+      ],
+      [
+       "door",
+       2.4
+      ]
+     ]
+    }
+   ],
+   "post": 0.2
+  },
+  {
+   "say": "Night one.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "far",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 2.2,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 180
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.55,
+     "sfx": [
+      "boom"
+     ],
+     "big": {
+      "text": "NIGHT 1",
+      "color": "#ffd23f",
+      "size": 210,
+      "y": 300
+     }
+    }
+   ],
+   "pre": 0.35,
+   "post": 0.55
+  },
+  {
+   "say": "On the porch sat a huge dog. He was wearing a red scarf.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "dog",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": 0,
+       "scale": 1.35
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "thud"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I almost said, shoo! Then I remembered the note.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.3,
+       "z": 0,
+       "anim": "point",
+       "face": "angry",
+       "ry": 60,
+       "anim_": 0
+      },
+      {
+       "c": "dog",
+       "x": 1.5,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": -50,
+       "scale": 1.35
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35
+    }
+   ]
+  },
+  {
+   "say": "Good evening, sir?",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "wave",
+       "face": "scared",
+       "ry": 20
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35
+    }
+   ],
+   "post": 0.25
+  },
+  {
+   "say": "His tail went crazy! And then twenty more dogs stepped out of the dark.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "wide",
+      "move": "pull"
+     },
+     "actors": [
+      {
+       "c": "dog",
+       "x": 0,
+       "z": 0.8,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 0,
+       "scale": 1.35
+      },
+      {
+       "c": "d2",
+       "x": -3.2,
+       "z": -0.6,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 20
+      },
+      {
+       "c": "d3",
+       "x": -1.7,
+       "z": -1.9,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 10
+      },
+      {
+       "c": "d4",
+       "x": 1.7,
+       "z": -1.9,
+       "anim": "idle",
+       "face": "happy",
+       "ry": -10
+      },
+      {
+       "c": "d2",
+       "x": 3.2,
+       "z": -0.6,
+       "anim": "idle",
+       "face": "happy",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "bark",
+      [
+       "bark",
+       0.8
+      ],
+      [
+       "bark",
+       1.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Good evening. Good evening. Good evening. And good evening to you too.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "wide",
+      "move": "left"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -2.6,
+       "z": 0.4,
+       "anim": "wave",
+       "face": "sleepy",
+       "ry": 60
+      },
+      {
+       "c": "d2",
+       "x": -0.2,
+       "z": 0,
+       "anim": "sit",
+       "face": "happy",
+       "ry": -50
+      },
+      {
+       "c": "d3",
+       "x": 1.6,
+       "z": -0.4,
+       "anim": "sit",
+       "face": "happy",
+       "ry": -50
+      },
+      {
+       "c": "d4",
+       "x": 3.4,
+       "z": 0,
+       "anim": "sit",
+       "face": "happy",
+       "ry": -50
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35
+    }
+   ]
+  },
+  {
+   "say": "It took two hours. One puppy came back three times. He just liked it.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.1,
+       "z": 0,
+       "anim": "idle",
+       "face": "sleepy",
+       "ry": 45
+      },
+      {
+       "c": "d4",
+       "x": 1.1,
+       "z": 0.3,
+       "anim": "jump",
+       "face": "laugh",
+       "ry": -40,
+       "scale": 0.6
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "boing",
+      [
+       "boing",
+       0.8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then the big dog did something strange. He put his scarf at my feet. And he bowed.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.5,
+       "z": 0,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 50
+      },
+      {
+       "c": "dogn",
+       "x": 1.7,
+       "z": 0.2,
+       "anim": "lie",
+       "face": "neutral",
+       "ry": -60,
+       "scale": 1.35
+      }
+     ],
+     "objs": [
+      {
+       "o": "scarf",
+       "x": 0.1,
+       "z": 0.9
+      }
+     ],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      [
+       "ding",
+       1.6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "It smelled like lavender. Like somebody's aunt.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "neutral",
+       "ry": 0,
+       "hold": {
+        "o": "scarf",
+        "scale": 0.7,
+        "y": 1.35,
+        "z": 1.12
+       }
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35
+    }
+   ]
+  },
+  {
+   "say": "I held it up to the painting. It was the same scarf. Exactly the same scarf.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "wide",
+      "move": "push",
+      "y": 0.6
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.8,
+       "z": -0.6,
+       "anim": "hold",
+       "face": "shock",
+       "ry": 130,
+       "hold": {
+        "o": "scarf",
+        "scale": 0.7,
+        "y": 1.35,
+        "z": 1.12
+       }
+      }
+     ],
+     "objs": [
+      {
+       "o": "frame",
+       "x": 0.8,
+       "z": -4.6,
+       "y": 4.1,
+       "who": "aunt",
+       "face": "neutral",
+       "scale": 1.15
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "boom"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "So where was Aunt Olive?",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.45
+    }
+   ],
+   "post": 0.4
+  },
+  {
+   "say": "Night two.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "far",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 2.2,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 180
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.55,
+     "sfx": [
+      "boom"
+     ],
+     "big": {
+      "text": "NIGHT 2",
+      "color": "#ffd23f",
+      "size": 210,
+      "y": 300
+     }
+    }
+   ],
+   "pre": 0.35,
+   "post": 0.55
+  },
+  {
+   "say": "I couldn't sleep. So I called Mom. The line was terrible.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "phone",
+       "face": "sad",
+       "ry": 0,
+       "hold": {
+        "o": "phone",
+        "scale": 0.4,
+        "x": 0.5,
+        "y": 2.3,
+        "z": 0.95
+       }
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      "click"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Mom? When did you last see Aunt Olive?",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "phone",
+       "face": "scared",
+       "ry": 0,
+       "hold": {
+        "o": "phone",
+        "scale": 0.4,
+        "x": 0.5,
+        "y": 2.3,
+        "z": 0.95
+       }
+      }
+     ],
+     "objs": [],
+     "time": "night"
+    }
+   ]
+  },
+  {
+   "say": "Sweetie? I can't hear you. Which aunt?",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": 0,
+       "z": 0,
+       "anim": "phone",
+       "face": "shock",
+       "ry": 0,
+       "hold": {
+        "o": "phone",
+        "scale": 0.4,
+        "x": 0.5,
+        "y": 2.3,
+        "z": 0.95
+       }
+      }
+     ],
+     "objs": [],
+     "time": "inside"
+    }
+   ],
+   "who": "mom"
+  },
+  {
+   "say": "And the line went dead.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "pull",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "shock",
+       "ry": 0,
+       "hold": {
+        "o": "phone",
+        "scale": 0.6,
+        "y": 1.25,
+        "z": 1.12
+       }
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      "click",
+      "thud"
+     ]
+    }
+   ],
+   "post": 0.35
+  },
+  {
+   "say": "I was so tired. And by the fire stood one chair. Soft. Green. Perfect.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "chair",
+       "x": 0,
+       "z": -0.4,
+       "color": "#3f8f5a",
+       "scale": 1.25
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "My knees were already bending. Then I saw the cat.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.4,
+       "z": 0.3,
+       "anim": "idle",
+       "face": "sleepy",
+       "ry": 40
+      },
+      {
+       "c": "cat",
+       "x": 1.9,
+       "z": 0.7,
+       "anim": "sit",
+       "face": "angry",
+       "ry": -50
+      }
+     ],
+     "objs": [
+      {
+       "o": "chair",
+       "x": 0.1,
+       "z": -1.4,
+       "color": "#3f8f5a",
+       "scale": 1.25
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      [
+       "freeze",
+       1.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "He looked at me like I owed him money.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "cat",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "smug",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      "boom"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Rule two! I jumped up so fast, I hit my head on the lamp.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "jump",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "shake": 0.5,
+     "sfx": [
+      "boing",
+      [
+       "thud",
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Your chair, your majesty.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.6,
+       "z": 0.3,
+       "anim": "point",
+       "face": "scared",
+       "ry": 70
+      },
+      {
+       "c": "cat",
+       "x": 1.9,
+       "z": 0.8,
+       "anim": "sit",
+       "face": "smug",
+       "ry": -50
+      }
+     ],
+     "objs": [
+      {
+       "o": "chair",
+       "x": 0.5,
+       "z": -1.6,
+       "color": "#3f8f5a",
+       "scale": 1.25
+      }
+     ],
+     "time": "night"
+    }
+   ]
+  },
+  {
+   "say": "The cat climbed up. He turned around three times. And he sat down.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "cat",
+       "x": 0,
+       "z": -0.3,
+       "anim": "sit",
+       "face": "smug",
+       "ry": [
+        -720,
+        0
+       ],
+       "y": 1.18,
+       "dur": 2.2
+      }
+     ],
+     "objs": [
+      {
+       "o": "chair",
+       "x": 0,
+       "z": -0.4,
+       "color": "#3f8f5a",
+       "scale": 1.25
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "pop",
+      [
+       "pop",
+       0.7
+      ],
+      [
+       "pop",
+       1.4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then he coughed. And coughed. And out came... a pair of glasses.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "cat",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "shock",
+       "ry": 0,
+       "shakehead": 1
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      "sneeze",
+      [
+       "sneeze",
+       0.8
+      ]
+     ]
+    },
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "y": -0.9
+     },
+     "actors": [
+      {
+       "c": "cat",
+       "x": -0.9,
+       "z": 0,
+       "anim": "sit",
+       "face": "smug",
+       "ry": 30
+      }
+     ],
+     "objs": [
+      {
+       "o": "specs",
+       "x": 1.2,
+       "z": 0.5,
+       "y": 0.42,
+       "scale": 1.1
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Glasses! Who eats glasses?",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "handsup",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      "wah"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "They were from the painting too. That made two.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "wide",
+      "move": "push",
+      "y": 0.6
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.8,
+       "z": -0.6,
+       "anim": "hold",
+       "face": "neutral",
+       "ry": 130,
+       "hold": {
+        "o": "specs",
+        "scale": 0.7,
+        "y": 1.35,
+        "z": 1.12
+       }
+      }
+     ],
+     "objs": [
+      {
+       "o": "frame",
+       "x": 0.8,
+       "z": -4.6,
+       "y": 4.1,
+       "who": "aunt",
+       "face": "neutral",
+       "scale": 1.15
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And I swear, the cat whispered.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "cat",
+       "x": -1,
+       "z": 0,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": 30
+      },
+      {
+       "c": "me",
+       "x": 1.2,
+       "z": 0,
+       "anim": "idle",
+       "face": "scared",
+       "ry": -40
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Four more.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "face",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "cat",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "evil",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.55,
+     "sfx": [
+      "boom"
+     ]
+    }
+   ],
+   "who": "cat",
+   "post": 0.45
+  },
+  {
+   "say": "Night three.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "far",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 2.2,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 180
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.55,
+     "sfx": [
+      "boom"
+     ],
+     "big": {
+      "text": "NIGHT 3",
+      "color": "#ffd23f",
+      "size": 210,
+      "y": 300
+     }
+    }
+   ],
+   "pre": 0.35,
+   "post": 0.55
+  },
+  {
+   "say": "That was enough. I grabbed my suitcase. I was going home.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": [
+        -2.4,
+        1.8
+       ],
+       "z": 0,
+       "anim": "walk",
+       "face": "angry",
+       "ry": 90,
+       "hold": {
+        "o": "suitcase",
+        "scale": 0.6,
+        "y": 0.5,
+        "z": 0.2,
+        "x": -0.95
+       }
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "But the only way out of town was the bridge. And on the bridge stood the goose.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "goose",
+       "x": 0,
+       "z": -2.6,
+       "anim": "idle",
+       "face": "angry",
+       "ry": 0,
+       "scale": 1.3
+      },
+      {
+       "c": "me",
+       "x": -1.4,
+       "z": 1.8,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 160
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "siren"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "She was wearing a top hat. And she looked furious.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "goose",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "angry",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "boom"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Right. Pay the goose with a compliment. Um... nice hat?",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.4,
+       "z": 0,
+       "anim": "shrug",
+       "face": "scared",
+       "ry": 50
+      },
+      {
+       "c": "goose",
+       "x": 1.4,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "angry",
+       "ry": -50
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35
+    }
+   ]
+  },
+  {
+   "say": "She hissed. Too easy.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "goose",
+       "x": 0,
+       "z": 0,
+       "anim": "angry",
+       "face": "angry",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "shake": 0.3,
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "You're... very tall? She came closer.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.5,
+       "z": 0,
+       "anim": "handsup",
+       "face": "scared",
+       "ry": 50
+      },
+      {
+       "c": "goose",
+       "x": [
+        2.6,
+        0.9
+       ],
+       "z": 0.1,
+       "anim": "walk",
+       "face": "angry",
+       "ry": -90
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "heartbeat"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "So I panicked. And I told the truth.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35
+    }
+   ]
+  },
+  {
+   "say": "I think you're lonely out here. And you guard this bridge better than anyone.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.4,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 50
+      },
+      {
+       "c": "goose",
+       "x": 1.3,
+       "z": 0.2,
+       "anim": "idle",
+       "face": [
+        "angry",
+        "sad"
+       ],
+       "ry": -50
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      [
+       "sparkle",
+       1.6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The goose went quiet. One tiny tear rolled down her beak.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "goose",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "cry",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35
+    }
+   ],
+   "post": 0.3
+  },
+  {
+   "say": "She took off the hat. And she gave it to me.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.3,
+       "z": 0,
+       "anim": "hold",
+       "face": "love",
+       "ry": 35,
+       "hold": {
+        "o": "tophat",
+        "scale": 0.7,
+        "y": 1.3,
+        "z": 1.12
+       }
+      },
+      {
+       "c": "goosen",
+       "x": 1.4,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "happy",
+       "ry": -45
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "So I can go? She shook her head. The bridge was closed.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.4,
+       "z": 0,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 45
+      },
+      {
+       "c": "goosen",
+       "x": 1.3,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "sad",
+       "ry": -40,
+       "shakehead": 1
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "wah"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "It was never a toll. She was never going to let me leave.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "wide",
+      "move": "pull",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.2,
+       "anim": "idle",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "boom"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I ran back to the house. And the painting had changed.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "wide",
+      "move": "push",
+      "y": 0.6
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.9,
+       "z": -0.4,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 130
+      }
+     ],
+     "objs": [
+      {
+       "o": "frame",
+       "x": 0.8,
+       "z": -4.6,
+       "y": 4.1,
+       "who": "aunt0",
+       "face": "neutral",
+       "scale": 1.15
+      }
+     ],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      "door"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "No scarf. No glasses. No hat. And the woman looked... relieved.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "zoom",
+      "y": 1.5,
+      "d": 6,
+      "nofit": 1
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "frame",
+       "x": 0,
+       "z": -4.6,
+       "y": 4.1,
+       "who": "aunt0",
+       "face": "happy",
+       "scale": 1.15
+      }
+     ],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      [
+       "riser",
+       0.3
+      ]
+     ]
+    }
+   ],
+   "post": 0.45
+  },
+  {
+   "say": "Night four.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "far",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 2.2,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 180
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.55,
+     "sfx": [
+      "boom"
+     ],
+     "big": {
+      "text": "NIGHT 4",
+      "color": "#ffd23f",
+      "size": 210,
+      "y": 300
+     }
+    }
+   ],
+   "pre": 0.35,
+   "post": 0.55
+  },
+  {
+   "say": "At midnight, the pigeons came. Hundreds of them.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "wide",
+      "move": "right"
+     },
+     "actors": [
+      {
+       "c": "p1",
+       "x": -3.4,
+       "z": 0.6,
+       "anim": "walk",
+       "face": "neutral",
+       "ry": 90
+      },
+      {
+       "c": "p2",
+       "x": -1.8,
+       "z": -0.6,
+       "anim": "walk",
+       "face": "neutral",
+       "ry": -90
+      },
+      {
+       "c": "p1",
+       "x": 0,
+       "z": 0.4,
+       "anim": "walk",
+       "face": "neutral",
+       "ry": 90
+      },
+      {
+       "c": "p2",
+       "x": 1.8,
+       "z": -0.8,
+       "anim": "walk",
+       "face": "neutral",
+       "ry": -90
+      },
+      {
+       "c": "p1",
+       "x": 3.4,
+       "z": 0.5,
+       "anim": "walk",
+       "face": "neutral",
+       "ry": 90
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "They walked around like tiny businessmen. Very busy. Very serious.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "p1",
+       "x": [
+        -1.8,
+        0.2
+       ],
+       "z": 0,
+       "anim": "walk",
+       "face": "angry",
+       "ry": 90
+      },
+      {
+       "c": "p2",
+       "x": [
+        2,
+        0.2
+       ],
+       "z": 0.9,
+       "anim": "walk",
+       "face": "angry",
+       "ry": -90
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "tick",
+      [
+       "tick",
+       0.4
+      ],
+      [
+       "tick",
+       0.8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And then, all of them stopped. In the same second.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "wide",
+      "move": "none"
+     },
+     "actors": [
+      {
+       "c": "p1",
+       "x": -3,
+       "z": 0.4,
+       "anim": "freeze",
+       "face": "neutral",
+       "ry": 90
+      },
+      {
+       "c": "p2",
+       "x": -1.3,
+       "z": -0.6,
+       "anim": "freeze",
+       "face": "neutral",
+       "ry": 90
+      },
+      {
+       "c": "p1",
+       "x": 0.4,
+       "z": 0.3,
+       "anim": "freeze",
+       "face": "neutral",
+       "ry": 90
+      },
+      {
+       "c": "p2",
+       "x": 2.2,
+       "z": -0.5,
+       "anim": "freeze",
+       "face": "neutral",
+       "ry": 90
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "freeze"
+     ]
+    }
+   ],
+   "post": 0.3
+  },
+  {
+   "say": "When the pigeons freeze, you freeze.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "none",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "freeze",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "tick"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then I heard it. Something heavy. Right behind me.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "freeze",
+       "face": "scared",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.45,
+     "sfx": [
+      "thud",
+      [
+       "thud",
+       0.9
+      ],
+      [
+       "thud",
+       1.8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I couldn't turn around. I could only hear it breathing.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -0.6,
+       "z": 1.2,
+       "anim": "freeze",
+       "face": "scared",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [
+      {
+       "o": "eye2",
+       "x": 1.0,
+       "z": -2.2,
+       "y": 2.5,
+       "scale": 1.3
+      }
+     ],
+     "time": "spooky",
+     "vignette": 0.45,
+     "sfx": [
+      "heartbeat",
+      [
+       "heartbeat",
+       1.1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "My nose itched. My leg was shaking.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "face",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "freeze",
+       "face": "cry",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.45,
+     "sfx": [
+      "tick",
+      [
+       "tick",
+       0.5
+      ],
+      [
+       "tick",
+       1.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "It stopped next to my ear. And it sniffed.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "face",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "freeze",
+       "face": "shock",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.45,
+     "sfx": [
+      [
+       "sneeze",
+       1.6
+      ]
+     ]
+    }
+   ],
+   "post": 0.3
+  },
+  {
+   "say": "One second. Five seconds. Ten seconds.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "none"
+     },
+     "actors": [
+      {
+       "c": "p1",
+       "x": -1.4,
+       "z": 0,
+       "anim": "freeze",
+       "face": "scared",
+       "ry": 30
+      },
+      {
+       "c": "me",
+       "x": 0.5,
+       "z": 0,
+       "anim": "freeze",
+       "face": "scared",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.45,
+     "sfx": [
+      "tick",
+      [
+       "tick",
+       0.7
+      ],
+      [
+       "tick",
+       1.4
+      ]
+     ]
+    }
+   ],
+   "post": 0.3
+  },
+  {
+   "say": "Then it left. And the pigeons walked on, like nothing happened.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "sleepy",
+       "ry": 0
+      },
+      {
+       "c": "p1",
+       "x": -2.6,
+       "z": 0.5,
+       "anim": "walk",
+       "face": "neutral",
+       "ry": 90
+      },
+      {
+       "c": "p2",
+       "x": 2.6,
+       "z": 0.2,
+       "anim": "walk",
+       "face": "neutral",
+       "ry": -90
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "One of them dropped something on my head. For once, that was good news.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "shock",
+       "ry": 0,
+       "hold": {
+        "o": "watch",
+        "scale": 0.6,
+        "y": 1.35,
+        "z": 1.12
+       }
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "thud"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "A golden watch. And it was ticking backwards.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "d": 3.2,
+      "nofit": 1
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "watch",
+       "x": 0,
+       "z": 0,
+       "y": 2.0,
+       "scale": 1.5
+      }
+     ],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "tick",
+      [
+       "tick",
+       0.5
+      ],
+      [
+       "tick",
+       1.0
+      ],
+      [
+       "tick",
+       1.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Scarf. Glasses. Hat. Watch. Slowly, I got it. Somebody was sending me a costume.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": -1.2,
+       "anim": "idle",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "table",
+       "x": 0,
+       "z": 1.1,
+       "w": 4.2
+      },
+      {
+       "o": "scarf",
+       "x": -1.5,
+       "z": 1.2,
+       "y": 1.46,
+       "scale": 0.7
+      },
+      {
+       "o": "tophat",
+       "x": -0.5,
+       "z": 1.2,
+       "y": 1.46,
+       "scale": 0.7
+      },
+      {
+       "o": "specs",
+       "x": 0.5,
+       "z": 1.3,
+       "y": 1.75,
+       "scale": 0.8
+      },
+      {
+       "o": "watch",
+       "x": 1.5,
+       "z": 1.3,
+       "y": 1.95,
+       "scale": 0.6
+      }
+     ],
+     "time": "night",
+     "vignette": 0.45,
+     "sfx": [
+      "ding",
+      [
+       "ding",
+       0.6
+      ],
+      [
+       "ding",
+       1.2
+      ],
+      [
+       "ding",
+       1.8
+      ]
+     ]
+    }
+   ],
+   "post": 0.4
+  },
+  {
+   "say": "Night five.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "far",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 2.2,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 180
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.55,
+     "sfx": [
+      "boom"
+     ],
+     "big": {
+      "text": "NIGHT 5",
+      "color": "#ffd23f",
+      "size": 210,
+      "y": 300
+     }
+    }
+   ],
+   "pre": 0.35,
+   "post": 0.55
+  },
+  {
+   "say": "Knock. Knock. Knock. I looked through the window.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": [
+        -2.4,
+        -1.1
+       ],
+       "z": 0.2,
+       "anim": "creep",
+       "face": "scared",
+       "ry": 90
+      }
+     ],
+     "objs": [
+      {
+       "o": "door",
+       "x": 1.6,
+       "z": -3.9
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "thud",
+      [
+       "thud",
+       0.5
+      ],
+      [
+       "thud",
+       1.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "It was a hare. A very wet, very sad hare.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "hare",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "cry",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "wah"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Please! It's raining! I'm so cold!",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "hare",
+       "x": 0,
+       "z": 0,
+       "anim": "scared",
+       "face": "cry",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35
+    }
+   ],
+   "who": "hare"
+  },
+  {
+   "say": "It wasn't raining. He had just dunked his head in a bowl of water.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "mid",
+      "move": "pull",
+      "y": -0.7
+     },
+     "actors": [
+      {
+       "c": "hare",
+       "x": -0.9,
+       "z": 0,
+       "anim": "sit",
+       "face": "smug",
+       "ry": 20
+      }
+     ],
+     "objs": [
+      {
+       "o": "bowl",
+       "x": 1.0,
+       "z": 0.3,
+       "scale": 1.5,
+       "fill": "#7fd4ff"
+      }
+     ],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Rule five. Never open the door for the hare.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "smug",
+       "ry": 0,
+       "shakehead": 1
+      }
+     ],
+     "objs": [],
+     "time": "night"
+    }
+   ]
+  },
+  {
+   "say": "So he knocked all night. He sang. He cried.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "hare",
+       "x": 0,
+       "z": 0,
+       "anim": "dance",
+       "face": "cry",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "thud",
+      [
+       "thud",
+       0.6
+      ],
+      [
+       "wah",
+       1.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "He even ordered a pizza to my address.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "y": -0.8
+     },
+     "actors": [
+      {
+       "c": "hare",
+       "x": -1.1,
+       "z": 0,
+       "anim": "sit",
+       "face": "smug",
+       "ry": 30
+      }
+     ],
+     "objs": [
+      {
+       "o": "pizza",
+       "x": 1.5,
+       "z": 0.2,
+       "y": 0.95,
+       "rx": 62,
+       "scale": 1.05
+      }
+     ],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I was so hungry. But I did not open that door.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "cry",
+       "face": "cry",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      "wah"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "At sunrise, it got quiet. Finally. I turned around.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "happy",
+        "shock"
+       ],
+       "ry": [
+        30,
+        -20
+       ]
+      }
+     ],
+     "objs": [],
+     "time": "inside"
+    }
+   ],
+   "post": 0.2
+  },
+  {
+   "say": "And the hare was sitting in my kitchen. He had dug a tunnel.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "hare",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "rock",
+       "x": -1.6,
+       "z": -0.2,
+       "scale": 0.7,
+       "color": "#8a5a34"
+      },
+      {
+       "o": "rock",
+       "x": 1.7,
+       "z": -0.5,
+       "scale": 0.9,
+       "color": "#8a5a34"
+      }
+     ],
+     "time": "inside",
+     "fx": "dust",
+     "fxat": [
+      0,
+      0.3,
+      0
+     ],
+     "sfx": [
+      "boom"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "You never opened the door. Well played, kid.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "hare",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "inside"
+    }
+   ],
+   "who": "hare"
+  },
+  {
+   "say": "He gave me an old, heavy key. And then he stopped smiling.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.3,
+       "z": 0,
+       "anim": "hold",
+       "face": "neutral",
+       "ry": 35,
+       "hold": {
+        "o": "key",
+        "scale": 0.8,
+        "y": 1.35,
+        "z": 1.12
+       }
+      },
+      {
+       "c": "hare",
+       "x": 1.3,
+       "z": 0.2,
+       "anim": "sit",
+       "face": [
+        "happy",
+        "scared"
+       ],
+       "ry": -40
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Whatever you do, don't put them on!",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "face",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "hare",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "scared",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.5,
+     "sfx": [
+      "boom"
+     ]
+    }
+   ],
+   "who": "hare"
+  },
+  {
+   "say": "Put what on? But he was already gone.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "pull",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "shrug",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ],
+   "post": 0.4
+  },
+  {
+   "say": "Night six.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "far",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 2.2,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 180
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.55,
+     "sfx": [
+      "boom"
+     ],
+     "big": {
+      "text": "NIGHT 6",
+      "color": "#ffd23f",
+      "size": 210,
+      "y": 300
+     }
+    }
+   ],
+   "pre": 0.35,
+   "post": 0.55
+  },
+  {
+   "say": "I woke up. An owl was standing in my bedroom. With a lantern.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.6,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "shock",
+       "ry": 20,
+       "y": 0.75
+      },
+      {
+       "c": "owl",
+       "x": 1.6,
+       "z": 0.6,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": -40,
+       "noblink": 1,
+       "scale": 1.2
+      }
+     ],
+     "objs": [
+      {
+       "o": "bed",
+       "x": -1.6,
+       "z": 0.8
+      },
+      {
+       "o": "lantern",
+       "x": 2.7,
+       "z": 0.9
+      }
+     ],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "riser"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Who?",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "owl",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "boom"
+     ]
+    }
+   ],
+   "who": "owl",
+   "post": 0.3
+  },
+  {
+   "say": "Rule six. Do not answer the owl.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35
+    }
+   ]
+  },
+  {
+   "say": "Who are you?",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "face",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "owl",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.45
+    }
+   ],
+   "who": "owl",
+   "post": 0.25
+  },
+  {
+   "say": "I pressed both hands on my mouth.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "cry",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35
+    }
+   ]
+  },
+  {
+   "say": "Who sent you here? Who is your aunt?",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "face",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "owl",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "evil",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.45,
+     "sfx": [
+      "heartbeat",
+      [
+       "heartbeat",
+       1.2
+      ]
+     ]
+    }
+   ],
+   "who": "owl",
+   "post": 0.3
+  },
+  {
+   "say": "And that's when it hit me. I didn't know.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "face",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "scared",
+        "shock"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.45,
+     "sfx": [
+      [
+       "boom",
+       1.4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Mom never had a sister. There was no photo. No birthday card. Nothing.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "pull",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35
+    }
+   ],
+   "post": 0.2
+  },
+  {
+   "say": "The owl smiled. Owls can't smile. This one did.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "owl",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "smug",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.45,
+     "sfx": [
+      "riser"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "It left the lantern. And behind the painting, I found a tiny door.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.5,
+       "z": 0.6,
+       "anim": "hold",
+       "face": "shock",
+       "ry": 130,
+       "hold": {
+        "o": "lantern",
+        "scale": 0.8,
+        "y": 1.0,
+        "z": 1.12
+       }
+      }
+     ],
+     "objs": [
+      {
+       "o": "door",
+       "x": 1.2,
+       "z": -4.3,
+       "scale": 0.75
+      }
+     ],
+     "time": "night",
+     "vignette": 0.45,
+     "sfx": [
+      "ding",
+      "door"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I had the key.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "neutral",
+       "ry": 0,
+       "hold": {
+        "o": "key",
+        "scale": 0.8,
+        "y": 1.35,
+        "z": 1.12
+       }
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.45,
+     "sfx": [
+      "click"
+     ]
+    }
+   ],
+   "post": 0.45
+  },
+  {
+   "say": "Night seven.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "far",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 2.2,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 180
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.55,
+     "sfx": [
+      "boom"
+     ],
+     "big": {
+      "text": "NIGHT 7",
+      "color": "#ffd23f",
+      "size": 210,
+      "y": 300
+     }
+    }
+   ],
+   "pre": 0.35,
+   "post": 0.55
+  },
+  {
+   "say": "Stairs. Down, and down, and down.",
+   "shots": [
+    {
+     "set": "cellar",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "creep",
+       "face": "scared",
+       "ry": 70,
+       "hold": {
+        "o": "lantern",
+        "scale": 0.8,
+        "y": 1.0,
+        "z": 1.12
+       }
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "thud",
+      [
+       "thud",
+       0.7
+      ],
+      [
+       "thud",
+       1.4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "At the bottom, there was a room full of paintings.",
+   "shots": [
+    {
+     "set": "cellar",
+     "cam": {
+      "p": "wide",
+      "move": "left",
+      "y": 0.5
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.4,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 180
+      }
+     ],
+     "objs": [
+      {
+       "o": "frame",
+       "x": -2.6,
+       "z": -4.6,
+       "y": 4,
+       "who": "a1"
+      },
+      {
+       "o": "frame",
+       "x": 0,
+       "z": -4.6,
+       "y": 4,
+       "who": "a2"
+      },
+      {
+       "o": "frame",
+       "x": 2.6,
+       "z": -4.6,
+       "y": 4,
+       "who": "a3"
+      }
+     ],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "riser"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Aunt Rose. Aunt Mabel. Aunt June. Forty different women. And all of them wore the same scarf.",
+   "shots": [
+    {
+     "set": "cellar",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "y": 1.5,
+      "d": 6,
+      "x": -2.6,
+      "nofit": 1
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "frame",
+       "x": -2.6,
+       "z": -4.6,
+       "y": 4.1,
+       "who": "a1"
+      }
+     ],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "tick"
+     ]
+    },
+    {
+     "set": "cellar",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "y": 1.5,
+      "d": 6,
+      "nofit": 1
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "frame",
+       "x": 0,
+       "z": -4.6,
+       "y": 4.1,
+       "who": "a2"
+      }
+     ],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "tick"
+     ]
+    },
+    {
+     "set": "cellar",
+     "cam": {
+      "p": "mid",
+      "move": "pull",
+      "y": 1.5,
+      "d": 7,
+      "x": 1,
+      "nofit": 1
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "frame",
+       "x": -0.6,
+       "z": -4.6,
+       "y": 4.1,
+       "who": "a3"
+      },
+      {
+       "o": "frame",
+       "x": 2.4,
+       "z": -4.6,
+       "y": 4.1,
+       "who": "aunt"
+      }
+     ],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "tick"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And one empty frame. With my name on it.",
+   "shots": [
+    {
+     "set": "cellar",
+     "cam": {
+      "p": "mid",
+      "move": "zoom",
+      "y": 1.5,
+      "d": 6,
+      "nofit": 1
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "frame",
+       "x": 0,
+       "z": -4.6,
+       "y": 4.1,
+       "text": "SAM",
+       "bg": "#2a2438"
+      }
+     ],
+     "time": "spooky",
+     "vignette": 0.45,
+     "sfx": [
+      "boom"
+     ]
+    }
+   ],
+   "post": 0.45
+  },
+  {
+   "say": "There was never one Aunt Olive. Aunt Olive is a job.",
+   "shots": [
+    {
+     "set": "cellar",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.45,
+     "sfx": [
+      "riser"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Somebody has to stay here. And feed them. Forever.",
+   "shots": [
+    {
+     "set": "cellar",
+     "cam": {
+      "p": "mid",
+      "move": "pull",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.45,
+     "sfx": [
+      "heartbeat",
+      [
+       "heartbeat",
+       1.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The door slammed shut. They were all standing behind me.",
+   "shots": [
+    {
+     "set": "cellar",
+     "cam": {
+      "p": "wide",
+      "move": "zoom"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.8,
+       "anim": "scared",
+       "face": "scared",
+       "ry": 0
+      },
+      {
+       "c": "dogn",
+       "x": -3.3,
+       "z": 0,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": 30
+      },
+      {
+       "c": "cat",
+       "x": -1.8,
+       "z": -1,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": 20
+      },
+      {
+       "c": "goosen",
+       "x": 1.8,
+       "z": -1,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": -20
+      },
+      {
+       "c": "hare",
+       "x": 3.3,
+       "z": 0,
+       "anim": "sit",
+       "face": "sad",
+       "ry": -30
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.45,
+     "shake": 0.6,
+     "sfx": [
+      "boom",
+      "door"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Good evening, Auntie.",
+   "shots": [
+    {
+     "set": "cellar",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "dogn",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.45,
+     "sfx": [
+      "heartbeat"
+     ]
+    }
+   ],
+   "who": "dogn",
+   "post": 0.4
+  },
+  {
+   "say": "The dog brought the scarf. The cat brought the glasses. And my arms started moving on their own.",
+   "shots": [
+    {
+     "set": "cellar",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "dogn",
+       "x": -1.9,
+       "z": 0,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": 40
+      },
+      {
+       "c": "cat",
+       "x": 1.9,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": -40
+      },
+      {
+       "c": "me",
+       "x": 0,
+       "z": -0.8,
+       "anim": "hold",
+       "face": "scared",
+       "ry": 0,
+       "hold": {
+        "o": "scarf",
+        "scale": 0.7,
+        "y": 1.3,
+        "z": 1.12
+       }
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.45,
+     "sfx": [
+      [
+       "riser",
+       1.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Think, Sam! Think! I held the note up to the lantern. And there it was. Rule seven.",
+   "shots": [
+    {
+     "set": "cellar",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "shock",
+       "ry": 0,
+       "hold": {
+        "o": "paper",
+        "text": "RULE 7",
+        "ink": "#b3202a",
+        "scale": 0.52,
+        "y": 1.62,
+        "z": 1.15
+       }
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.45,
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Whoever wears all six things, must stay.",
+   "shots": [
+    {
+     "set": "cellar",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "neutral",
+       "ry": 0,
+       "hold": {
+        "o": "paper",
+        "text": "RULE 7",
+        "ink": "#b3202a",
+        "scale": 0.52,
+        "y": 1.62,
+        "z": 1.15
+       }
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.45,
+     "big": {
+      "text": "WHOEVER WEARS THEM, STAYS",
+      "size": 80,
+      "y": 120
+     }
+    }
+   ],
+   "post": 0.2
+  },
+  {
+   "say": "Whoever. It didn't say a kid. It didn't even say... a person.",
+   "shots": [
+    {
+     "set": "cellar",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "neutral",
+        "smug"
+       ],
+       "ry": 0,
+       "faceat": 0.6
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.45,
+     "sfx": [
+      [
+       "sparkle",
+       2.4
+      ]
+     ]
+    }
+   ],
+   "post": 0.25
+  },
+  {
+   "say": "I looked at the goose. The goose who never wanted anyone to leave.",
+   "shots": [
+    {
+     "set": "cellar",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.4,
+       "z": 0,
+       "anim": "idle",
+       "face": "smug",
+       "ry": 50
+      },
+      {
+       "c": "goosen",
+       "x": 1.4,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "sad",
+       "ry": -50
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35
+    }
+   ]
+  },
+  {
+   "say": "The goose who was so, so lonely.",
+   "shots": [
+    {
+     "set": "cellar",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "goosen",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "wah"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Hey, I said. That hat always looked better on you.",
+   "shots": [
+    {
+     "set": "cellar",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.3,
+       "z": 0,
+       "anim": "hold",
+       "face": "love",
+       "ry": 50,
+       "hold": {
+        "o": "tophat",
+        "scale": 0.7,
+        "y": 1.3,
+        "z": 1.12
+       }
+      },
+      {
+       "c": "goosen",
+       "x": 1.5,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "shock",
+       "ry": -50
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Scarf. Glasses. Hat. Watch. Key. Lantern. Click.",
+   "shots": [
+    {
+     "set": "cellar",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "gaunt",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "shock",
+        "happy"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "pop",
+      [
+       "pop",
+       0.5
+      ],
+      [
+       "pop",
+       1.0
+      ],
+      [
+       "pop",
+       1.5
+      ],
+      [
+       "pop",
+       2.0
+      ],
+      [
+       "click",
+       2.9
+      ]
+     ]
+    }
+   ],
+   "post": 0.3
+  },
+  {
+   "say": "The whole house shook. Everybody held their breath.",
+   "shots": [
+    {
+     "set": "cellar",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.2,
+       "anim": "scared",
+       "face": "scared",
+       "ry": 0
+      },
+      {
+       "c": "dogn",
+       "x": -2.6,
+       "z": 0,
+       "anim": "sit",
+       "face": "scared",
+       "ry": 20
+      },
+      {
+       "c": "hare",
+       "x": 2.6,
+       "z": 0,
+       "anim": "sit",
+       "face": "scared",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.45,
+     "shake": 1,
+     "shakedecay": 0,
+     "sfx": [
+      "boom",
+      "riser"
+     ]
+    }
+   ],
+   "post": 0.3
+  },
+  {
+   "say": "And the goose became... Aunt Goose!",
+   "shots": [
+    {
+     "set": "cellar",
+     "cam": {
+      "p": "mid",
+      "move": "zoom"
+     },
+     "actors": [
+      {
+       "c": "gaunt",
+       "x": 0,
+       "z": 0,
+       "anim": "cheer",
+       "face": "love",
+       "ry": 0,
+       "scale": 1.2
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "flash": 1,
+     "fx": "confetti",
+     "sfx": [
+      "cheer",
+      "boom"
+     ],
+     "big": {
+      "text": "AUNT GOOSE",
+      "color": "#ffd23f"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The dogs went wild. The cat gave her his chair. The good chair!",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "gaunt",
+       "x": 0,
+       "z": -0.4,
+       "anim": "sit",
+       "face": "love",
+       "ry": 0,
+       "y": 1.35
+      },
+      {
+       "c": "dogn",
+       "x": -2.6,
+       "z": 0.2,
+       "anim": "jump",
+       "face": "laugh",
+       "ry": 40
+      },
+      {
+       "c": "cat",
+       "x": 2.4,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "happy",
+       "ry": -40
+      }
+     ],
+     "objs": [
+      {
+       "o": "chair",
+       "x": 0,
+       "z": -0.6,
+       "color": "#3f8f5a",
+       "scale": 1.25
+      }
+     ],
+     "time": "inside",
+     "fx": "confetti",
+     "sfx": [
+      "cheer",
+      "bark"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "She wasn't lonely anymore. She had a whole town to boss around.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "gaunt",
+       "x": 0,
+       "z": 0.9,
+       "anim": "angry",
+       "face": "smug",
+       "ry": 0
+      },
+      {
+       "c": "d2",
+       "x": -2.6,
+       "z": -0.4,
+       "anim": "sit",
+       "face": "happy",
+       "ry": 30
+      },
+      {
+       "c": "d3",
+       "x": 2.6,
+       "z": -0.4,
+       "anim": "sit",
+       "face": "happy",
+       "ry": -30
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "sfx": [
+      "siren"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And that heavy thing from night four? A cow. With a cold. She just wanted a hug.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "cow",
+       "x": 1.3,
+       "z": -0.2,
+       "anim": "idle",
+       "face": "love",
+       "ry": -30,
+       "scale": 1.5
+      },
+      {
+       "c": "me",
+       "x": -1.5,
+       "z": 0.4,
+       "anim": "laugh",
+       "face": "laugh",
+       "ry": 40
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "fx": "hearts",
+     "fxat": [
+      0,
+      2,
+      0
+     ],
+     "sfx": [
+      "wah",
+      [
+       "sparkle",
+       1.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then the painting went pop. And the real Olive fell out. In pajamas.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "olive",
+       "x": 0,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "fx": "smoke",
+     "fxat": [
+      0,
+      1,
+      0
+     ],
+     "sfx": [
+      "pop",
+      "thud"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Is it still nineteen ninety-six?",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "olive",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "inside"
+    }
+   ],
+   "who": "olive"
+  },
+  {
+   "say": "Um. No. But wait until you see phones.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.1,
+       "z": 0,
+       "anim": "hold",
+       "face": "smug",
+       "ry": 30,
+       "hold": {
+        "o": "phone",
+        "scale": 0.6,
+        "y": 1.25,
+        "z": 1.12
+       }
+      },
+      {
+       "c": "olive",
+       "x": 1.2,
+       "z": 0,
+       "anim": "idle",
+       "face": "shock",
+       "ry": -40
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "We walked over the bridge together. Nobody stopped us.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0.75,
+       "z": [
+        -6.6,
+        -9.6
+       ],
+       "anim": "walk",
+       "face": "happy",
+       "ry": 180,
+       "y": 0.28
+      },
+      {
+       "c": "olive",
+       "x": -0.65,
+       "z": [
+        -4.2,
+        -7.2
+       ],
+       "anim": "walk",
+       "face": "happy",
+       "ry": 180,
+       "y": 0.28
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And when the bus came, I finally called Mom. The line was perfect.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 2.2,
+       "anim": "phone",
+       "face": "happy",
+       "ry": 0,
+       "hold": {
+        "o": "phone",
+        "scale": 0.4,
+        "x": 0.5,
+        "y": 2.3,
+        "z": 0.95
+       }
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 1.5,
+       "z": -1.6,
+       "bg": 1
+      }
+     ],
+     "time": "sunset",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Mom! Why did you send me to that crazy town?",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "phone",
+       "face": "angry",
+       "ry": 0,
+       "hold": {
+        "o": "phone",
+        "scale": 0.4,
+        "x": 0.5,
+        "y": 2.3,
+        "z": 0.95
+       }
+      }
+     ],
+     "objs": [],
+     "time": "sunset"
+    }
+   ]
+  },
+  {
+   "say": "She was quiet for a very long time.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": 0,
+       "z": 0,
+       "anim": "phone",
+       "face": "scared",
+       "ry": 0,
+       "hold": {
+        "o": "phone",
+        "scale": 0.4,
+        "x": 0.5,
+        "y": 2.3,
+        "z": 0.95
+       }
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4
+    }
+   ],
+   "post": 0.3
+  },
+  {
+   "say": "Sweetie... I never texted you. I thought you were in your room.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": 0,
+       "z": 0,
+       "anim": "phone",
+       "face": "scared",
+       "ry": 0,
+       "hold": {
+        "o": "phone",
+        "scale": 0.4,
+        "x": 0.5,
+        "y": 2.3,
+        "z": 0.95
+       }
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      "boom"
+     ]
+    }
+   ],
+   "who": "mom",
+   "post": 0.3
+  },
+  {
+   "say": "And I can hear you. Snoring. Upstairs.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "face",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": 0,
+       "z": 0,
+       "anim": "phone",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.55,
+     "sfx": [
+      "heartbeat",
+      [
+       "heartbeat",
+       1.2
+      ]
+     ]
+    }
+   ],
+   "who": "mom",
+   "post": 0.45
+  },
+  {
+   "say": "I looked up. The bus had no driver. Just a hare. With a very big smile.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.5,
+       "z": 2.4,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 40
+      },
+      {
+       "c": "hare",
+       "x": 1.5,
+       "z": 2.2,
+       "anim": "sit",
+       "face": "evil",
+       "ry": -30
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -2.2,
+       "bg": 1
+      }
+     ],
+     "time": "spooky",
+     "vignette": 0.4,
+     "sfx": [
+      "riser"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Next stop. Rule number eight!",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "hare",
+       "x": 0,
+       "z": 2,
+       "anim": "sit",
+       "face": "evil",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.5,
+     "sfx": [
+      "boom"
+     ],
+     "big": {
+      "text": "RULE 8",
+      "size": 130
+     }
+    }
+   ],
+   "who": "hare",
+   "post": 0.3
+  },
+  {
+   "say": "So what do I do? A, pull the emergency brake. Or B, read rule eight?",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 2.2,
+       "anim": "shrug",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.35,
+     "sfx": [
+      "tick",
+      [
+       "tick",
+       0.6
+      ],
+      [
+       "tick",
+       1.2
+      ]
+     ],
+     "big": {
+      "text": "A or B?",
+      "color": "#ffd23f",
+      "size": 130
+     }
+    }
+   ]
+  },
+  {
+   "say": "Tell me in the comments. Your answer decides part two.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 2.2,
+       "anim": "point",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.35,
+     "sfx": [
+      "ding"
+     ],
+     "big": {
+      "text": "PART 2?",
+      "color": "#ffd23f",
+      "size": 130
+     }
+    }
+   ],
+   "post": 1.2
+  }
+ ]
+}

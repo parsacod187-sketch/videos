@@ -1,0 +1,803 @@
+{
+ "title": "In This Town, Never Count The Chickens 🐔 #shorts",
+ "topic": "Whoever counts the chickens becomes one; counting backwards undoes it; the original twelve chickens are people from long ago",
+ "mood": "spooky",
+ "twist": 8,
+ "music_changes": [
+  [
+   6,
+   "silly"
+  ],
+  [
+   8,
+   "spooky"
+  ],
+  [
+   10,
+   "chase"
+  ],
+  [
+   12,
+   "spooky"
+  ]
+ ],
+ "silence": [
+  7
+ ],
+ "description": "In this town, you never count the chickens. I counted thirteen. Then Mom gave me a bowl of corn. Should Farmer Joe stop at twelve, or count to zero?\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
+ "tags": [
+  "shorts",
+  "inthistown",
+  "in this town",
+  "story",
+  "storytime",
+  "plot twist",
+  "animation",
+  "3d animation",
+  "blocky animation",
+  "cartoon",
+  "funny animals",
+  "fyp",
+  "chicken",
+  "scary story"
+ ],
+ "caption": "I counted the chickens. Big mistake. 🐔 A: stop at twelve or B: count to zero? #inthistown #story #storytime #plottwist #animation #3danimation #cartoon #fyp #shorts #scarystory",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c"
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285"
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light"
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8"
+  },
+  "me": {
+   "shirt": "#3a86ff",
+   "logo": "J",
+   "hat": "beanie",
+   "skin": "light",
+   "pants": "#8a5a34",
+   "shoes": "#e8453c"
+  },
+  "ch": {
+   "kind": "chicken"
+  },
+  "cb": {
+   "kind": "chicken",
+   "color": "#c98a4b"
+  },
+  "cap": {
+   "kind": "chicken",
+   "hat": "cap",
+   "hatColor": "#ff7a1a"
+  },
+  "mech": {
+   "kind": "chicken",
+   "hat": "beanie",
+   "color": "#9cc4ff"
+  },
+  "joe": {
+   "shirt": "#c4483c",
+   "pants": "#3f5fa8",
+   "hat": "cap",
+   "hatColor": "#e0c060",
+   "skin": "tan",
+   "beard": "#8a8f9c",
+   "hair": "short",
+   "belly": 1,
+   "voice": {
+    "voice": "am_fenrir",
+    "pitch": 0.95,
+    "speed": 1.0
+   }
+  },
+  "o1": {
+   "shirt": "#7a5a3c",
+   "pants": "#4a3a2c",
+   "hat": "top",
+   "skin": "light",
+   "stache": "#3a2a1a"
+  },
+  "o2": {
+   "shirt": "#6a5a7c",
+   "dress": "#6a5a7c",
+   "hair": "bun",
+   "hairColor": "#5a3a22",
+   "skin": "tan"
+  },
+  "o3": {
+   "shirt": "#556b4a",
+   "pants": "#3a3428",
+   "hat": "crown",
+   "skin": "brown",
+   "beard": "#3a2a1a"
+  }
+ },
+ "publish_at": "2027-01-02T14:00:00Z",
+ "lines": [
+  {
+   "say": "In this town, you never count the chickens! I just did. And now there's one too many!",
+   "shots": [
+    {
+     "set": "farm",
+     "cam": {
+      "p": "wide",
+      "move": "zoom"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.3,
+       "anim": "handsup",
+       "face": "shock",
+       "ry": 0
+      },
+      {
+       "c": "ch",
+       "x": -2.4,
+       "z": -0.4,
+       "anim": "idle",
+       "face": "evil",
+       "ry": 0
+      },
+      {
+       "c": "cb",
+       "x": -0.9,
+       "z": -1.2,
+       "anim": "idle",
+       "face": "evil",
+       "ry": 0
+      },
+      {
+       "c": "cap",
+       "x": 0.9,
+       "z": -1.2,
+       "anim": "idle",
+       "face": "evil",
+       "ry": 0
+      },
+      {
+       "c": "ch",
+       "x": 2.4,
+       "z": -0.4,
+       "anim": "idle",
+       "face": "evil",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "sfx": [
+      "boom",
+      "riser"
+     ],
+     "shake": 0.5,
+     "big": {
+      "text": "13?!"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Farmer Joe said twelve. Always twelve. I counted thirteen.",
+   "shots": [
+    {
+     "set": "farm",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "joe",
+       "x": -1.1,
+       "z": 0,
+       "anim": "idle",
+       "face": "scared",
+       "ry": 35
+      },
+      {
+       "c": "me",
+       "x": 1.1,
+       "z": 0,
+       "anim": "point",
+       "face": "neutral",
+       "ry": -30
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And one of them was wearing my neighbor's cap.",
+   "shots": [
+    {
+     "set": "farm",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "cap",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Funny. Nobody has seen my neighbor since Tuesday.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "neutral",
+        "scared"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "vignette": 0.35,
+     "sfx": [
+      [
+       "riser",
+       0.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I ran home. I washed my hands. And a feather fell out of my sleeve.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": [
+        -1.8,
+        1.6
+       ],
+       "z": 0,
+       "anim": "run",
+       "face": "scared",
+       "ry": 90
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      "whoosh"
+     ]
+    },
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 0,
+       "look": [
+        0,
+        0.25
+       ]
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Mom, I'm hungry, I said. She gave me a bowl of corn.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": -1,
+       "z": 0,
+       "anim": "hold",
+       "face": "happy",
+       "ry": 45,
+       "hold": {
+        "o": "bowl",
+        "scale": 0.6,
+        "y": 1.3,
+        "z": 1.1
+       }
+      },
+      {
+       "c": "me",
+       "x": 1.2,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": -45
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "It was delicious.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "eat",
+       "face": "love",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ],
+   "pre": 0.1,
+   "post": 0.4
+  },
+  {
+   "say": "You don't find the extra chicken. You become it.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "zoom"
+     },
+     "actors": [
+      {
+       "c": "mech",
+       "x": 0,
+       "z": 0.8,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "mirror",
+       "x": 0,
+       "z": -2.4
+      }
+     ],
+     "time": "spooky",
+     "flash": 1,
+     "vignette": 0.5,
+     "sfx": [
+      "boom"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then I had an idea. If counting up made chickens... count backwards!",
+   "shots": [
+    {
+     "set": "farm",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mech",
+       "x": -1,
+       "z": 0.3,
+       "anim": "fly",
+       "face": "shock",
+       "ry": 40,
+       "scale": 1.2
+      },
+      {
+       "c": "joe",
+       "x": 1.1,
+       "z": 0,
+       "anim": "idle",
+       "face": "shock",
+       "ry": -35
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Fourteen! Thirteen!",
+   "shots": [
+    {
+     "set": "farm",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "joe",
+       "x": 0,
+       "z": 0,
+       "anim": "pointup",
+       "face": "angry",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "shake": 0.3,
+     "sfx": [
+      "thud",
+      [
+       "thud",
+       0.6
+      ]
+     ]
+    }
+   ],
+   "who": "joe"
+  },
+  {
+   "say": "Pop! I had hands again! My neighbor did too!",
+   "shots": [
+    {
+     "set": "farm",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": 0
+      },
+      {
+       "c": "runner",
+       "x": 1.1,
+       "z": 0,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "fx": "confetti",
+     "flash": 1,
+     "sfx": [
+      "pop",
+      "cheer"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "But Farmer Joe didn't stop at twelve.",
+   "shots": [
+    {
+     "set": "farm",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "joe",
+       "x": 0,
+       "z": 0,
+       "anim": "pointup",
+       "face": "neutral",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "vignette": 0.4,
+     "sfx": [
+      "heartbeat"
+     ]
+    }
+   ],
+   "post": 0.1
+  },
+  {
+   "say": "Eleven. Ten. Nine.",
+   "shots": [
+    {
+     "set": "farm",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "joe",
+       "x": -1.1,
+       "z": 1.5,
+       "anim": "pointup",
+       "face": "shock",
+       "ry": 160
+      },
+      {
+       "c": "ch",
+       "x": 0.5,
+       "z": -1.2,
+       "anim": "idle",
+       "face": "evil",
+       "ry": 0
+      },
+      {
+       "c": "cb",
+       "x": 1.6,
+       "z": -0.3,
+       "anim": "idle",
+       "face": "evil",
+       "ry": 0
+      },
+      {
+       "c": "ch",
+       "x": 2.7,
+       "z": -1.2,
+       "anim": "idle",
+       "face": "evil",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.5,
+     "sfx": [
+      "heartbeat",
+      [
+       "heartbeat",
+       0.9
+      ]
+     ]
+    }
+   ],
+   "who": "joe",
+   "post": 0.2
+  },
+  {
+   "say": "And three strangers stood up. In very, very old clothes.",
+   "shots": [
+    {
+     "set": "farm",
+     "cam": {
+      "p": "wide",
+      "move": "pull"
+     },
+     "actors": [
+      {
+       "c": "o1",
+       "x": -2,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0,
+       "look": [
+        0,
+        0
+       ]
+      },
+      {
+       "c": "o3",
+       "x": 0,
+       "z": -0.6,
+       "anim": "idle",
+       "face": "evil",
+       "ry": 0,
+       "look": [
+        0,
+        0
+       ]
+      },
+      {
+       "c": "o2",
+       "x": 2,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0,
+       "look": [
+        0,
+        0
+       ]
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.6,
+     "fx": "smoke",
+     "fxat": [
+      0,
+      0.5,
+      0
+     ],
+     "sfx": [
+      "boom",
+      "riser"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Should he A, stop? Or B, count to zero?",
+   "shots": [
+    {
+     "set": "farm",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0.2,
+       "anim": "shrug",
+       "face": "scared",
+       "ry": 15
+      },
+      {
+       "c": "joe",
+       "x": 1.1,
+       "z": 0,
+       "anim": "pointup",
+       "face": "scared",
+       "ry": -15
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.45,
+     "sfx": [
+      "tick",
+      [
+       "tick",
+       0.5
+      ],
+      [
+       "tick",
+       1.0
+      ]
+     ],
+     "big": {
+      "text": "A or B?",
+      "color": "#ffd23f",
+      "size": 100,
+      "y": 330
+     }
+    }
+   ]
+  }
+ ]
+}
