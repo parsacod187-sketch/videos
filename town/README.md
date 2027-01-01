@@ -21,7 +21,7 @@ Keine Mindestlaenge von 60 s mehr: Shorts 20-75 s, Ziel 30-45 s, 13-16 Zeilen. M
 - Musik: eigene Beats mit Bass und Hook-Melodie (silly, chase, spooky, sweet). Keine fremden Songs einbauen.
 - Waehrend eines Renders town/ nicht aendern: vorher nach /tmp/b kopieren (engine/models verlinken) und dort rendern.
 - make.py rendert in Stuecken und macht nach einem Abbruch weiter. Hintergrundprozesse koennen beendet werden, deshalb im Vordergrund: `bash town/render_resume.sh town/stories/<slug>.json` (hoechstens 9 Min je Aufruf, Timeout 600000) wiederholen, bis "fertig" erscheint. OUT immer gleich lassen.
-- Vorschaubild fuer das lange Video: town/thumbs/<datum>_long.jpg (1280x720, grosses Gesicht, hoechstens 3 Woerter), nach dem Upload mit mcp__Windsor_ai_for_Social_Media__youtube_update_video_thumbnail setzen (account UC5YrjgF62T_l7r2e4ENIQjg).
+- Vorschaubild fuer das lange Video: town/thumbs/<datum>_long.jpg (1280x720, grosses Gesicht, hoechstens 3 Woerter), nach dem Upload mit mcp__Windsor_ai_for_Social_Media__youtube_update_video_thumbnail setzen (account 226145).
 - Langes Video: `{CHAPTERS}` in der Beschreibung wird durch Kapitelmarken ersetzt (Zeilen "Night one." usw.). Datei fuer GitHub unter 95 MB halten, sonst mit `-crf 23` neu packen.
 Muster: `town/tag_2027-01-02.py` (Shorts, Meme), `town/tag_2027-01-02_long.py` (lang).
 ## YouTube-Limit
