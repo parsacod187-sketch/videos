@@ -469,6 +469,16 @@
       "t": "2027-01-01T09:17:00Z",
       "level": "ok",
       "msg": "hochgeladen: media/2027-01-01_2027-01-01_town_c.mp4 -> CxjTbAR_i_4"
+    },
+    {
+      "t": "2027-01-01T09:20:00+00:00",
+      "level": "ok",
+      "msg": "Instagram: 3 Reels 2027-01-01 veroeffentlicht"
+    },
+    {
+      "t": "2027-01-01T09:20:00+00:00",
+      "level": "ok",
+      "msg": "E-Mails: 3 gesendet"
     }
   ]
 }
