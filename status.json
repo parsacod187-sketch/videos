@@ -155,6 +155,12 @@
       "pending": 0,
       "uploaded": 0,
       "failed": 0
+    },
+    {
+      "t": "2027-01-01T08:17:11Z",
+      "pending": 0,
+      "uploaded": 0,
+      "failed": 0
     }
   ],
   "events": [
