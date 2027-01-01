@@ -1,0 +1,992 @@
+{
+ "title": "In This Town, You Must Say Goodnight To Your Streetlamp 🌙 #shorts",
+ "topic": "You must say goodnight to your streetlamp; all lamps lean toward the empty house because they guard it; goodnight is the password; a tall man in a hat only comes when somebody forgets",
+ "mood": "spooky",
+ "twist": 9,
+ "music_changes": [
+  [
+   6,
+   "sweet"
+  ],
+  [
+   9,
+   "spooky"
+  ],
+  [
+   18,
+   "chase"
+  ]
+ ],
+ "silence": [
+  8
+ ],
+ "description": "In this town, you must say goodnight to your streetlamp. Last night I forgot. The lamp went dark and the empty house opened its door. Would you say goodnight back, or run?\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
+ "tags": [
+  "shorts",
+  "inthistown",
+  "in this town",
+  "story",
+  "storytime",
+  "scary story",
+  "plot twist",
+  "animation",
+  "3d animation",
+  "blocky animation",
+  "cartoon",
+  "fyp"
+ ],
+ "caption": "I forgot to say goodnight to my streetlamp. Then the empty house opened. 🌙 Would you SAY IT BACK or RUN? Comment A or B! #inthistown #story #storytime #plottwist #animation #3danimation #cartoon #fyp #shorts #scarystory",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1,
+   "voice": {
+    "voice": "af_sky",
+    "pitch": 1.0,
+    "speed": 1.05
+   }
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c",
+   "voice": {
+    "voice": "af_heart",
+    "pitch": 1.0,
+    "speed": 1.05
+   }
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285",
+   "voice": {
+    "voice": "am_michael",
+    "pitch": 1.05,
+    "speed": 1.1
+   }
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light",
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 0.92,
+    "speed": 0.98
+   }
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8"
+  },
+  "me": {
+   "shirt": "#f4a261",
+   "logo": "G",
+   "hair": "pigtails",
+   "hairColor": "#3a2415",
+   "lash": 1,
+   "skin": "dark",
+   "pants": "#264653",
+   "shoes": "#ffffff"
+  },
+  "tall": {
+   "skin": "#2a2438",
+   "shirt": "#15121f",
+   "pants": "#15121f",
+   "shoes": "#15121f",
+   "hat": "top",
+   "tie": "#15121f",
+   "voice": {
+    "voice": "am_onyx",
+    "pitch": 0.78,
+    "speed": 0.88
+   }
+  }
+ },
+ "lines": [
+  {
+   "say": "In this town, you must say goodnight to your streetlamp.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": -1.7,
+       "z": 0,
+       "anim": "wave",
+       "face": "happy",
+       "ry": 40
+      },
+      {
+       "c": "teacher",
+       "x": 1.7,
+       "z": 0,
+       "anim": "wave",
+       "face": "happy",
+       "ry": -40
+      }
+     ],
+     "objs": [
+      {
+       "o": "lamp",
+       "x": -0.2,
+       "z": -3,
+       "scale": 1.3
+      }
+     ],
+     "time": "sunset",
+     "sfx": [
+      [
+       "ding",
+       0.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "My streetlamp just went dark. And the empty house opened its door.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.3,
+       "z": 0.8,
+       "anim": "scared",
+       "face": "scared",
+       "ry": 30
+      }
+     ],
+     "objs": [
+      {
+       "o": "lamp",
+       "x": -2.6,
+       "z": -1.6,
+       "scale": 1.3
+      },
+      {
+       "o": "house",
+       "x": 0,
+       "z": -9,
+       "scale": 1.6
+      }
+     ],
+     "time": "night",
+     "vignette": 0.55,
+     "sfx": [
+      [
+       "riser",
+       0.2
+      ],
+      "boom"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Goodnight, lamp. It glows a little warmer. Every evening.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "grandma",
+       "x": -1.1,
+       "z": 0,
+       "anim": "wave",
+       "face": "love",
+       "ry": 50
+      }
+     ],
+     "objs": [
+      {
+       "o": "lamp",
+       "x": 1.4,
+       "z": -0.4,
+       "scale": 1.4
+      }
+     ],
+     "time": "sunset",
+     "fx": "sparkle",
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The runner even salutes his. The baker hums a song.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "runner",
+       "x": -1.3,
+       "z": 0,
+       "anim": "wave",
+       "face": "happy",
+       "ry": 60
+      },
+      {
+       "c": "baker",
+       "x": 1.4,
+       "z": 0,
+       "anim": "idle",
+       "face": "love",
+       "ry": -60
+      }
+     ],
+     "objs": [
+      {
+       "o": "lamp",
+       "x": 0.1,
+       "z": -2.8,
+       "scale": 1.3
+      }
+     ],
+     "time": "sunset",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I'm ten. I've never skipped it. Not once.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "wave",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "lamp",
+       "x": 1.3,
+       "z": -1.4,
+       "scale": 1.5
+      }
+     ],
+     "time": "sunset",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Funny thing. Every lamp leans toward the same house.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "left",
+      "d": 14
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.8,
+       "anim": "point",
+       "face": "neutral",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "lamp",
+       "x": -3,
+       "z": -2.2,
+       "scale": 1.3,
+       "rz": [
+        0,
+        -8
+       ]
+      },
+      {
+       "o": "lamp",
+       "x": 3,
+       "z": -2.2,
+       "scale": 1.3,
+       "rz": [
+        0,
+        8
+       ]
+      },
+      {
+       "o": "house",
+       "x": 0,
+       "z": -9,
+       "scale": 1.6
+      }
+     ],
+     "time": "sunset"
+    }
+   ]
+  },
+  {
+   "say": "The empty house at the end of the street. Nobody goes there.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "far",
+      "move": "push",
+      "d": 16
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.5,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": 0,
+       "z": -9,
+       "scale": 1.6
+      },
+      {
+       "o": "lamp",
+       "x": -2.6,
+       "z": -1.6,
+       "scale": 1.3
+      },
+      {
+       "o": "lamp",
+       "x": 2.6,
+       "z": -1.6,
+       "scale": 1.3
+      }
+     ],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      [
+       "riser",
+       0.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Last night I was tired. I went inside without a word.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": [
+        -0.8,
+        1.6
+       ],
+       "z": 0.2,
+       "anim": "walk",
+       "face": "sleepy",
+       "ry": 90
+      }
+     ],
+     "objs": [
+      {
+       "o": "lamp",
+       "x": -2.2,
+       "z": -1.2,
+       "scale": 1.4
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Behind me, my lamp sighed. Then it flickered out.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "low",
+      "move": "pull"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 1.6,
+       "z": 0.8,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 160
+      }
+     ],
+     "objs": [
+      {
+       "o": "lamp",
+       "x": -1.2,
+       "z": -0.8,
+       "scale": 1.6
+      }
+     ],
+     "time": "night",
+     "vignette": 0.6,
+     "sfx": [
+      "thud",
+      [
+       "riser",
+       0.3
+      ]
+     ]
+    }
+   ],
+   "post": 0.3
+  },
+  {
+   "say": "The lamps weren't lights. They were a fence.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "pull",
+      "d": 15
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.3,
+       "anim": "scared",
+       "face": "shock",
+       "ry": 180
+      }
+     ],
+     "objs": [
+      {
+       "o": "lamp",
+       "x": -3,
+       "z": -2.2,
+       "scale": 1.3,
+       "rz": [
+        0,
+        -8
+       ]
+      },
+      {
+       "o": "lamp",
+       "x": 3,
+       "z": -2.2,
+       "scale": 1.3,
+       "rz": [
+        0,
+        8
+       ]
+      },
+      {
+       "o": "house",
+       "x": 0,
+       "z": -9,
+       "scale": 1.6
+      }
+     ],
+     "time": "night",
+     "flash": 1,
+     "sfx": [
+      "boom"
+     ],
+     "big": {
+      "text": "A FENCE!",
+      "color": "#ff5a3c"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Goodnight is the password. It keeps them awake. And on guard.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.3,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "lamp",
+       "x": 1.6,
+       "z": -1.2,
+       "scale": 1.4
+      }
+     ],
+     "time": "night",
+     "vignette": 0.5
+    }
+   ],
+   "post": 0.5
+  },
+  {
+   "say": "The door of the empty house creaked all the way open.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "far",
+      "move": "push",
+      "d": 14
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.4,
+       "anim": "scared",
+       "face": "scared",
+       "ry": 180
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": 0,
+       "z": -9,
+       "scale": 1.6
+      },
+      {
+       "o": "door",
+       "x": 0,
+       "z": -8.2,
+       "glow": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.6,
+     "shake": 0.15,
+     "sfx": [
+      "boom",
+      [
+       "riser",
+       0.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "A tall man in a top hat stepped into the dark.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "tall",
+       "x": 0,
+       "z": -0.2,
+       "anim": "idle",
+       "face": "evil",
+       "ry": 0,
+       "scale": 1.3
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.6,
+     "sfx": [
+      "heartbeat"
+     ]
+    }
+   ],
+   "post": 0.3
+  },
+  {
+   "say": "He tipped his hat. He whispered my name.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "tall",
+       "x": 0,
+       "z": 0,
+       "anim": "wave",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.6,
+     "sfx": [
+      "pop"
+     ]
+    }
+   ],
+   "post": 0.4
+  },
+  {
+   "say": "I ran. All the way to Grandma's house.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "left"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": [
+        -2.2,
+        2.2
+       ],
+       "z": 0,
+       "anim": "run",
+       "face": "scared",
+       "ry": 90
+      }
+     ],
+     "objs": [
+      {
+       "o": "lamp",
+       "x": 0,
+       "z": -2.6,
+       "scale": 1.3
+      }
+     ],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "She was already on the porch, in her slippers.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "grandma",
+       "x": -1.2,
+       "z": 0,
+       "anim": "wave",
+       "face": "neutral",
+       "ry": 50
+      },
+      {
+       "c": "me",
+       "x": 1.3,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "scared",
+       "ry": -50
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "She looked at my dead lamp. And calmly said, goodnight.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "grandma",
+       "x": -1.2,
+       "z": 0,
+       "anim": "wave",
+       "face": "love",
+       "ry": 50
+      }
+     ],
+     "objs": [
+      {
+       "o": "lamp",
+       "x": 1.3,
+       "z": -0.4,
+       "scale": 1.4
+      }
+     ],
+     "time": "night",
+     "fx": "sparkle",
+     "sfx": [
+      "sparkle",
+      [
+       "ding",
+       0.6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The lamp lit up again. Slowly. The man stopped at the edge of the light.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "pull"
+     },
+     "actors": [
+      {
+       "c": "tall",
+       "x": -1.9,
+       "z": -1.8,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 0,
+       "scale": 1.2
+      },
+      {
+       "c": "me",
+       "x": 1.2,
+       "z": 0.4,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 0
+      },
+      {
+       "c": "grandma",
+       "x": -0.2,
+       "z": 0.4,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "lamp",
+       "x": 0.8,
+       "z": -1.6,
+       "scale": 1.4
+      }
+     ],
+     "time": "night",
+     "vignette": 0.5,
+     "fx": "sparkle",
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Grandma whispered, he's only polite when somebody forgets.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "grandma",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.5
+    }
+   ],
+   "post": 0.3
+  },
+  {
+   "say": "Then he turned to me. And said, goodnight.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "face",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "tall",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "evil",
+       "ry": 0,
+       "scale": 1.2
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.65,
+     "sfx": [
+      "heartbeat"
+     ]
+    }
+   ],
+   "post": 0.5
+  },
+  {
+   "say": "Would you say it back, or run? Comment A or B!",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.4,
+       "anim": "freeze",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "lamp",
+       "x": 1.5,
+       "z": -1.4,
+       "scale": 1.4
+      }
+     ],
+     "time": "night",
+     "vignette": 0.5,
+     "big": {
+      "text": "Like if you'd say it!",
+      "color": "#ffd23f",
+      "size": 100,
+      "y": 330
+     }
+    }
+   ]
+  }
+ ]
+}

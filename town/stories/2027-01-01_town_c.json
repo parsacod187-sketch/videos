@@ -1,0 +1,1034 @@
+{
+ "title": "In This Town, Every Compliment Turns Into A Cake 🍰 #shorts",
+ "topic": "Every compliment about you makes a cake appear on your porch; grumpy neighbor secretly whispers compliments about me to his dog every night; I compliment him out loud and he gets his first cake",
+ "mood": "silly",
+ "twist": 11,
+ "music_changes": [
+  [
+   6,
+   "chase"
+  ],
+  [
+   11,
+   "sweet"
+  ],
+  [
+   19,
+   "silly"
+  ]
+ ],
+ "silence": [
+  10
+ ],
+ "description": "In this town, every compliment turns into a cake on your porch. Someone leaves me one every morning. I finally found out who. Would you share the cakes, or hide them?\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
+ "tags": [
+  "shorts",
+  "inthistown",
+  "in this town",
+  "story",
+  "storytime",
+  "funny story",
+  "plot twist",
+  "animation",
+  "3d animation",
+  "blocky animation",
+  "cartoon",
+  "fyp"
+ ],
+ "caption": "Someone leaves a cake on my porch every morning. I found out who. 🍰 Would you SHARE the cakes or HIDE them? Comment A or B! #inthistown #story #storytime #plottwist #animation #3danimation #cartoon #fyp #shorts #funny",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1,
+   "voice": {
+    "voice": "af_sky",
+    "pitch": 1.0,
+    "speed": 1.05
+   }
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c",
+   "voice": {
+    "voice": "af_heart",
+    "pitch": 1.0,
+    "speed": 1.05
+   }
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285",
+   "voice": {
+    "voice": "am_michael",
+    "pitch": 1.05,
+    "speed": 1.1
+   }
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light",
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 0.92,
+    "speed": 0.98
+   }
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8"
+  },
+  "me": {
+   "shirt": "#e76f51",
+   "logo": "C",
+   "hair": "short",
+   "hairColor": "#1c1c1c",
+   "skin": "light",
+   "glasses": 1,
+   "pants": "#3a3f55",
+   "shoes": "#ffffff"
+  },
+  "grum": {
+   "shirt": "#6b6f7a",
+   "pants": "#4a4e59",
+   "hair": "bald",
+   "skin": "light",
+   "stache": "#8a8f9c",
+   "belly": 1,
+   "shoes": "#222222",
+   "voice": {
+    "voice": "am_onyx",
+    "pitch": 0.85,
+    "speed": 0.95
+   }
+  },
+  "dog": {
+   "kind": "dog"
+  }
+ },
+ "lines": [
+  {
+   "say": "In this town, every compliment turns into a cake.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "girl",
+       "x": -1.7,
+       "z": 0,
+       "anim": "wave",
+       "face": "happy",
+       "ry": 40
+      },
+      {
+       "c": "baker",
+       "x": 1.7,
+       "z": 0,
+       "anim": "cheer",
+       "face": "happy",
+       "ry": -40
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "sfx": [
+      [
+       "ding",
+       0.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Someone leaves a cake on my porch every single morning.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.2,
+       "z": 0.8,
+       "anim": "hold",
+       "face": "shock",
+       "ry": 30,
+       "hold": {
+        "o": "cake",
+        "scale": 0.5,
+        "y": 0.95,
+        "z": 1.1
+       }
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": 2.4,
+       "z": -3.4
+      },
+      {
+       "o": "cake",
+       "x": 1.6,
+       "z": -1.2,
+       "scale": 0.5
+      }
+     ],
+     "time": "day",
+     "sfx": [
+      "pop",
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Say something nice about someone. A cake pops onto their porch.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "teacher",
+       "x": -1.3,
+       "z": 0,
+       "anim": "point",
+       "face": "happy",
+       "ry": 60
+      },
+      {
+       "c": "girl",
+       "x": 1.3,
+       "z": 0,
+       "anim": "idle",
+       "face": "love",
+       "ry": -60
+      }
+     ],
+     "objs": [
+      {
+       "o": "cake",
+       "x": 2.6,
+       "z": -1.8,
+       "scale": 0.6
+      }
+     ],
+     "time": "day",
+     "fx": "sparkle",
+     "sfx": [
+      "sparkle",
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The girl next door? Forty cakes. She's very sparkly.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "left"
+     },
+     "actors": [
+      {
+       "c": "girl",
+       "x": 0,
+       "z": 0.2,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "cake",
+       "x": -2.4,
+       "z": -1.5,
+       "scale": 0.6
+      },
+      {
+       "o": "cake",
+       "x": -1.4,
+       "z": -2.3,
+       "scale": 0.6
+      },
+      {
+       "o": "cake",
+       "x": 1.6,
+       "z": -1.2,
+       "scale": 0.6
+      },
+      {
+       "o": "cake",
+       "x": 2.6,
+       "z": -2,
+       "scale": 0.6
+      },
+      {
+       "o": "cake",
+       "x": -3,
+       "z": -2.8,
+       "scale": 0.6
+      }
+     ],
+     "time": "day",
+     "fx": "confetti",
+     "sfx": [
+      "cheer"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The baker? Sixty. Her porch is basically a shop.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": 0,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "cake",
+       "x": -2.4,
+       "z": -1.5,
+       "scale": 0.7
+      },
+      {
+       "o": "cake",
+       "x": -1.2,
+       "z": -2.3,
+       "scale": 0.7
+      },
+      {
+       "o": "cake",
+       "x": 1.6,
+       "z": -1.2,
+       "scale": 0.7
+      },
+      {
+       "o": "cake",
+       "x": 2.6,
+       "z": -2,
+       "scale": 0.7
+      },
+      {
+       "o": "shop",
+       "x": 0,
+       "z": -4.6,
+       "text": "CAKES"
+      }
+     ],
+     "time": "day",
+     "sfx": [
+      "pop",
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "But Mr. Grumble next door? Zero. Ever.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "grum",
+       "x": 0,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "angry",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": 2.8,
+       "z": -3.6
+      }
+     ],
+     "time": "day",
+     "sfx": [
+      [
+       "wah",
+       0.4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "He scowls at the mailbox. He scowls at his own dog.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "grum",
+       "x": -1,
+       "z": 0,
+       "anim": "point",
+       "face": "angry",
+       "ry": 60
+      },
+      {
+       "c": "dog",
+       "x": 1.3,
+       "z": 0.3,
+       "anim": "sit",
+       "face": "sad",
+       "ry": -60
+      }
+     ],
+     "objs": [
+      {
+       "o": "mailbox",
+       "x": 2.6,
+       "z": -0.6
+      }
+     ],
+     "time": "day",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Every night he mumbles something to that dog, through the window.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "grum",
+       "x": -1,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 50
+      },
+      {
+       "c": "dog",
+       "x": 1.2,
+       "z": 0.3,
+       "anim": "sit",
+       "face": "happy",
+       "ry": -50
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      [
+       "pop",
+       0.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I'm ten. I'm pretty normal. I get one cake a day.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "cake",
+       "x": 1.9,
+       "z": -1.2,
+       "scale": 0.6
+      }
+     ],
+     "time": "inside",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Always a small strawberry one. Always at sunrise. Always just one.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "happy",
+       "ry": 0,
+       "hold": {
+        "o": "cake",
+        "scale": 0.55,
+        "y": 0.95,
+        "z": 1.1
+       }
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "So I stayed up all night and listened at his window.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0.2,
+       "anim": "creep",
+       "face": "neutral",
+       "ry": 60
+      },
+      {
+       "c": "grum",
+       "x": 1.6,
+       "z": -1.2,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": -50
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": 2.6,
+       "z": -3.6
+      }
+     ],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      [
+       "riser",
+       0.2
+      ]
+     ]
+    }
+   ],
+   "post": 0.2
+  },
+  {
+   "say": "Mr. Grumble whispered to his dog. About me.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "grum",
+       "x": -1,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 50
+      },
+      {
+       "c": "dog",
+       "x": 1.2,
+       "z": 0.3,
+       "anim": "sit",
+       "face": "happy",
+       "ry": -50
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "flash": 1,
+     "sfx": [
+      "ding"
+     ],
+     "big": {
+      "text": "ABOUT ME!",
+      "color": "#ffd23f"
+     }
+    }
+   ]
+  },
+  {
+   "say": "He said, that kid waved again. Good kid. Brave kid.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "grum",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "love",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "fx": "hearts",
+     "fxat": [
+      0,
+      2,
+      0
+     ],
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ],
+   "who": "grum"
+  },
+  {
+   "say": "One kind whisper. One cake. Every single day.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "pull"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0.4,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 40
+      }
+     ],
+     "objs": [
+      {
+       "o": "cake",
+       "x": 1.4,
+       "z": -0.6,
+       "scale": 0.7
+      },
+      {
+       "o": "house",
+       "x": 2.6,
+       "z": -3.6
+      }
+     ],
+     "time": "sunset",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And nobody had ever said one nice word about him.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "grum",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": 2.8,
+       "z": -3.8
+      }
+     ],
+     "time": "sunset",
+     "vignette": 0.35,
+     "sfx": [
+      [
+       "wah",
+       0.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "So I yelled it across the street. Mr. Grumble is the nicest neighbor!",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "pull"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.5,
+       "z": 0.6,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": 40
+      },
+      {
+       "c": "grum",
+       "x": 1.7,
+       "z": -0.8,
+       "anim": "idle",
+       "face": "shock",
+       "ry": -40
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Sparkles. A huge chocolate cake landed on his porch. His first ever.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "grum",
+       "x": -1,
+       "z": 0,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 50
+      }
+     ],
+     "objs": [
+      {
+       "o": "cake",
+       "x": 1.3,
+       "z": -0.2,
+       "scale": 1
+      }
+     ],
+     "time": "sunset",
+     "fx": "sparkle",
+     "sfx": [
+      "sparkle",
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "His mustache wobbled. His dog ate the frosting.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "grum",
+       "x": 0,
+       "z": 0,
+       "anim": "cry",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "fx": "hearts",
+     "fxat": [
+      0,
+      2,
+      0
+     ],
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "He whispered, thank you, kid. Then whispered one more thing to the dog.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "grum",
+       "x": -1,
+       "z": 0,
+       "anim": "idle",
+       "face": "love",
+       "ry": 50
+      },
+      {
+       "c": "dog",
+       "x": 1.2,
+       "z": 0.3,
+       "anim": "sit",
+       "face": "laugh",
+       "ry": -50
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ],
+   "post": 0.3
+  },
+  {
+   "say": "Forty cakes crashed onto my porch. The roof cracked.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "pull"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.2,
+       "anim": "handsup",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": -2.4,
+       "z": -3.6
+      },
+      {
+       "o": "cake",
+       "x": -2,
+       "z": -2,
+       "scale": 0.8
+      },
+      {
+       "o": "cake",
+       "x": -1,
+       "z": -2.6,
+       "scale": 0.8
+      },
+      {
+       "o": "cake",
+       "x": 0,
+       "z": -2,
+       "scale": 0.8
+      },
+      {
+       "o": "cake",
+       "x": 1,
+       "z": -2.6,
+       "scale": 0.8
+      },
+      {
+       "o": "cake",
+       "x": 2,
+       "z": -2,
+       "scale": 0.8
+      }
+     ],
+     "time": "sunset",
+     "shake": 0.4,
+     "shakedecay": 1,
+     "fx": "confetti",
+     "sfx": [
+      "boom",
+      "cheer"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Would you share the cakes, or hide them? Comment A or B!",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.3,
+       "anim": "point",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "cake",
+       "x": 1.8,
+       "z": -1.2,
+       "scale": 0.8
+      },
+      {
+       "o": "cake",
+       "x": -1.8,
+       "z": -1.2,
+       "scale": 0.8
+      }
+     ],
+     "time": "sunset",
+     "sfx": [
+      "pop"
+     ],
+     "big": {
+      "text": "Like if you'd share!",
+      "color": "#ffd23f",
+      "size": 100,
+      "y": 330
+     }
+    }
+   ]
+  }
+ ]
+}

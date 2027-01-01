@@ -1,0 +1,1113 @@
+{
+ "title": "In This Town, You Must Ask The Pigeon Before Crossing 🐦 #shorts",
+ "topic": "You must ask the pigeon before crossing the street; one coo means go; it only blocks people carrying food; the pigeon is a snack thief with a crumb nest behind the bench; a backpack hides the birthday cake",
+ "mood": "silly",
+ "twist": 10,
+ "music_changes": [
+  [
+   6,
+   "chase"
+  ],
+  [
+   10,
+   "silly"
+  ],
+  [
+   20,
+   "spooky"
+  ]
+ ],
+ "silence": [
+  9
+ ],
+ "description": "In this town, you must ask the pigeon before you cross the street. It blocked my birthday cake. Then I saw what it really wanted. Would you share the cake, or call the seagulls?\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
+ "tags": [
+  "shorts",
+  "inthistown",
+  "in this town",
+  "story",
+  "storytime",
+  "funny story",
+  "plot twist",
+  "animation",
+  "3d animation",
+  "blocky animation",
+  "cartoon",
+  "fyp"
+ ],
+ "caption": "A pigeon just blocked my birthday cake. 🐦 Would you SHARE the cake or call the SEAGULLS? Comment A or B! #inthistown #story #storytime #plottwist #animation #3danimation #cartoon #fyp #shorts #funny",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1,
+   "voice": {
+    "voice": "af_sky",
+    "pitch": 1.0,
+    "speed": 1.05
+   }
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c",
+   "voice": {
+    "voice": "af_heart",
+    "pitch": 1.0,
+    "speed": 1.05
+   }
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285",
+   "voice": {
+    "voice": "am_michael",
+    "pitch": 1.05,
+    "speed": 1.1
+   }
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light",
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 0.92,
+    "speed": 0.98
+   }
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8"
+  },
+  "me": {
+   "shirt": "#2a9d8f",
+   "logo": "B",
+   "hair": "spiky",
+   "hairColor": "#2a1c18",
+   "skin": "tan",
+   "pants": "#ffd23f",
+   "shoes": "#ffffff"
+  },
+  "gus": {
+   "kind": "pigeon"
+  }
+ },
+ "lines": [
+  {
+   "say": "In this town, you must ask the pigeon before you cross.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "teacher",
+       "x": -1.7,
+       "z": 0,
+       "anim": "point",
+       "face": "happy",
+       "ry": 40
+      },
+      {
+       "c": "gus",
+       "x": 1.4,
+       "z": 0.3,
+       "anim": "idle",
+       "face": "smug",
+       "ry": -50,
+       "scale": 1.3
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "sfx": [
+      [
+       "ding",
+       0.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "A pigeon just blocked my own birthday party.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.5,
+       "z": 0.4,
+       "anim": "hold",
+       "face": "sad",
+       "ry": 40,
+       "hold": {
+        "o": "cake",
+        "scale": 0.6,
+        "y": 0.95,
+        "z": 1.1
+       }
+      },
+      {
+       "c": "gus",
+       "x": 1.3,
+       "z": 0.4,
+       "anim": "idle",
+       "face": "smug",
+       "ry": -50,
+       "scale": 1.4
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "sfx": [
+      "pop",
+      [
+       "wah",
+       0.6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "One coo means go. Two coos means wait.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "girl",
+       "x": -1.3,
+       "z": 0,
+       "anim": "wave",
+       "face": "happy",
+       "ry": 60
+      },
+      {
+       "c": "gus",
+       "x": 1.3,
+       "z": 0.3,
+       "anim": "idle",
+       "face": "happy",
+       "ry": -60,
+       "scale": 1.3
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "sfx": [
+      "pop",
+      [
+       "pop",
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The teacher waited an hour. She ate lunch on the curb.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "teacher",
+       "x": 0,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "sad",
+       "ry": 20,
+       "hold": {
+        "o": "food",
+        "scale": 0.5,
+        "y": 0.95,
+        "z": 1.1
+       }
+      }
+     ],
+     "objs": [
+      {
+       "o": "bench",
+       "x": -2.4,
+       "z": -2.6
+      }
+     ],
+     "time": "day",
+     "sfx": [
+      [
+       "wah",
+       0.4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The baker waited two. Her bread went stale.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": -1,
+       "z": 0,
+       "anim": "hold",
+       "face": "sad",
+       "ry": 60,
+       "hold": {
+        "o": "food",
+        "scale": 0.55,
+        "y": 0.95,
+        "z": 1.1
+       }
+      },
+      {
+       "c": "gus",
+       "x": 1.3,
+       "z": 0.3,
+       "anim": "idle",
+       "face": "smug",
+       "ry": -60,
+       "scale": 1.3
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "sfx": [
+      "pop",
+      [
+       "pop",
+       0.6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I'm ten. Today's my birthday. Mom's cake waits across the street.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.6,
+       "z": 0.4,
+       "anim": "hold",
+       "face": "happy",
+       "ry": 40,
+       "hold": {
+        "o": "cake",
+        "scale": 0.6,
+        "y": 0.95,
+        "z": 1.1
+       }
+      },
+      {
+       "c": "mom",
+       "x": 1.6,
+       "z": -2,
+       "anim": "wave",
+       "face": "happy",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.2,
+       "anim": "hold",
+       "face": "happy",
+       "ry": 0,
+       "hold": {
+        "o": "cake",
+        "scale": 0.6,
+        "y": 0.95,
+        "z": 1.1
+       }
+      }
+     ],
+     "objs": [],
+     "time": "day"
+    }
+   ]
+  },
+  {
+   "say": "I asked nicely. Coo, coo. Two coos.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.2,
+       "z": 0,
+       "anim": "hold",
+       "face": "sad",
+       "ry": 60,
+       "hold": {
+        "o": "cake",
+        "scale": 0.6,
+        "y": 0.95,
+        "z": 1.1
+       }
+      },
+      {
+       "c": "gus",
+       "x": 1.3,
+       "z": 0.3,
+       "anim": "idle",
+       "face": "smug",
+       "ry": -60,
+       "scale": 1.3
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "sfx": [
+      "pop",
+      [
+       "pop",
+       0.6
+      ],
+      [
+       "wah",
+       1.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The runner asked, holding a sandwich. Two coos. Nope.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "runner",
+       "x": -1.2,
+       "z": 0,
+       "anim": "hold",
+       "face": "sad",
+       "ry": 60,
+       "hold": {
+        "o": "food",
+        "scale": 0.5,
+        "y": 0.95,
+        "z": 1.1
+       }
+      },
+      {
+       "c": "gus",
+       "x": 1.3,
+       "z": 0.3,
+       "anim": "idle",
+       "face": "smug",
+       "ry": -60,
+       "scale": 1.3
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "sfx": [
+      "pop",
+      [
+       "pop",
+       0.6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then the girl with empty hands asked. One coo. She skipped across.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "left"
+     },
+     "actors": [
+      {
+       "c": "girl",
+       "x": [
+        -1.6,
+        1.8
+       ],
+       "z": 0,
+       "anim": "walk",
+       "face": "happy",
+       "ry": 90
+      },
+      {
+       "c": "gus",
+       "x": 1.5,
+       "z": -0.8,
+       "anim": "idle",
+       "face": "happy",
+       "ry": -30,
+       "scale": 1.3
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "sfx": [
+      "pop",
+      [
+       "whoosh",
+       0.8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Wait. Why did she get a yes?",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "sfx": [
+      [
+       "riser",
+       0.1
+      ]
+     ]
+    }
+   ],
+   "post": 0.3
+  },
+  {
+   "say": "Everyone the pigeon blocked was holding food.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "pull"
+     },
+     "actors": [
+      {
+       "c": "teacher",
+       "x": -2.1,
+       "z": -0.6,
+       "anim": "hold",
+       "face": "shock",
+       "ry": 0,
+       "hold": {
+        "o": "food",
+        "scale": 0.5,
+        "y": 0.95,
+        "z": 1.1
+       }
+      },
+      {
+       "c": "baker",
+       "x": -0.7,
+       "z": -1,
+       "anim": "hold",
+       "face": "shock",
+       "ry": 0,
+       "hold": {
+        "o": "food",
+        "scale": 0.5,
+        "y": 0.95,
+        "z": 1.1
+       }
+      },
+      {
+       "c": "runner",
+       "x": 0.7,
+       "z": -0.6,
+       "anim": "hold",
+       "face": "shock",
+       "ry": 0,
+       "hold": {
+        "o": "food",
+        "scale": 0.5,
+        "y": 0.95,
+        "z": 1.1
+       }
+      },
+      {
+       "c": "me",
+       "x": 2.1,
+       "z": -0.8,
+       "anim": "hold",
+       "face": "shock",
+       "ry": 0,
+       "hold": {
+        "o": "cake",
+        "scale": 0.55,
+        "y": 0.95,
+        "z": 1.1
+       }
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "flash": 1,
+     "sfx": [
+      "boom",
+      "ding"
+     ],
+     "big": {
+      "text": "FOOD!",
+      "color": "#ffd23f"
+     }
+    }
+   ]
+  },
+  {
+   "say": "It's not a crossing guard. It's a snack thief.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "gus",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "evil",
+       "ry": 0,
+       "scale": 1.6
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I peeked behind the bench. A nest made of crumbs. Forty years of crumbs.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "wide",
+      "move": "left"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.6,
+       "z": 0.5,
+       "anim": "creep",
+       "face": "shock",
+       "ry": 60
+      }
+     ],
+     "objs": [
+      {
+       "o": "bench",
+       "x": 0.4,
+       "z": -2.6
+      },
+      {
+       "o": "cake",
+       "x": 1.8,
+       "z": -3.2,
+       "scale": 0.8
+      },
+      {
+       "o": "cake",
+       "x": 2.6,
+       "z": -3.6,
+       "scale": 0.7
+      },
+      {
+       "o": "food",
+       "x": 0.8,
+       "z": -1.4,
+       "scale": 0.8
+      }
+     ],
+     "time": "day",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Sixty cupcakes. One golden pretzel. A pigeon with a tiny crown.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "gus",
+       "x": 0,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "evil",
+       "ry": 0,
+       "scale": 1.5,
+       "y": 0.2
+      }
+     ],
+     "objs": [
+      {
+       "o": "cake",
+       "x": -1.6,
+       "z": -1.6,
+       "scale": 0.7
+      },
+      {
+       "o": "cake",
+       "x": 1.6,
+       "z": -1.6,
+       "scale": 0.7
+      }
+     ],
+     "time": "day",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "So I made a plan. I hid the cake in my backpack.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.3,
+       "anim": "idle",
+       "face": "smug",
+       "ry": 150
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I showed the pigeon my empty hands. Please, may I cross?",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.2,
+       "z": 0,
+       "anim": "handsup",
+       "face": "happy",
+       "ry": 60
+      },
+      {
+       "c": "gus",
+       "x": 1.3,
+       "z": 0.3,
+       "anim": "idle",
+       "face": "smug",
+       "ry": -60,
+       "scale": 1.3
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "It squinted at me. Coo. One coo! I marched across.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "left"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": [
+        -1.8,
+        1.8
+       ],
+       "z": 0,
+       "anim": "walk",
+       "face": "laugh",
+       "ry": 90
+      },
+      {
+       "c": "gus",
+       "x": 1.4,
+       "z": -0.8,
+       "anim": "idle",
+       "face": "shock",
+       "ry": -30,
+       "scale": 1.3
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "sfx": [
+      "ding",
+      [
+       "whoosh",
+       0.8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Mom lit the candles. The whole town sang to me.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.3,
+       "anim": "cheer",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "mom",
+       "x": -1.9,
+       "z": -0.2,
+       "anim": "cheer",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "grandma",
+       "x": 1.9,
+       "z": -0.2,
+       "anim": "cheer",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "cake",
+       "x": 0,
+       "z": -0.8,
+       "scale": 0.9
+      }
+     ],
+     "time": "inside",
+     "fx": "confetti",
+     "sfx": [
+      "cheer"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Best birthday ever. Then the window went dark.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.3,
+       "anim": "idle",
+       "face": "scared",
+       "ry": 0
+      },
+      {
+       "c": "mom",
+       "x": -1.8,
+       "z": -0.2,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 30
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.45,
+     "sfx": [
+      [
+       "riser",
+       0.1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Forty pigeons. Every one of them staring at the cake.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "wide",
+      "move": "pull"
+     },
+     "actors": [
+      {
+       "c": "gus",
+       "x": -1.8,
+       "z": -0.5,
+       "anim": "idle",
+       "face": "evil",
+       "ry": 0,
+       "scale": 1.3
+      },
+      {
+       "c": "gus",
+       "x": 0,
+       "z": -1.5,
+       "anim": "idle",
+       "face": "evil",
+       "ry": 0,
+       "scale": 1.2
+      },
+      {
+       "c": "gus",
+       "x": 1.8,
+       "z": -0.5,
+       "anim": "idle",
+       "face": "evil",
+       "ry": 0,
+       "scale": 1.3
+      },
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.2,
+       "anim": "handsup",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.5,
+     "shake": 0.2,
+     "sfx": [
+      "boom",
+      [
+       "riser",
+       0.2
+      ]
+     ]
+    }
+   ],
+   "post": 0.4
+  },
+  {
+   "say": "Their leader wore a tiny crown. Cooo, it said. Hand it over.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "gus",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "evil",
+       "ry": 0,
+       "scale": 1.7
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      "heartbeat"
+     ]
+    }
+   ],
+   "post": 0.4
+  },
+  {
+   "say": "Would you share the cake, or call the seagulls? Comment A or B!",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.3,
+       "anim": "point",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      "pop"
+     ],
+     "big": {
+      "text": "Like if you'd share!",
+      "color": "#ffd23f",
+      "size": 100,
+      "y": 330
+     }
+    }
+   ]
+  }
+ ]
+}
