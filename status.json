@@ -511,6 +511,16 @@
       "t": "2027-01-01T14:59:39Z",
       "level": "info",
       "msg": "Tageslimit erreicht"
+    },
+    {
+      "t": "2027-01-01T15:01:35+00:00",
+      "level": "ok",
+      "msg": "Umstellung: nur YouTube, 5 Shorts + 1 langes Video pro Tag, neue Engine"
+    },
+    {
+      "t": "2027-01-01T15:01:35+00:00",
+      "level": "ok",
+      "msg": "E-Mails: 5 gesendet"
     }
   ]
 }
