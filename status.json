@@ -167,6 +167,12 @@
       "pending": 3,
       "uploaded": 3,
       "failed": 0
+    },
+    {
+      "t": "2027-01-01T13:27:00Z",
+      "pending": 2,
+      "uploaded": 2,
+      "failed": 0
     }
   ],
   "events": [
@@ -479,6 +485,16 @@
       "t": "2027-01-01T09:20:00+00:00",
       "level": "ok",
       "msg": "E-Mails: 3 gesendet"
+    },
+    {
+      "t": "2027-01-01T13:27:00Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2027-01-01_2027-01-02_town_a.mp4 -> VGL4qZrbpgk"
+    },
+    {
+      "t": "2027-01-01T13:27:00Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2027-01-01_2027-01-02_town_b.mp4 -> sx7GJa2LqPM"
     }
   ]
 }

@@ -848,8 +848,10 @@
     ],
     "privacy": "public",
     "publish_at": "2027-01-02T08:00:00Z",
-    "uploaded": false,
-    "ig_caption": "The goose arrested my grandma. Again. 🚨 Arrest A: the goose or B: Grandma? #inthistown #story #storytime #plottwist #animation #3danimation #cartoon #fyp #shorts #funny"
+    "uploaded": true,
+    "ig_caption": "The goose arrested my grandma. Again. 🚨 Arrest A: the goose or B: Grandma? #inthistown #story #storytime #plottwist #animation #3danimation #cartoon #fyp #shorts #funny",
+    "video_id": "VGL4qZrbpgk",
+    "uploaded_at": "2027-01-01T13:27:00Z"
   },
   {
     "file": "media/2027-01-01_2027-01-02_town_b.mp4",
@@ -875,7 +877,9 @@
     ],
     "privacy": "public",
     "publish_at": "2027-01-02T10:00:00Z",
-    "uploaded": false,
-    "ig_caption": "My dog saved his last word for six years. 🐶 A: open the door or B: trust him? #inthistown #story #storytime #plottwist #animation #3danimation #cartoon #fyp #shorts #scarystory"
+    "uploaded": true,
+    "ig_caption": "My dog saved his last word for six years. 🐶 A: open the door or B: trust him? #inthistown #story #storytime #plottwist #animation #3danimation #cartoon #fyp #shorts #scarystory",
+    "video_id": "sx7GJa2LqPM",
+    "uploaded_at": "2027-01-01T13:27:00Z"
   }
 ]
