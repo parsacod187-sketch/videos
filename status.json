@@ -173,6 +173,12 @@
       "pending": 2,
       "uploaded": 2,
       "failed": 0
+    },
+    {
+      "t": "2027-01-01T14:59:39Z",
+      "pending": 4,
+      "uploaded": 1,
+      "failed": 0
     }
   ],
   "events": [
@@ -495,6 +501,16 @@
       "t": "2027-01-01T13:27:00Z",
       "level": "ok",
       "msg": "hochgeladen: media/2027-01-01_2027-01-02_town_b.mp4 -> sx7GJa2LqPM"
+    },
+    {
+      "t": "2027-01-01T14:59:39Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2027-01-01_2027-01-02_town_long.mp4 -> 4cKVOon04vs"
+    },
+    {
+      "t": "2027-01-01T14:59:39Z",
+      "level": "info",
+      "msg": "Tageslimit erreicht"
     }
   ]
 }

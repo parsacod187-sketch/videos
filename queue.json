@@ -906,8 +906,10 @@
     ],
     "privacy": "public",
     "publish_at": "2027-01-02T19:00:00Z",
-    "uploaded": false,
-    "ig_caption": "7 nights. 7 animal rules. 1 missing aunt."
+    "uploaded": true,
+    "ig_caption": "7 nights. 7 animal rules. 1 missing aunt.",
+    "video_id": "4cKVOon04vs",
+    "uploaded_at": "2027-01-01T14:59:39Z"
   },
   {
     "file": "media/2027-01-01_2027-01-02_town_c.mp4",
