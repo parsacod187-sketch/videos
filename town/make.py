@@ -80,9 +80,17 @@ def main():
     if au and '--preview' not in sys.argv: sys.exit('Erst Bildfehler beheben')
     if '--preview' in sys.argv:
         subprocess.run(['rm', '-rf', work + '/pv']); subprocess.run(node + ['preview'], check=True); subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', work + '/pv/%03d.jpg', '-vf', 'scale=480:-1,tile=5x8' if st.get('format') == 'long' else 'scale=240:-1,tile=8x5', work + '/preview%d.jpg'], check=True); return print(work + '/preview1.jpg')
-    FPS = 24 if st.get('format') == 'long' else 30; nf = int(total * FPS); h = nf // 2; ps = [subprocess.Popen(node + [str(a), str(b), f'{work}/p{i}.mp4']) for i, (a, b) in enumerate(((0, h), (h, nf)))]
-    if any([q.wait() for q in ps]): sys.exit('Render fehlgeschlagen')
-    open(work + '/l.txt', 'w').write('file p0.mp4\nfile p1.mp4\n'); subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'concat', '-i', work + '/l.txt', '-i', work + '/mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', f'{out}/{slug}.mp4'], check=True)
+    FPS = 24 if st.get('format') == 'long' else 30; nf = int(total * FPS); import hashlib, concurrent.futures as cf # in Stuecken, nach Abbruch einfach denselben Befehl noch einmal starten
+    sig = hashlib.md5(b''.join(open(x, 'rb').read() for x in (work + '/story.json', tlp, HERE + '/town.js'))).hexdigest()[:10]; C = [(a, min(a + 360, nf)) for a in range(0, nf, 360)]
+    def part(c):
+        o = f'{work}/c_{sig}_{c[0]:06d}.mp4'
+        if not os.path.exists(o): 
+            if subprocess.run(node + [str(c[0]), str(c[1]), o + '.tmp.mp4'], stdout=subprocess.DEVNULL).returncode: return None
+            os.rename(o + '.tmp.mp4', o); print('Stueck', c, 'fertig', flush=True)
+        return o
+    with cf.ThreadPoolExecutor(2) as ex: P = list(ex.map(part, C))
+    if None in P: sys.exit('Render fehlgeschlagen')
+    open(work + '/l.txt', 'w').write(''.join(f'file {os.path.basename(q)}\n' for q in P)); subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'concat', '-i', work + '/l.txt', '-i', work + '/mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', f'{out}/{slug}.mp4'], check=True)
     tp = HERE + '/topics.json'; T = json.load(open(tp)) if os.path.exists(tp) else []
     if slug not in [x['slug'] for x in T]: T.append(dict(slug=slug, title=st['title'], topic=st['topic'])); json.dump(T, open(tp, 'w'), indent=1, ensure_ascii=False)
     print('fertig', f'{out}/{slug}.mp4')
