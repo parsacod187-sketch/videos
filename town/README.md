@@ -9,6 +9,10 @@ Keine Mindestlaenge von 60 s mehr: Shorts 20-75 s, Ziel 30-45 s, 13-16 Zeilen. M
 - Keine Beispielreihe danach, sofort der Konflikt. Jede Zeile bringt etwas Neues. Hinweis auf die Wendung frueh sichtbar einbauen.
 - Schluss: A-oder-B-Frage ("A, ...? Or B, ...?") mit `big='A or B?'`, letzte Zeile so, dass der Neustart passt.
 - Tiere als Hauptfigur in mindestens 4 von 5 Shorts.
+## Vorschaubild langes Video (Auftrag des Besitzers 2027-01-02: selbst erledigen)
+1. In der langen Story `thumb=dict(line='Anfang einer Zeile mit ausdrucksstarkem Bild', text='MAX 3 WOERTER', dt=1.2)` setzen (Bild mit grossem Gesicht, ohne Bildtext der Engine, z. B. traurige/geschockte Figur + Tier).
+2. Nach dem Rendern: `python3 tools/make_thumb.py town/stories/<slug>.json <mp4> <out>/<slug>_town` -> `town/thumbs/<slug>.jpg` (1280x720, gelber Text, Zoom schneidet Untertitel ab). Ansehen; committen und pushen, damit die Datei unter https://raw.githubusercontent.com/parsacod187-sketch/videos/main/town/thumbs/<slug>.jpg erreichbar ist.
+3. Setzen geht erst, wenn das Video hochgeladen ist (queue.json hat dann `video_id`; der Workflow-Token darf keine Thumbnails setzen). Zu Beginn jedes Laufs: fuer jeden langen Queue-Eintrag mit `video_id` ohne `thumb_set` mcp__Windsor_ai_for_Social_Media__youtube_update_video_thumbnail (account 226145, image_url wie oben) aufrufen, bei Erfolg `thumb_set: true` in queue.json eintragen. Fehlermeldung "not verified" = Kanal nicht per Telefon verifiziert (https://www.youtube.com/verify): einmal per Push an den Besitzer melden, nicht bei jedem Lauf.
 ## Engine (neu, rechnet selbst)
 - Regie `stage()`: Figuren und Dinge werden auseinandergeschoben, `walk/run/creep` laeuft immer wirklich, Blickrichtung = Laufrichtung, wer `x` oder `z` als [von,bis] hat, geht statt zu rutschen. Haeuser/Laeden rutschen automatisch an die Strassenzeile und ersetzen Stadthaeuser.
 - Kamera `fitCam()`: Koepfe samt Hut immer im Bild, nicht unter Untertitel oder Bildtext. `nofit=1` schaltet es fuer reine Gegenstands-Bilder ab.

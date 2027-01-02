@@ -8,6 +8,11 @@
  "topic": "Long part 2: Sam rides the hare's bus and returns five lost things from his childhood (mitten, tooth, balloon, voice, watch); the last lost thing is himself asleep in bed; he rings the bell for himself and wakes; a tiny top hat with Rule nine is on his pillow",
  "mood": "spooky",
  "twist": 71,
+ "thumb": {
+  "line": "You've been lost",
+  "text": "LOST FOREVER?",
+  "dt": 1.2
+ },
  "music_changes": [
   [
    1,
@@ -83,7 +88,7 @@
   80
  ],
  "publish_at": "2027-01-03T19:00:00Z",
- "description": "Last time, Sam boarded the hare's bus and found Rule 8. This time, we find out what the bus is really for.\n\nRule eight: ring the bell for anything lost, and carry it home. But what happens when the last thing on the bus is you?\n\nDid you watch Part 1? Start there: \"I Survived 7 Nights In A Town Where Animals Make The Rules\".\n\nWhat should Sam do next: A, read rule nine, or B, throw the hat away? Your comments decide part three.\n\nChapters\n0:00 Rule eight\n0:54 Stop one\n1:35 Stop two\n2:17 Stop three\n2:53 Stop four\n3:43 Stop five\n4:26 Stop six\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
+ "description": "Last time, Sam boarded the hare's bus and found Rule 8. This time, we find out what the bus is really for.\n\nRule eight: ring the bell for anything lost, and carry it home. But what happens when the last thing on the bus is you?\n\nDid you watch Part 1? Start there: \"I Survived 7 Nights In A Town Where Animals Make The Rules\".\n\nWhat should Sam do next: A, read rule nine, or B, throw the hat away? Your comments decide part three.\n\n{CHAPTERS}\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
  "tags": [
   "in this town",
   "part 2",
