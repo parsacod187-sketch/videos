@@ -15,9 +15,10 @@ def check(st, names):
     e, h = [], []; L = st['lines']; cast = st['cast']
     for k in ('title', 'description', 'tags', 'caption', 'topic', 'mood', 'twist'):
         if k not in st: e.append(f'Feld {k} fehlt')
-    if st.get('format') != 'long' and 'in this town' not in ' '.join(l['say'].lower() for l in L[:3]): e.append('"In this town" muss in den ersten drei Zeilen vorkommen')
+    town = st.get('series', 'town') == 'town'
+    if town and st.get('format') != 'long' and 'in this town' not in ' '.join(l['say'].lower() for l in L[:3]): e.append('"In this town" muss in den ersten drei Zeilen vorkommen')
     long = st.get('format') == 'long'
-    if not long and not L[0]['say'].lower().startswith('in this town'): e.append('Zeile 0 muss mit "In this town," beginnen')
+    if town and not long and not L[0]['say'].lower().startswith('in this town'): e.append('Zeile 0 muss mit "In this town," beginnen')
     if not (70 if long else 8) <= len(L) <= (260 if long else 32): e.append(f'{len(L)} Zeilen (kurz 8-32, lang 70-260)')
     if not long and not .4 <= st.get('twist', 0) / len(L) <= .9: h.append('twist (Zeilen-Index) sollte in der zweiten Haelfte liegen')
     if re.search(r'roblox|minecraft|fortnite|lego', json.dumps(st), re.I): e.append('Fremder Markenname in Story, Titel oder Tags')
@@ -72,7 +73,7 @@ def main():
     if err: sys.exit('STORY FEHLER\n' + '\n'.join(err))
     total = build(st, work); print(f'STORY OK, {total:.1f} s, {len(st["lines"])} Zeilen')
     if '{CHAPTERS}' in st['description']: # Kapitelmarken aus den echten Zeiten
-        M = [(0, st.get('chapter0', 'The rule I broke'))] + [(l['_t'][0], l['say'].rstrip('.')) for l in st['lines'] if re.match(r'(Night|Stop) \w+\.$', l['say'])]; raw = json.load(open(p)); raw['description'] = st['description'].replace('{CHAPTERS}', 'Chapters\n' + '\n'.join(f'{int(t) // 60}:{int(t) % 60:02d} {n}' for t, n in M)); json.dump(raw, open(p, 'w'), indent=1, ensure_ascii=False)
+        M = [(0, st.get('chapter0', 'The rule I broke'))] + [(l['_t'][0], l['say'].rstrip('.')) for l in st['lines'] if re.match(r'(Night|Stop|Day|Year|Level|Week|Month|Round|Part) \w+\.$', l['say'])]; raw = json.load(open(p)); raw['description'] = st['description'].replace('{CHAPTERS}', 'Chapters\n' + '\n'.join(f'{int(t) // 60}:{int(t) % 60:02d} {n}' for t, n in M)); json.dump(raw, open(p, 'w'), indent=1, ensure_ascii=False)
     lo, hi = {'long': (300, 1400), 'meme': (18, 58)}.get(st.get('format'), (20, 75))
     if not lo <= total <= hi: sys.exit(f'LAENGE {total:.0f}s (Ziel {lo}-{hi}): Zeilen ergaenzen oder kuerzen')
     au = json.loads(subprocess.run(node + ['audit'], capture_output=True, text=True, check=True).stdout.strip().splitlines()[-1]); ln = []; [ln.extend([i] * len(l['shots'])) for i, l in enumerate(st['lines'])]
@@ -82,7 +83,7 @@ def main():
     if '--preview' in sys.argv:
         subprocess.run(['rm', '-rf', work + '/pv']); subprocess.run(node + ['preview'], check=True); subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', work + '/pv/%03d.jpg', '-vf', 'scale=480:-1,tile=5x8' if st.get('format') == 'long' else 'scale=240:-1,tile=8x5', work + '/preview%d.jpg'], check=True); return print(work + '/preview1.jpg')
     FPS = 24 if st.get('format') == 'long' else 30; nf = int(total * FPS); import hashlib, concurrent.futures as cf # in Stuecken, nach Abbruch einfach denselben Befehl noch einmal starten
-    sig = hashlib.md5(b''.join(open(x, 'rb').read() for x in (work + '/story.json', tlp, HERE + '/town.js'))).hexdigest()[:10]; C = [(a, min(a + 360, nf)) for a in range(0, nf, 360)]
+    sig = hashlib.md5(b''.join(open(x, 'rb').read() for x in (work + '/story.json', tlp, HERE + ('/flat.js' if st.get('engine') == 'flat' else '/town.js')))).hexdigest()[:10]; C = [(a, min(a + 360, nf)) for a in range(0, nf, 360)]
     def part(c):
         o = f'{work}/c_{sig}_{c[0]:06d}.mp4'
         if not os.path.exists(o): 

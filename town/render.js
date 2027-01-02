@@ -1,10 +1,10 @@
 // node render.js <work> preview|<von> <bis> <out.mp4>  (liest work/story.json + work/timeline.json)
 const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path'), { spawn } = require('child_process');
-const [, , work, a, b, outp] = process.argv, FPS = JSON.parse(fs.readFileSync(work + '/story.json')).format === 'long' ? 24 : 30; let sink = null;
+const [, , work, a, b, outp] = process.argv, FPS = JSON.parse(fs.readFileSync(work + '/story.json')).format === 'long' ? 24 : 30; ENG = JSON.parse(fs.readFileSync(work + '/story.json')).engine === 'flat' ? 'flat' : 'town'; let sink = null;
 const srv = http.createServer((q, r) => {
   if (q.method === 'POST') { const c = []; q.on('data', d => c.push(d)); q.on('end', async () => { await sink(Buffer.concat(c), q.url); r.end('ok'); }); return; }
   const p = path.join(__dirname, path.normalize(q.url.split('?')[0]));
-  if (q.url === '/') { r.writeHead(200, { 'content-type': 'text/html' }); return r.end('<script type=importmap>{"imports":{"three":"/vendor/three.module.min.js"}}</script><script type=module src=/town.js></script>'); }
+  if (q.url === '/') { r.writeHead(200, { 'content-type': 'text/html' }); return r.end('<script type=importmap>{"imports":{"three":"/vendor/three.module.min.js"}}</script><script type=module src=/' + ENG + '.js></script>'); }
   if (!fs.existsSync(p)) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'content-type': p.endsWith('.js') ? 'text/javascript' : 'font/woff2' }); r.end(fs.readFileSync(p));
 });
 srv.listen(0, async () => {

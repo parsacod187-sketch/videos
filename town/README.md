@@ -1,4 +1,21 @@
 # "In this town..."-Videos (Kloetzchen-3D, seit 2026-12-25)
+# REGELN ab 2027-01-03 (gehen ALLEN Abschnitten darunter vor, Auftrag des Besitzers vom 2027-01-02)
+## Tagesprogramm
+6 Videos: genau 1 Short "In this town" (`series='town'`, Pflichtanfang "In this town, ..."), 4 Faceless-Shorts und 1 langes Faceless-Video (16:9, 8-12 Min, `format='long'`), alle `engine='flat'`. Faceless = `series='faceless'`, KEIN "In this town" im Titel oder Text. Slugs: `<datum>_town_a`, `<datum>_fl_b|c|d|e`, `<datum>_fl_long`.
+## 2D-Comic-Engine (`engine='flat'`, town/flat.js)
+- Der Besitzer will diesen Stil statt der 3D-Kloetzchen. Muster: town/tag_flat_muster.py, Figuren: town/flat_figuren.py (`from flat_figuren import *`, `cast=CAST2`). Hauptfigur `you` = Zuschauer (weisser Kopf, tuerkiser Haarbueschel, oranger Hoodie), muskuloes `buffyou`, dazu kid friend prof boss seller grandma mom baker teacher, Tiere dog cat cow goose owl hare pigeon chicken. Eigene Figuren: skin white|light|tan|brown|dark|green|grey|blue, build normal|buff|fat|kid|thin, hair tuft|short|spiky|long|bun|pigtails|curly|sides|bald, hat, glasses, beard, stache, tie, coat, cape, hood, apron, stripes, dress, sleeveless.
+- Gleiche Kurzschreibweise wie bisher (L S A O cam). `names` fuer Orte/Dinge: `node town/render.js <work> names`. Nicht die Figur anderer Kanaele nachbauen (kein lila Kringel-Haar usw.), keine bekannten Figuren.
+- anim zusaetzlich: lift think flex punch fly fall kneel. Gesichter zusaetzlich: think dead tired sick proud. Dinge mit Text: sign arrow tv laptop phone calendar weight paper box trophy bubble thought label question. fx zusaetzlich: speed focus lightning bubbles zzz. Orte zusaetzlich: gym office lab hospital beach desert city space moonland ocean ice stage forest cave rays plain grid (`setopt=dict(color=)`).
+- Rendern: Short unter 1 Min, langes Video ca. 10-15 Min. Kopie nach /tmp/b ist nicht noetig.
+## Stimme (town/voice.py, kostenlos, Stimmung je Zeile)
+Automatisch aktiv. Stimmung kommt aus dem Gesicht der ersten Figur, oder `mood=` in der Zeile: wow joy tell sly fear sad warm angry. Jede Aufnahme wird per Spracherkennung geprueft und wiederholt. Faceless: `narrator=dict(voice='am_michael',pitch=1.0)`, Town: af_heart. Bezahlte Stimmen sind ausgeschlossen (Besitzer hat kein Geld dafuer).
+## Faceless-Formate (jeden Tag mischen, nie zweimal dasselbe Format am Tag)
+1. "What If You ...?" in Du-Form, absurde Bedingung + Zahl oder Zeitraum, Eskalation, Wendung, die emotional trifft. 2. "Why ...?" ueberraschende Wissenschaft/Koerper/Tiere. 3. Wahre kuriose Geschichte. 4. Raetsel/Paradox mit Aufloesung am Ende. 5. Selbsttest/Alltagspsychologie ohne Ratschlaege.
+Formate 2, 3 und 5: jede Tatsache vorher mit WebSearch + web-fetch an zwei serioesen Quellen pruefen, Quellen in die Beschreibung ("Sources: ..."). Keine Ratschlaege zu Gesundheit, Geld, Recht, Politik.
+Beleg (2026-12/2027-01, Schaetzwerte von OutlierKit/vidIQ): Kanal @mikoif, 48 lange "What If You"-Videos, ca. 69 Mio. Aufrufe, Schnitt 26 Min, Titelmuster "What If You [verb] [absurd] for [time]?".
+## Schutz vor "inauthentic content" (YouTube sperrt sonst die Einnahmen, geprueft werden Hauptthema, meistgesehene und neueste Videos)
+Jedes Video braucht eigene Handlung, eigenen Ausgang, andere Orte, anderen Aufbau und andere Schlusszeile. Nicht jedes Video mit "A or B?" beenden (hoechstens 2 von 6). Keine austauschbaren Schablonen, keine erfundenen Experten, keine leidenden Tiere als Masche.
+
 # NEUE REGELN ab 2027-01-02 (gehen allen aelteren Abschnitten unten vor)
 ## Tagesprogramm (Nutzerwunsch 2027-01-01)
 Nur YouTube, KEIN Instagram mehr. Pro Tag 4 Shorts "In this town", 1 Meme-Short (`format='meme'`), 1 langes Video 16:9 (`format='long'`, ab 5 Min). Feld `publish_at` (UTC) fuer den FOLGETAG: Shorts 9, 11, 13, 15, 17 Uhr Berlin, langes Video 20 Uhr Berlin (= 14 Uhr New York, 19 Uhr London).

@@ -1,0 +1,906 @@
+{
+ "engine": "flat",
+ "series": "faceless",
+ "narrator": {
+  "voice": "am_michael",
+  "pitch": 1.0
+ },
+ "title": "What If You Got $10 For Every LIE You Hear? 💸 #shorts",
+ "topic": "What if: ten dollars for every lie told to you; rich in a month but knows every lie; little sister's drawing brings no money",
+ "mood": "silly",
+ "twist": 12,
+ "music_changes": [
+  [
+   9,
+   "sweet"
+  ],
+  [
+   13,
+   "silly"
+  ]
+ ],
+ "silence": [
+  12
+ ],
+ "publish_at": "2027-01-04T08:00:00Z",
+ "description": "What if you got ten dollars every time somebody lied to you? You'd be rich by Friday. But then you'd know every single lie. Would you keep the money, or switch it off?\n\nOriginal story and animation. Made with code and AI voices.",
+ "tags": [
+  "shorts",
+  "what if",
+  "what if you",
+  "story",
+  "animation",
+  "animated story",
+  "thought experiment",
+  "lies",
+  "money",
+  "funny story",
+  "plot twist",
+  "storytime"
+ ],
+ "caption": "Ten dollars for every lie. Would you keep it? 💸 #whatif #story #animation #shorts #storytime #plottwist #fyp",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c"
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285"
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light"
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8"
+  },
+  "you": {
+   "skin": "white",
+   "hair": "tuft",
+   "hairColor": "#1f8a8a",
+   "shirt": "#ff8a2b",
+   "hood": 1,
+   "pants": "#3d4a78",
+   "shoes": "#e5453b",
+   "voice": {
+    "voice": "am_puck",
+    "pitch": 1.0,
+    "speed": 1.0
+   }
+  },
+  "me": {
+   "skin": "white",
+   "hair": "tuft",
+   "hairColor": "#1f8a8a",
+   "shirt": "#ff8a2b",
+   "hood": 1,
+   "pants": "#3d4a78",
+   "shoes": "#e5453b",
+   "voice": {
+    "voice": "am_puck",
+    "pitch": 1.0,
+    "speed": 1.0
+   }
+  },
+  "buffyou": {
+   "skin": "white",
+   "hair": "tuft",
+   "hairColor": "#1f8a8a",
+   "shirt": "#ff8a2b",
+   "hood": 1,
+   "pants": "#3d4a78",
+   "shoes": "#e5453b",
+   "voice": {
+    "voice": "am_puck",
+    "pitch": 1.0,
+    "speed": 1.0
+   },
+   "build": "buff",
+   "sleeveless": 1
+  },
+  "kid": {
+   "skin": "white",
+   "build": "kid",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "shirt": "#ff5fa2",
+   "pants": "#5ec8ff",
+   "lash": 1,
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 1.18,
+    "speed": 1.0
+   }
+  },
+  "friend": {
+   "skin": "brown",
+   "hair": "curly",
+   "hairColor": "#2a1c18",
+   "shirt": "#2ec4b6",
+   "pants": "#2b2f3d",
+   "shoes": "#ffffff",
+   "voice": {
+    "voice": "am_puck",
+    "pitch": 1.05,
+    "speed": 1.0
+   }
+  },
+  "prof": {
+   "skin": "light",
+   "hair": "sides",
+   "hairColor": "#e6e8f0",
+   "glasses": 1,
+   "stache": "#e6e8f0",
+   "shirt": "#8fc7ff",
+   "coat": 1,
+   "pants": "#4a4f63",
+   "shoes": "#3a2a22",
+   "voice": {
+    "voice": "am_onyx",
+    "pitch": 0.95,
+    "speed": 1.0
+   }
+  },
+  "boss": {
+   "skin": "light",
+   "hair": "bald",
+   "belly": 1,
+   "shirt": "#3a3f55",
+   "tie": "#e5453b",
+   "pants": "#2b2f3d",
+   "shoes": "#1f1a24",
+   "stache": "#4a2e1f",
+   "voice": {
+    "voice": "am_fenrir",
+    "pitch": 0.92,
+    "speed": 1.0
+   }
+  },
+  "seller": {
+   "skin": "tan",
+   "hair": "short",
+   "hairColor": "#1f1a24",
+   "shirt": "#ffcf3f",
+   "tie": "#e5453b",
+   "pants": "#5a3820",
+   "shoes": "#1f1a24",
+   "stache": "#1f1a24",
+   "voice": {
+    "voice": "am_fenrir",
+    "pitch": 1.05,
+    "speed": 1.0
+   }
+  },
+  "dog": {
+   "kind": "dog",
+   "scarf": "#e5453b",
+   "voice": {
+    "voice": "am_onyx",
+    "pitch": 0.95,
+    "speed": 1.0
+   }
+  },
+  "cat": {
+   "kind": "cat",
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 0.9,
+    "speed": 1.0
+   }
+  },
+  "cow": {
+   "kind": "cow"
+  },
+  "goose": {
+   "kind": "goose"
+  },
+  "owl": {
+   "kind": "owl"
+  },
+  "hare": {
+   "kind": "hare"
+  },
+  "pigeon": {
+   "kind": "pigeon"
+  },
+  "chicken": {
+   "kind": "chicken"
+  }
+ },
+ "lines": [
+  {
+   "say": "What if you got ten dollars, every time somebody lied to you?",
+   "shots": [
+    {
+     "set": "rays",
+     "cam": {
+      "p": "mid",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "handsup",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "fx": "money",
+     "setopt": {
+      "color": "#59c97a"
+     },
+     "sfx": [
+      "boom",
+      "ding"
+     ],
+     "shake": 0.4,
+     "big": {
+      "text": "$10 PER LIE",
+      "color": "#ffd23f"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Monday. Your teacher says, this test will be fun!",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "prof",
+       "x": -1,
+       "z": 0,
+       "anim": "cheer",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "you",
+       "x": 1.15,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "sleepy",
+        "shock"
+       ],
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      [
+       "ding",
+       2.0
+      ]
+     ],
+     "big": {
+      "text": "+$10",
+      "color": "#59e08a",
+      "size": 170,
+      "t": 2.0
+     }
+    }
+   ]
+  },
+  {
+   "say": "Your friend texts, I'm five minutes away!",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "friend",
+       "x": -0.1,
+       "z": -1,
+       "anim": "lie",
+       "face": "sleepy",
+       "ry": 0,
+       "y": 0.85
+      }
+     ],
+     "objs": [
+      {
+       "o": "bed",
+       "x": 0.1,
+       "z": 0,
+       "ow": 170
+      },
+      {
+       "o": "bubble",
+       "x": 0.6,
+       "z": -1,
+       "y": 2.5,
+       "text": "5 min away!",
+       "scale": 0.9,
+       "oh": 100
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "pop",
+      [
+       "ding",
+       1.5
+      ]
+     ],
+     "big": {
+      "text": "+$10",
+      "color": "#59e08a",
+      "size": 170,
+      "t": 1.5
+     }
+    }
+   ]
+  },
+  {
+   "say": "Grandma says, I'm not mad.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "grandma",
+       "x": 0,
+       "z": 0,
+       "anim": "angry",
+       "face": "angry",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "shake": 0.5,
+     "sfx": [
+      "boom",
+      [
+       "ding",
+       1.0
+      ]
+     ],
+     "big": {
+      "text": "+$10",
+      "color": "#59e08a",
+      "size": 170,
+      "t": 1.0
+     }
+    }
+   ]
+  },
+  {
+   "say": "By lunch, you've made four hundred dollars.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "pull",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "dance",
+       "face": "laugh",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "cash",
+       "x": -1.1,
+       "z": 0.3
+      },
+      {
+       "o": "cash",
+       "x": 1.15,
+       "z": 0.3
+      }
+     ],
+     "fx": "money",
+     "sfx": [
+      "cheer"
+     ],
+     "big": {
+      "text": "$400",
+      "color": "#59e08a"
+     }
+    }
+   ]
+  },
+  {
+   "say": "So you get smart. You visit a used car salesman.",
+   "shots": [
+    {
+     "set": "city",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": [
+        -2.6,
+        -1.3
+       ],
+       "z": 0.5,
+       "anim": "walk",
+       "face": "smug",
+       "ry": 0
+      },
+      {
+       "c": "seller",
+       "x": 1.5,
+       "z": 0,
+       "anim": "wave",
+       "face": "happy",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "car",
+       "x": 0.3,
+       "z": -1.5,
+       "ow": 100
+      }
+     ],
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Barely driven! One owner! Runs like new!",
+   "shots": [
+    {
+     "set": "city",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "seller",
+       "x": 0,
+       "z": 0,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "shake": 0.4,
+     "sfx": [
+      "ding",
+      [
+       "ding",
+       0.8
+      ],
+      [
+       "ding",
+       1.6
+      ]
+     ],
+     "big": {
+      "text": "+$30",
+      "color": "#59e08a",
+      "size": 170
+     }
+    }
+   ],
+   "who": "seller"
+  },
+  {
+   "say": "Then you find the jackpot. TV commercials.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -0.9,
+       "z": 0.3,
+       "anim": "sit",
+       "face": "love",
+       "ry": 20
+      }
+     ],
+     "objs": [
+      {
+       "o": "sofa",
+       "x": -0.9,
+       "z": -0.6,
+       "ow": 130
+      },
+      {
+       "o": "tv",
+       "x": 1.35,
+       "z": 0,
+       "text": "BUY!",
+       "scale": 1.1
+      }
+     ],
+     "time": "night",
+     "fx": "money",
+     "sfx": [
+      "siren",
+      "ding"
+     ],
+     "big": {
+      "text": "JACKPOT!",
+      "color": "#ffd23f"
+     }
+    }
+   ]
+  },
+  {
+   "say": "In one month, you're richer than your whole town.",
+   "shots": [
+    {
+     "set": "beach",
+     "cam": {
+      "p": "wide",
+      "move": "rise"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "proud",
+       "ry": 0,
+       "look_": {
+        "hat": "crown",
+        "cape": "#b5304a"
+       }
+      }
+     ],
+     "objs": [
+      {
+       "o": "moneybag",
+       "x": -1.35,
+       "z": 0.2,
+       "scale": 1.2
+      },
+      {
+       "o": "moneybag",
+       "x": 1.35,
+       "z": 0.2,
+       "scale": 1.2
+      },
+      {
+       "o": "car",
+       "x": 0,
+       "z": -3,
+       "color": "#ffcf3f"
+      }
+     ],
+     "sfx": [
+      "cheer",
+      "sparkle"
+     ],
+     "fx": "sparkle",
+     "big": {
+      "text": "$1,000,000",
+      "color": "#59e08a"
+     }
+    }
+   ]
+  },
+  {
+   "say": "But now, you know. Every single lie.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "neutral",
+        "sad"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "vignette": 0.4,
+     "sfx": [
+      "heartbeat"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Love your haircut! I'm totally fine! Of course I missed you!",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "friend",
+       "x": -1.5,
+       "z": -0.5,
+       "anim": "wave",
+       "face": "happy",
+       "ry": 20
+      },
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0.6,
+       "anim": "cry",
+       "face": "cry",
+       "ry": 0
+      },
+      {
+       "c": "boss",
+       "x": 1.55,
+       "z": -0.5,
+       "anim": "wave",
+       "face": "happy",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "vignette": 0.4,
+     "sfx": [
+      [
+       "ding",
+       0.9
+      ],
+      [
+       "ding",
+       2.0
+      ],
+      [
+       "ding",
+       3.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then your little sister hands you a drawing. You're my favorite person, she says.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "kid",
+       "x": -1.0,
+       "z": 0,
+       "anim": "hold",
+       "face": "love",
+       "ry": 20,
+       "hold": {
+        "o": "paper",
+        "scale": 0.6,
+        "text": "YOU"
+       }
+      },
+      {
+       "c": "you",
+       "x": 1.05,
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "You wait for the sound.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "face",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "freeze",
+       "face": "scared",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "vignette": 0.5,
+     "sfx": [
+      "heartbeat",
+      [
+       "heartbeat",
+       1.0
+      ]
+     ]
+    }
+   ],
+   "post": 0.9
+  },
+  {
+   "say": "Nothing. Not one dollar. And it's the best thing you've heard all year.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "kid",
+       "x": -0.75,
+       "z": 0,
+       "anim": "hug",
+       "face": "love",
+       "ry": 20
+      },
+      {
+       "c": "you",
+       "x": 0.85,
+       "z": 0,
+       "anim": "hug",
+       "face": "love",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "fx": "hearts",
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "So. Would you keep the money? Or switch it off?",
+   "shots": [
+    {
+     "set": "rays",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0.3,
+       "anim": "shrug",
+       "face": "think",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "moneybag",
+       "x": -1.35,
+       "z": 0,
+       "scale": 1.1
+      },
+      {
+       "o": "button",
+       "x": 1.35,
+       "z": 0,
+       "scale": 1.1
+      }
+     ],
+     "setopt": {
+      "color": "#6fc3ff"
+     },
+     "sfx": [
+      "riser"
+     ],
+     "big": {
+      "text": "KEEP IT OR STOP?",
+      "color": "#ffd23f",
+      "size": 120
+     }
+    }
+   ]
+  }
+ ]
+}
