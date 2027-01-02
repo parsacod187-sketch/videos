@@ -1,0 +1,13 @@
+import { T } from './kit.js'; import { MODELS } from './models.js';
+const BG = { 1: ['#bfe6ff', '#8fd06a', '#fff1d8'], 2: ['#ffd9b0', '#f2b36b', '#fff0e0'], 3: ['#d33a4a', '#8a4a2a', '#ffe6c8'], 4: ['#c8f0e4', '#f4e6cf', '#fff6e8'], 5: ['#46406e', '#5d5878', '#e6dcff'] };
+window.setup = async (k, W, Hh) => {
+  const R = window.R ||= new T.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); R.setSize(W, Hh, false); R.shadowMap.enabled = true; R.shadowMap.type = T.PCFSoftShadowMap; R.toneMapping = T.NeutralToneMapping; R.toneMappingExposure = k == 5 ? 1.05 : 1.0;
+  const sc = new T.Scene(), [sky, gr, li] = BG[k]; sc.background = new T.Color(sky); sc.fog = new T.Fog(sky, 9, 17);
+  const es = new T.Scene(); es.background = new T.Color(k == 5 ? '#39365a' : '#8c9096'); const pl = (x, y, z, w, h, c, i) => { const m = new T.Mesh(new T.PlaneGeometry(w, h), new T.MeshBasicMaterial({ color: new T.Color(c).multiplyScalar(i), side: T.DoubleSide })); m.position.set(x, y, z); m.lookAt(0, 0, 0); es.add(m); }; pl(-5, 5, 5, 5, 5, li, 5); pl(6, 3, 2, 3, 6, '#cfe0ff', 2); pl(0, 8, 0, 6, 6, '#ffffff', 2.5); pl(0, -5, 0, 14, 14, k == 5 ? '#6a6690' : '#c9c0b4', .8);
+  const pm = new T.PMREMGenerator(R); sc.environment = pm.fromScene(es, .03).texture; sc.environmentIntensity = k == 5 ? .95 : .7;
+  const sun = new T.DirectionalLight(li, k == 5 ? 2.6 : 2.3); sun.position.set(-4, 7, 6); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -4, right: 4, top: 4, bottom: -2, near: 1, far: 20 }); sun.shadow.radius = 5; sun.shadow.bias = -.0005; sun.shadow.normalBias = .02; const rim = new T.DirectionalLight(k == 5 ? '#a08cff' : '#ffffff', k == 5 ? 1.4 : 2.0); rim.position.set(4, 4, -6); sc.add(sun, rim);
+  const fl = new T.Mesh(new T.CircleGeometry(30, 60), new T.MeshStandardMaterial({ color: gr, roughness: 1 })); fl.rotation.x = -Math.PI / 2; fl.receiveShadow = true; sc.add(fl);
+  const f = [['oma', { 2: -2.15, 4: -2.2 }[k] || -1.8, 0, .2], ['kid', 0, .15, 0], ['tier', k == 2 ? 1.85 : 1.75, .3, -.3]].map(([n, x, z, ry]) => { const c = MODELS[k](n); c.g.position.x = x; c.g.position.z = z; c.g.rotation.y += ry; sc.add(c.g); return c; });
+  const cam = new T.PerspectiveCamera(26, W / Hh, .1, 60); const [cy, cz] = { 1: [1.55, 9.0], 2: [1.1, 9.4], 3: [1.5, 8.7], 4: [1.15, 9.3], 5: [1.72, 9.8] }[k]; cam.position.set(0, cy + .35, cz); cam.lookAt(0, cy, 0); window.shot = t => { f.forEach((c, i) => c.up(t, Math.floor(t / 1.35) % 3 === [0, 1, 2][i] || t === .5)); R.render(sc, cam); return R.domElement.toDataURL('image/jpeg', .93); };
+};
+window.ready = 1;
