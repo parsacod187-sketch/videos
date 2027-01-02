@@ -1,0 +1,402 @@
+{
+ "format": "meme",
+ "title": "In This Town, The Cat Thinks About NOTHING 🐱 #shorts",
+ "topic": "Meme: zoned-out cat stares blankly at dinner while family worries; at three A.M. he sprints screaming through the house, then sits perfectly still",
+ "mood": "silly",
+ "twist": 4,
+ "music_changes": [
+  [
+   4,
+   "chase"
+  ],
+  [
+   6,
+   "silly"
+  ]
+ ],
+ "description": "Everyone asks what the cat is thinking. The answer is: nothing. Until 3 A.M. Tag the one in your house who zooms at three!\n\nOriginal animated take on the zoned-out cat meme. Blocky 3D animation and voices made with AI and code.",
+ "tags": [
+  "shorts",
+  "cat meme",
+  "zoned out cat",
+  "funny cat",
+  "cat zoomies",
+  "3am zoomies",
+  "meme",
+  "funny animals",
+  "animation",
+  "3d animation",
+  "in this town",
+  "blocky animation"
+ ],
+ "caption": "Nothing. Absolutely nothing. 🐱 Tag your 3AM zoomies cat. #catmeme #zoomies #funnycats #shorts #fyp",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c"
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285"
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light"
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8"
+  },
+  "me": {
+   "shirt": "#ff5fa2",
+   "logo": "C",
+   "hair": "pigtails",
+   "hairColor": "#e8c15a",
+   "skin": "light",
+   "pants": "#3a3f55",
+   "shoes": "#ffffff"
+  },
+  "cat": {
+   "kind": "cat",
+   "voice": {
+    "voice": "am_onyx",
+    "pitch": 0.9,
+    "speed": 0.85
+   }
+  }
+ },
+ "publish_at": "2027-01-03T16:00:00Z",
+ "lines": [
+  {
+   "say": "In this town, nobody knows what the cat is thinking. Watch his face.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "cat",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Mittens? Are you okay?",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": -1.2,
+       "z": 0,
+       "anim": "idle",
+       "face": "scared",
+       "ry": 40
+      },
+      {
+       "c": "cat",
+       "x": 1.2,
+       "z": 0.3,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": -40,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "inside"
+    }
+   ],
+   "who": "mom",
+   "post": 0.3
+  },
+  {
+   "say": "Nothing. Absolutely nothing.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "face",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "cat",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "inside"
+    }
+   ],
+   "who": "cat",
+   "pre": 0.4,
+   "post": 0.7
+  },
+  {
+   "say": "He's so calm.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": -1.2,
+       "z": 0,
+       "anim": "idle",
+       "face": "love",
+       "ry": 40
+      },
+      {
+       "c": "cat",
+       "x": 1.2,
+       "z": 0.3,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": -40,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "inside"
+    }
+   ],
+   "who": "baker",
+   "post": 0.4
+  },
+  {
+   "say": "Three A.M.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": -1.6,
+       "z": 0,
+       "anim": "sit",
+       "face": "sleepy",
+       "ry": 30
+      },
+      {
+       "c": "baker",
+       "x": 1.6,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "sleepy",
+       "ry": -30
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      "boom"
+     ],
+     "big": {
+      "text": "3 A.M.",
+      "color": "#ffd23f",
+      "size": 200
+     }
+    }
+   ],
+   "post": 0.2
+  },
+  {
+   "say": "He screamed and sprinted through the whole house!",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "cat",
+       "x": [
+        -2,
+        2
+       ],
+       "z": 0.5,
+       "anim": "run",
+       "face": "evil",
+       "ry": 90
+      },
+      {
+       "c": "mom",
+       "x": -1.8,
+       "z": -0.8,
+       "anim": "scared",
+       "face": "scared",
+       "ry": 30
+      },
+      {
+       "c": "baker",
+       "x": 1.8,
+       "z": -0.8,
+       "anim": "scared",
+       "face": "scared",
+       "ry": -30
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "shake": 0.6,
+     "sfx": [
+      "whoosh",
+      "boom",
+      "siren"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then he sat down. Perfectly still. And stared at the wall.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "cat",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      "tick"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Tag the one who zooms at three!",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": -1.2,
+       "z": 0,
+       "anim": "idle",
+       "face": "sleepy",
+       "ry": 40
+      },
+      {
+       "c": "cat",
+       "x": 1.2,
+       "z": 0.3,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": -40,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "big": {
+      "text": "TAG YOUR CAT",
+      "color": "#ffd23f",
+      "size": 100,
+      "y": 330
+     }
+    }
+   ],
+   "post": 0.4
+  }
+ ]
+}

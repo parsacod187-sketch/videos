@@ -1,0 +1,738 @@
+{
+ "title": "In This Town, Pigeons Count Your Family 🐦 #shorts",
+ "topic": "Pigeons count each household at sunset; one extra person is counted, it's the reflection in the hall mirror, which does not laugh and waves to the pigeons; count goes to six",
+ "mood": "spooky",
+ "twist": 7,
+ "music_changes": [
+  [
+   1,
+   "silly"
+  ],
+  [
+   4,
+   "spooky"
+  ],
+  [
+   7,
+   "silly"
+  ],
+  [
+   8,
+   "spooky"
+  ]
+ ],
+ "silence": [
+  4,
+  8
+ ],
+ "description": "In this town, the pigeons count your family at sunset. They counted five. We are four. Then my reflection waved at them. Would you cover the mirror, or wave back?\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
+ "tags": [
+  "shorts",
+  "inthistown",
+  "in this town",
+  "story",
+  "storytime",
+  "plot twist",
+  "animation",
+  "3d animation",
+  "blocky animation",
+  "cartoon",
+  "funny animals",
+  "fyp",
+  "pigeon",
+  "scary story",
+  "mirror"
+ ],
+ "caption": "The pigeons counted five. We are four. 🐦 A: cover the mirror or B: wave back? #inthistown #story #storytime #plottwist #animation #3danimation #cartoon #fyp #shorts #scarystory",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c"
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285"
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light"
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8"
+  },
+  "me": {
+   "shirt": "#ffcf3f",
+   "logo": "P",
+   "hair": "spiky",
+   "hairColor": "#5a3320",
+   "skin": "light",
+   "pants": "#2f6fd6",
+   "shoes": "#ffffff"
+  },
+  "pg": {
+   "kind": "pigeon"
+  },
+  "pg2": {
+   "kind": "pigeon",
+   "color": "#a7afc2"
+  }
+ },
+ "publish_at": "2027-01-03T14:00:00Z",
+ "lines": [
+  {
+   "say": "In this town, pigeons count your family at sunset! And my house has one extra!",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "zoom"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.6,
+       "anim": "handsup",
+       "face": "shock",
+       "ry": 180
+      },
+      {
+       "c": "pg",
+       "x": -2.3,
+       "z": -0.2,
+       "anim": "idle",
+       "face": "angry",
+       "ry": 30
+      },
+      {
+       "c": "pg2",
+       "x": 2.3,
+       "z": -0.2,
+       "anim": "idle",
+       "face": "angry",
+       "ry": -30
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": 0,
+       "z": -3.2
+      }
+     ],
+     "time": "sunset",
+     "sfx": [
+      "boom",
+      "pop"
+     ],
+     "shake": 0.4,
+     "big": {
+      "text": "FIVE?!"
+     }
+    }
+   ]
+  },
+  {
+   "say": "They left a red feather on our door. It means someone doesn't belong.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "pg",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "angry",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "vignette": 0.4,
+     "sfx": [
+      "ding"
+     ],
+     "big": {
+      "text": "RED FEATHER",
+      "color": "#e5383b",
+      "size": 110
+     }
+    }
+   ]
+  },
+  {
+   "say": "Mom counted us. Dad, Grandma, me, Mom. Four!",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": -2.2,
+       "z": 0,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 30
+      },
+      {
+       "c": "grandma",
+       "x": -0.7,
+       "z": 0.3,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 10
+      },
+      {
+       "c": "me",
+       "x": 0.8,
+       "z": 0.3,
+       "anim": "idle",
+       "face": "happy",
+       "ry": -10
+      },
+      {
+       "c": "mom",
+       "x": 2.3,
+       "z": 0,
+       "anim": "idle",
+       "face": "happy",
+       "ry": -30
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "sfx": [
+      "tick",
+      [
+       "tick",
+       0.4
+      ],
+      [
+       "tick",
+       0.8
+      ],
+      [
+       "tick",
+       1.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "But pigeons never get it wrong. So we searched.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "pg",
+       "x": -1,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 30
+      },
+      {
+       "c": "pg2",
+       "x": 1,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": -30
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "vignette": 0.3
+    },
+    {
+     "set": "cellar",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "creep",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.5,
+     "sfx": [
+      "door"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The attic. The cellar. Under the beds. Nobody.",
+   "shots": [
+    {
+     "set": "cellar",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": -1.6,
+       "z": 0.3,
+       "anim": "creep",
+       "face": "scared",
+       "ry": 30
+      },
+      {
+       "c": "me",
+       "x": 1.4,
+       "z": 0.5,
+       "anim": "creep",
+       "face": "scared",
+       "ry": -30
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.55,
+     "sfx": [
+      "heartbeat"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then the lights went out. And something giggled in the hallway.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": -1,
+       "z": 0,
+       "anim": "scared",
+       "face": "scared",
+       "ry": 30
+      },
+      {
+       "c": "me",
+       "x": 1,
+       "z": 0,
+       "anim": "scared",
+       "face": "scared",
+       "ry": -30
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.75,
+     "flash": 1,
+     "sfx": [
+      "boom",
+      "heartbeat"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "We crept closer. Closer. And there, in the big mirror, stood me. Smiling.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.2,
+       "z": 1.2,
+       "anim": "creep",
+       "face": "scared",
+       "ry": 20
+      }
+     ],
+     "objs": [
+      {
+       "o": "frame",
+       "x": 1.2,
+       "z": -4.6,
+       "y": 4.1,
+       "who": "me",
+       "face": "evil",
+       "scale": 1.15
+      }
+     ],
+     "time": "spooky",
+     "vignette": 0.65,
+     "sfx": [
+      "riser"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Oh! The pigeons counted my reflection! Mystery solved!",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.2,
+       "z": 0.8,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": 30
+      },
+      {
+       "c": "grandma",
+       "x": 0.2,
+       "z": 0.8,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": -10
+      }
+     ],
+     "objs": [
+      {
+       "o": "frame",
+       "x": 1.6,
+       "z": -4.6,
+       "y": 4.1,
+       "who": "me",
+       "face": "neutral",
+       "scale": 1.15
+      }
+     ],
+     "time": "inside",
+     "fx": "confetti",
+     "sfx": [
+      "cheer",
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Everybody laughed. But my reflection didn't.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.3,
+       "z": 0.8,
+       "anim": "laugh",
+       "face": "laugh",
+       "ry": 30
+      }
+     ],
+     "objs": [
+      {
+       "o": "frame",
+       "x": 1.4,
+       "z": -4.6,
+       "y": 4.1,
+       "who": "me",
+       "face": "neutral",
+       "scale": 1.15
+      }
+     ],
+     "time": "inside",
+     "vignette": 0.4,
+     "sfx": [
+      "tick"
+     ]
+    }
+   ],
+   "post": 0.3
+  },
+  {
+   "say": "It just stared at the window. And the pigeons waved at it.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "pg",
+       "x": -1.4,
+       "z": 0.3,
+       "anim": "wave",
+       "face": "happy",
+       "ry": 20
+      },
+      {
+       "c": "pg2",
+       "x": 1.4,
+       "z": 0.3,
+       "anim": "wave",
+       "face": "happy",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "vignette": 0.5,
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then it looked at me. And pointed at the front door.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "frame",
+       "x": 0,
+       "z": -4.6,
+       "y": 4.1,
+       "who": "me",
+       "face": "evil",
+       "scale": 1.15
+      }
+     ],
+     "time": "spooky",
+     "vignette": 0.65,
+     "sfx": [
+      "boom"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Outside, the pigeons started counting again.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "pull"
+     },
+     "actors": [
+      {
+       "c": "pg",
+       "x": -1.4,
+       "z": 0.3,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 30
+      },
+      {
+       "c": "pg2",
+       "x": 1.4,
+       "z": 0.3,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": -30
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": 0,
+       "z": -3.2
+      }
+     ],
+     "time": "night",
+     "vignette": 0.6,
+     "sfx": [
+      "tick",
+      [
+       "tick",
+       0.5
+      ],
+      [
+       "tick",
+       1.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "This time they counted six.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "pg",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.7,
+     "flash": 1,
+     "sfx": [
+      "boom"
+     ],
+     "big": {
+      "text": "SIX.",
+      "color": "#e5383b",
+      "size": 200
+     }
+    }
+   ],
+   "post": 0.4
+  },
+  {
+   "say": "So quick! A, cover the mirror? Or B, wave back?",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0.6,
+       "anim": "shrug",
+       "face": "scared",
+       "ry": 30
+      }
+     ],
+     "objs": [
+      {
+       "o": "frame",
+       "x": 1.5,
+       "z": -4.6,
+       "y": 4.1,
+       "who": "me",
+       "face": "evil",
+       "scale": 1.15
+      }
+     ],
+     "time": "spooky",
+     "vignette": 0.5,
+     "sfx": [
+      "riser"
+     ],
+     "big": {
+      "text": "A or B?",
+      "color": "#ffd23f",
+      "size": 100,
+      "y": 330
+     }
+    }
+   ]
+  }
+ ]
+}

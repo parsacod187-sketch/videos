@@ -1,0 +1,634 @@
+{
+ "title": "In This Town, An Owl Returns Your Forgotten Promises 🦉 #shorts",
+ "topic": "An owl returns every forgotten promise; kid promised at five to visit Grandpa every Sunday; lamps go dark until he goes; Grandpa set the table for two for three years and kept his own promise to wait",
+ "mood": "sweet",
+ "twist": 7,
+ "music_changes": [
+  [
+   1,
+   "sweet"
+  ],
+  [
+   3,
+   "spooky"
+  ],
+  [
+   9,
+   "sweet"
+  ]
+ ],
+ "silence": [
+  3
+ ],
+ "description": "In this town, an owl returns every promise you forgot. Tonight she knocked on my window with one I made at five. Who is waiting for you? A friend, or family?\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
+ "tags": [
+  "shorts",
+  "inthistown",
+  "in this town",
+  "story",
+  "storytime",
+  "plot twist",
+  "animation",
+  "3d animation",
+  "blocky animation",
+  "cartoon",
+  "funny animals",
+  "fyp",
+  "owl",
+  "heartwarming",
+  "sweet story"
+ ],
+ "caption": "The owl brought back a promise I forgot. 🦉 A: a friend or B: family? #inthistown #story #storytime #plottwist #animation #3danimation #cartoon #fyp #shorts #heartwarming",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c"
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285"
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light"
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8"
+  },
+  "me": {
+   "shirt": "#ff8a3d",
+   "logo": "M",
+   "hair": "short",
+   "hairColor": "#2a1c18",
+   "skin": "tan",
+   "pants": "#3a4a6a",
+   "shoes": "#ffffff"
+  },
+  "owl": {
+   "kind": "owl"
+  },
+  "grandpa": {
+   "shirt": "#8a6a4a",
+   "pants": "#4a4a5a",
+   "hair": "bald",
+   "beard": "#dcdcdc",
+   "stache": "#dcdcdc",
+   "glasses": 1,
+   "skin": "light",
+   "voice": {
+    "voice": "am_michael",
+    "pitch": 0.85,
+    "speed": 0.9
+   }
+  }
+ },
+ "publish_at": "2027-01-03T10:00:00Z",
+ "lines": [
+  {
+   "say": "In this town, an owl returns every promise you forgot! And tonight she knocked on my window!",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "zoom"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0,
+       "anim": "scared",
+       "face": "scared",
+       "ry": 40
+      },
+      {
+       "c": "owl",
+       "x": 1.3,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": -50,
+       "noblink": 1,
+       "scale": 1.2
+      }
+     ],
+     "objs": [
+      {
+       "o": "bed",
+       "x": -2.3,
+       "z": -0.6
+      }
+     ],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      "boom",
+      "door"
+     ],
+     "shake": 0.4,
+     "big": {
+      "text": "YOU PROMISED!"
+     }
+    }
+   ]
+  },
+  {
+   "say": "She dropped a tiny paper. In crayon. From when I was five.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "shock",
+       "ry": 0,
+       "hold": {
+        "o": "paper",
+        "text": "I PROMISE",
+        "ink": "#ff8a00",
+        "scale": 0.52,
+        "y": 1.3,
+        "z": 1.15
+       }
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I promise to visit Grandpa. Every single Sunday.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "sad",
+       "ry": 0,
+       "hold": {
+        "o": "paper",
+        "text": "EVERY SUNDAY",
+        "ink": "#ff8a00",
+        "scale": 0.52,
+        "y": 1.3,
+        "z": 1.15
+       }
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      [
+       "wah",
+       0.4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I hadn't gone in three years. The owl blinked. And every lamp in town went out.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "owl",
+       "x": 0,
+       "z": 1,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0,
+       "scale": 1.3,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.75,
+     "flash": 1,
+     "sfx": [
+      "boom"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "She flew ahead. I had to follow, or the lights would stay off.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": [
+        -2,
+        1
+       ],
+       "z": 0.5,
+       "anim": "run",
+       "face": "scared",
+       "ry": 90
+      },
+      {
+       "c": "owl",
+       "x": 1.3,
+       "z": -0.5,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 90
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      "whoosh"
+     ]
+    },
+    {
+     "set": "lake",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": [
+        -1.5,
+        1.5
+       ],
+       "z": 0,
+       "anim": "walk",
+       "face": "sad",
+       "ry": 90
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.5
+    }
+   ]
+  },
+  {
+   "say": "His house was dark. The door was open. Grandpa? Nobody answered.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.8,
+       "anim": "creep",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      "door"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "But the table was set. For two. Two cups of tea.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -2.3,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 50
+      }
+     ],
+     "objs": [
+      {
+       "o": "table",
+       "x": 0.4,
+       "z": -0.4
+      },
+      {
+       "o": "bowl",
+       "x": -0.2,
+       "z": -0.2,
+       "y": 1.46
+      },
+      {
+       "o": "bowl",
+       "x": 1.0,
+       "z": -0.2,
+       "y": 1.46
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "He'd set it every Sunday. For three years. And fell asleep waiting.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "grandpa",
+       "x": 0.4,
+       "z": 0,
+       "anim": "sit",
+       "face": "sleepy",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "table",
+       "x": -1.6,
+       "z": -0.4
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      [
+       "wah",
+       0.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I tiptoed in. I poured the tea. And I sat down.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.1,
+       "z": 0.1,
+       "anim": "sit",
+       "face": "sad",
+       "ry": 40
+      },
+      {
+       "c": "grandpa",
+       "x": 1.2,
+       "z": 0,
+       "anim": "sit",
+       "face": "sleepy",
+       "ry": -40
+      }
+     ],
+     "objs": [
+      {
+       "o": "table",
+       "x": 0,
+       "z": -0.8
+      }
+     ],
+     "time": "inside",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Grandpa opened one eye. You're late, champ. The tea is still warm.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "grandpa",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ],
+   "who": "grandpa"
+  },
+  {
+   "say": "All the lamps in town turned back on. Every single one.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "owl",
+       "x": 0,
+       "z": 1,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 0,
+       "scale": 1.3
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "fx": "sparkle",
+     "sfx": [
+      "sparkle",
+      "cheer"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The owl left one more paper on the table. It was his. It said: I promise to wait.",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "grandpa",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "love",
+       "ry": 0,
+       "hold": {
+        "o": "paper",
+        "text": "I WILL WAIT",
+        "ink": "#3a86ff",
+        "scale": 0.52,
+        "y": 1.3,
+        "z": 1.15
+       }
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "fx": "hearts",
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "So who is waiting for you? A, a friend. Or B, family?",
+   "shots": [
+    {
+     "set": "parlor",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0,
+       "anim": "idle",
+       "face": "love",
+       "ry": 40
+      },
+      {
+       "c": "grandpa",
+       "x": 1.1,
+       "z": 0,
+       "anim": "idle",
+       "face": "happy",
+       "ry": -40
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "fx": "hearts",
+     "big": {
+      "text": "A or B?",
+      "color": "#ffd23f",
+      "size": 100,
+      "y": 330
+     }
+    }
+   ]
+  }
+ ]
+}

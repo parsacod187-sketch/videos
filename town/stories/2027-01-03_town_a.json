@@ -1,0 +1,724 @@
+{
+ "title": "In This Town, The Cow Picks Your Outfit 🐄 #shorts",
+ "topic": "The cow picks everyone's outfit; pajamas mean tomorrow's blizzard, she feels the weather; kid refuses, shirt shrinks, freezes; next outfit is swimsuits",
+ "mood": "silly",
+ "twist": 8,
+ "music_changes": [
+  [
+   3,
+   "chase"
+  ],
+  [
+   6,
+   "spooky"
+  ],
+  [
+   8,
+   "silly"
+  ]
+ ],
+ "silence": [
+  7
+ ],
+ "description": "In this town, the cow picks everyone's outfit, and today she picked pajamas. I said no. Big mistake. What do you wear tomorrow, swimsuit or a boat?\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
+ "tags": [
+  "shorts",
+  "inthistown",
+  "in this town",
+  "story",
+  "storytime",
+  "plot twist",
+  "animation",
+  "3d animation",
+  "blocky animation",
+  "cartoon",
+  "funny animals",
+  "fyp",
+  "cow",
+  "funny story"
+ ],
+ "caption": "The cow picked pajamas. I said no. 🐄 A: swim or B: build a boat? #inthistown #story #storytime #plottwist #animation #3danimation #cartoon #fyp #shorts #funny",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c"
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285"
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light"
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8"
+  },
+  "me": {
+   "shirt": "#7b5cff",
+   "logo": "R",
+   "hair": "spiky",
+   "hairColor": "#222222",
+   "skin": "brown",
+   "pants": "#2b2f3d",
+   "shoes": "#ffffff"
+  },
+  "cow": {
+   "kind": "cow",
+   "scarf": "#e5383b"
+  }
+ },
+ "publish_at": "2027-01-03T08:00:00Z",
+ "lines": [
+  {
+   "say": "In this town, the cow picks everyone's outfit! And today she picked pajamas!",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "zoom"
+     },
+     "actors": [
+      {
+       "c": "cow",
+       "x": 1.2,
+       "z": 0.3,
+       "anim": "point",
+       "face": "smug",
+       "ry": -35,
+       "scale": 1.3
+      },
+      {
+       "c": "baker",
+       "x": -1.1,
+       "z": 0,
+       "anim": "idle",
+       "face": "sleepy",
+       "ry": 30,
+       "look_": {
+        "hat": "beanie"
+       }
+      }
+     ],
+     "objs": [
+      {
+       "o": "slippers",
+       "x": -1.1,
+       "z": 1.0
+      }
+     ],
+     "sfx": [
+      "boom",
+      "pop"
+     ],
+     "shake": 0.4,
+     "big": {
+      "text": "PAJAMAS!"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The baker baked in his nightcap. The teacher taught in slippers.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "sleepy",
+       "ry": 0,
+       "look_": {
+        "hat": "beanie"
+       }
+      }
+     ],
+     "objs": [
+      {
+       "o": "cake",
+       "x": 1.6,
+       "z": 0.3
+      }
+     ],
+     "time": "inside"
+    },
+    {
+     "set": "class",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "teacher",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "sleepy",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "slippers",
+       "x": 0,
+       "z": 1.0
+      }
+     ],
+     "time": "inside",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Only I said no. I wore my best suit. And the cow turned her head. Slowly.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "smug",
+       "ry": 0,
+       "look_": {
+        "hat": "top"
+       }
+      }
+     ],
+     "objs": []
+    },
+    {
+     "set": "street",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "cow",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "evil",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "vignette": 0.5,
+     "sfx": [
+      "boom",
+      [
+       "riser",
+       0.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Her bell went dong! And my suit shrank!",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0,
+       "anim": "scared",
+       "face": "shock",
+       "ry": 30
+      },
+      {
+       "c": "cow",
+       "x": 1.3,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "smug",
+       "ry": -40,
+       "scale": 1.3
+      }
+     ],
+     "objs": [],
+     "shake": 0.8,
+     "flash": 1,
+     "sfx": [
+      "boom",
+      "pop"
+     ],
+     "big": {
+      "text": "DONG!"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Buttons flew everywhere! Pop! Pop! Pop!",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "handsup",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "fx": "confetti",
+     "sfx": [
+      "pop",
+      [
+       "pop",
+       0.5
+      ],
+      [
+       "pop",
+       1.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Everybody laughed. So I ran away. And hid behind a crate.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": -2.6,
+       "z": -1.2,
+       "anim": "laugh",
+       "face": "laugh",
+       "ry": 30
+      },
+      {
+       "c": "teacher",
+       "x": 2.6,
+       "z": -1.2,
+       "anim": "laugh",
+       "face": "laugh",
+       "ry": -30
+      },
+      {
+       "c": "me",
+       "x": [
+        -1,
+        1
+       ],
+       "z": 1.2,
+       "anim": "run",
+       "face": "sad",
+       "ry": 90
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "whoosh"
+     ]
+    },
+    {
+     "set": "yard",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -0.3,
+       "z": 0,
+       "anim": "sit",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "crate",
+       "x": 1.5,
+       "z": -0.6
+      }
+     ],
+     "time": "night"
+    }
+   ]
+  },
+  {
+   "say": "That night, the cow stood in my yard. Staring at the sky.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "cow",
+       "x": 1,
+       "z": 0.3,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": -30,
+       "scale": 1.2
+      },
+      {
+       "c": "me",
+       "x": -1.6,
+       "z": 0.3,
+       "anim": "creep",
+       "face": "scared",
+       "ry": 20
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      "heartbeat"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I looked up too. Snow. In July!",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 10
+      },
+      {
+       "c": "cow",
+       "x": 1.2,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": -30,
+       "scale": 1.2
+      }
+     ],
+     "objs": [],
+     "fx": "snow",
+     "time": "night",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The cow wasn't bossy. She can feel tomorrow's weather!",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "cow",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "fx": "snow",
+     "time": "night",
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Pajamas means snow. Sunglasses means sun. The whole town stayed warm.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": -1.6,
+       "z": 0,
+       "anim": "cheer",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "teacher",
+       "x": 0,
+       "z": 0.2,
+       "anim": "cheer",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "runner",
+       "x": 1.6,
+       "z": 0,
+       "anim": "cheer",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "fx": "snow",
+     "time": "day",
+     "sfx": [
+      "cheer"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And me? I was an ice cube in a tiny shirt.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "freeze",
+       "face": "frozen",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "fx": "snow",
+     "sfx": [
+      "wah"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The cow sighed. And gave me her scarf. It smelled like hay.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.1,
+       "z": 0,
+       "anim": "hold",
+       "face": "love",
+       "ry": 40,
+       "hold": {
+        "o": "scarf",
+        "scale": 0.7,
+        "y": 1.2,
+        "z": 1.1
+       }
+      },
+      {
+       "c": "cow",
+       "x": 1.3,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "smug",
+       "ry": -40,
+       "scale": 1.3
+      }
+     ],
+     "objs": [],
+     "fx": "hearts",
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then I saw tomorrow's outfit. Swimsuits!",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "cow",
+       "x": 0,
+       "z": 0.5,
+       "anim": "point",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "pool",
+       "x": -2.4,
+       "z": -1.4
+      }
+     ],
+     "sfx": [
+      "boom"
+     ],
+     "big": {
+      "text": "SWIMSUITS?!"
+     }
+    }
+   ]
+  },
+  {
+   "say": "So what do we do? A, swim! Or B, build a boat?",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0,
+       "anim": "shrug",
+       "face": "scared",
+       "ry": 15
+      },
+      {
+       "c": "cow",
+       "x": 1.2,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "smug",
+       "ry": -35,
+       "scale": 1.3
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "riser"
+     ],
+     "big": {
+      "text": "A or B?",
+      "color": "#ffd23f",
+      "size": 100,
+      "y": 330
+     }
+    }
+   ]
+  }
+ ]
+}

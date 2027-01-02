@@ -1,0 +1,681 @@
+{
+ "title": "In This Town, Every House Walks At Midnight 🏠 #shorts",
+ "topic": "Every house walks to the lake at midnight; mine never moved because of the fence I built between it and Grandma's house; they are best friends",
+ "mood": "silly",
+ "twist": 10,
+ "music_changes": [
+  [
+   1,
+   "chase"
+  ],
+  [
+   3,
+   "silly"
+  ],
+  [
+   7,
+   "sweet"
+  ]
+ ],
+ "silence": [
+  8
+ ],
+ "description": "In this town, every house goes for a walk at midnight, except mine. Until tonight. Should I take the fence down, or build a bigger one?\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
+ "tags": [
+  "shorts",
+  "inthistown",
+  "in this town",
+  "story",
+  "storytime",
+  "plot twist",
+  "animation",
+  "3d animation",
+  "blocky animation",
+  "cartoon",
+  "funny animals",
+  "fyp",
+  "houses",
+  "funny story",
+  "heartwarming"
+ ],
+ "caption": "My house ran away at midnight. 🏠 A: remove the fence or B: build a bigger one? #inthistown #story #storytime #plottwist #animation #3danimation #cartoon #fyp #shorts #funny",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c"
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285"
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light"
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8"
+  },
+  "me": {
+   "shirt": "#2ec4b6",
+   "logo": "H",
+   "hair": "bun",
+   "hairColor": "#2a1c18",
+   "skin": "light",
+   "pants": "#3a3f55",
+   "shoes": "#ffffff",
+   "lash": 1
+  },
+  "goose": {
+   "kind": "goose",
+   "hat": "cop"
+  }
+ },
+ "publish_at": "2027-01-03T12:00:00Z",
+ "lines": [
+  {
+   "say": "In this town, every house walks at midnight! Except mine. Until tonight!",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "zoom"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.3,
+       "z": 1.5,
+       "anim": "handsup",
+       "face": "scared",
+       "ry": 30
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": 1.6,
+       "z": -1.0
+      }
+     ],
+     "time": "night",
+     "vignette": 0.4,
+     "shake": 0.7,
+     "sfx": [
+      "boom",
+      "thud"
+     ],
+     "big": {
+      "text": "IT MOVED!"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Forty houses stomped down the street. Thump. Thump. Thump.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "goose",
+       "x": 0,
+       "z": 1.2,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 20
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": -2.6,
+       "z": -1.5
+      },
+      {
+       "o": "house",
+       "x": 2.6,
+       "z": -1.5
+      }
+     ],
+     "time": "night",
+     "shake": 0.5,
+     "shakedecay": 0,
+     "sfx": [
+      "thud",
+      [
+       "thud",
+       0.6
+      ],
+      [
+       "thud",
+       1.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Grandma says it's normal. Houses just like to stretch their legs.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "grandma",
+       "x": -0.8,
+       "z": 0.3,
+       "anim": "shrug",
+       "face": "happy",
+       "ry": 30
+      },
+      {
+       "c": "me",
+       "x": 1.2,
+       "z": 0.3,
+       "anim": "idle",
+       "face": "shock",
+       "ry": -30
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "But mine never moved. Not once. Because of the fence I built.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.4,
+       "anim": "idle",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": -2.6,
+       "z": -2.0
+      },
+      {
+       "o": "fence",
+       "x": 0,
+       "z": -0.8
+      },
+      {
+       "o": "house",
+       "x": 2.6,
+       "z": -2.0
+      }
+     ],
+     "time": "sunset",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Tonight the fence cracked. And my house stood up. Right through it!",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.5,
+       "z": 1.4,
+       "anim": "scared",
+       "face": "shock",
+       "ry": 30
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": 1.8,
+       "z": -2.0,
+       "y": [
+        0,
+        0.4
+       ]
+      },
+      {
+       "o": "fence",
+       "x": 0.2,
+       "z": -0.8,
+       "rz": [
+        0,
+        -40
+       ]
+      }
+     ],
+     "time": "night",
+     "shake": 0.9,
+     "flash": 1,
+     "sfx": [
+      "boom",
+      "thud"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I grabbed the door. It was warm. The house was running!",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": [
+        -1,
+        1
+       ],
+       "z": 0,
+       "anim": "run",
+       "face": "scared",
+       "ry": 90
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "shake": 0.4,
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Past the bakery. Past the school. Past one very shocked goose.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "goose",
+       "x": 1.6,
+       "z": 0.4,
+       "anim": "idle",
+       "face": "shock",
+       "ry": -30,
+       "scale": 1.1
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": -2.2,
+       "z": -1.5
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "whoosh",
+      "boing"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "At the lake, all the houses sat in a circle. Quietly. Like friends.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "wide",
+      "move": "pull"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 2.4,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 170
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": -3.2,
+       "z": -2.2
+      },
+      {
+       "o": "house",
+       "x": 3.2,
+       "z": -2.2
+      },
+      {
+       "o": "house",
+       "x": 0,
+       "z": -5
+      }
+     ],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And in the middle sat Grandma's house. Her windows looked so sad.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.6,
+       "z": 1.4,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 40
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": 1.3,
+       "z": -1.6
+      }
+     ],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      [
+       "wah",
+       0.4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "My house walked up to hers. And leaned its roof on hers. Like a hug.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 2.6,
+       "anim": "idle",
+       "face": "love",
+       "ry": 170
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": [
+        -3,
+        -1.5
+       ],
+       "z": -2.2
+      },
+      {
+       "o": "house",
+       "x": 1.5,
+       "z": -2.2
+      }
+     ],
+     "time": "night",
+     "fx": "hearts",
+     "fxat": [
+      0,
+      3,
+      -2
+     ],
+     "sfx": [
+      "sparkle",
+      "thud"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Forty years they sat side by side. Until I built a fence!",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "neutral",
+        "shock"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      "boom"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Oops. I took the fence down. Sorry, house!",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0.4,
+       "anim": "cheer",
+       "face": "happy",
+       "ry": 40
+      }
+     ],
+     "objs": [
+      {
+       "o": "fence",
+       "x": 1.8,
+       "z": -0.8,
+       "rz": [
+        0,
+        -90
+       ]
+      }
+     ],
+     "time": "sunset",
+     "fx": "hearts",
+     "sfx": [
+      "pop",
+      "cheer"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Both houses sighed. Warm air. Yellow windows. Happy.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.8,
+       "anim": "idle",
+       "face": "love",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": -2.2,
+       "z": -2.0
+      },
+      {
+       "o": "house",
+       "x": 2.2,
+       "z": -2.0
+      }
+     ],
+     "time": "sunset",
+     "fx": "hearts",
+     "fxat": [
+      0,
+      3,
+      -2
+     ]
+    }
+   ]
+  },
+  {
+   "say": "But now my house wants a walk every night. A, say yes? Or B, build a bigger fence?",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.4,
+       "anim": "shrug",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "house",
+       "x": 2.4,
+       "z": -2.0
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "riser"
+     ],
+     "big": {
+      "text": "A or B?",
+      "color": "#ffd23f",
+      "size": 100,
+      "y": 330
+     }
+    }
+   ]
+  }
+ ]
+}
