@@ -34,4 +34,4 @@ def main():
     if len(L) != len(st['lines']): bad.append('Zeilen und Zeitleiste passen nicht zusammen')
     if np.mean(score) < .85: bad.append(f'Sprache insgesamt schlecht verstaendlich ({np.mean(score):.2f})')
     [print('HINWEIS', q) for q in warn]; print('FEHLER: ' + '; '.join(bad) if bad else f'TOWN OK ({dur:.1f}s, {lufs} LUFS, Verstaendlichkeit {np.mean(score):.2f})'); sys.exit(bool(bad))
-main()
+if __name__ == '__main__': main()
