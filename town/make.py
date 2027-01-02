@@ -30,7 +30,7 @@ def check(st, names):
         if not l.get('shots'): e.append(f'Zeile {i}: keine shots'); continue
         for s in l['shots']:
             c = s.get('cam', 'full'); c = c if isinstance(c, str) else c.get('p', 'full')
-            for v, ok, nm in ((s.get('set', 'street'), names['sets'], 'set'), (c, names['cams'], 'cam'), (s.get('time'), names['times'], 'time'), (s.get('fx'), names['fx'], 'fx')):
+            for v, ok, nm in ((s.get('set', 'street'), names['sets'], 'set'), (c, names['cams'], 'cam'), (s.get('time'), names['times'], 'time'), *((q, names['fx'], 'fx') for q in (s['fx'] if isinstance(s.get('fx'), list) else [s.get('fx')]))):
                 if v is not None and v not in ok: e.append(f'Zeile {i}: {nm} "{v}" unbekannt, moeglich: {ok}')
             for a in s.get('actors', []):
                 if a['c'] not in cast: e.append(f'Zeile {i}: Figur "{a["c"]}" nicht in cast')
@@ -83,7 +83,7 @@ def main():
     if '--preview' in sys.argv:
         subprocess.run(['rm', '-rf', work + '/pv']); subprocess.run(node + ['preview'], check=True); subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', work + '/pv/%03d.jpg', '-vf', 'scale=480:-1,tile=5x8' if st.get('format') == 'long' else 'scale=240:-1,tile=8x5', work + '/preview%d.jpg'], check=True); return print(work + '/preview1.jpg')
     FPS = 24 if st.get('format') == 'long' else 30; nf = int(total * FPS); import hashlib, concurrent.futures as cf # in Stuecken, nach Abbruch einfach denselben Befehl noch einmal starten
-    sig = hashlib.md5(b''.join(open(x, 'rb').read() for x in (work + '/story.json', tlp, HERE + ('/flat.js' if st.get('engine') == 'flat' else '/town.js')))).hexdigest()[:10]; C = [(a, min(a + 360, nf)) for a in range(0, nf, 360)]
+    sig = hashlib.md5(json.dumps([st['cast'], st.get('format')]).encode() + b''.join(open(x, 'rb').read() for x in (tlp, HERE + ('/flat.js' if st.get('engine') == 'flat' else '/town.js')))).hexdigest()[:10]; C = [(a, min(a + 360, nf)) for a in range(0, nf, 360)]
     def part(c):
         o = f'{work}/c_{sig}_{c[0]:06d}.mp4'
         if not os.path.exists(o): 
@@ -93,6 +93,9 @@ def main():
     with cf.ThreadPoolExecutor(2) as ex: P = list(ex.map(part, C))
     if None in P: sys.exit('Render fehlgeschlagen')
     open(work + '/l.txt', 'w').write(''.join(f'file {os.path.basename(q)}\n' for q in P)); subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-f', 'concat', '-i', work + '/l.txt', '-i', work + '/mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', f'{out}/{slug}.mp4'], check=True)
+    f = f'{out}/{slug}.mp4'
+    if os.path.getsize(f) > 90e6: # GitHub nimmt hoechstens 100 MB: mit passender Datenrate neu packen
+        br = int(86e6 * 8 / total / 1000) - 170; subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', f, '-c:v', 'libx264', '-preset', 'veryfast', '-tune', 'animation', '-crf', '21', '-maxrate', f'{br}k', '-bufsize', f'{br * 3}k', '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart', f + '.klein.mp4'], check=True); os.rename(f + '.klein.mp4', f); print('neu gepackt auf', os.path.getsize(f) // 1000000, 'MB')
     tp = HERE + '/topics.json'; T = json.load(open(tp)) if os.path.exists(tp) else []
     if slug not in [x['slug'] for x in T]: T.append(dict(slug=slug, title=st['title'], topic=st['topic'])); json.dump(T, open(tp, 'w'), indent=1, ensure_ascii=False)
     print('fertig', f'{out}/{slug}.mp4')

@@ -1,0 +1,7684 @@
+{
+ "engine": "flat",
+ "series": "faceless",
+ "format": "long",
+ "narrator": {
+  "voice": "am_michael",
+  "pitch": 1.0
+ },
+ "chapter0": "One minute to midnight",
+ "title": "What If Everyone FORGOT You Every Night For 10 Years?",
+ "topic": "Long what-if: every midnight the whole world forgets you, only the dog knows you; you secretly help the town for ten years; Mia draws your face every night without knowing why; 'nice potato' callback, pancake mom",
+ "mood": "spooky",
+ "twist": 139,
+ "thumb": {
+  "text": "WHO ARE YOU?!",
+  "shot": {
+   "set": "kitchen",
+   "cam": {
+    "p": "mid",
+    "move": "push"
+   },
+   "actors": [
+    {
+     "c": "you",
+     "x": -1.15,
+     "z": 0,
+     "anim": "shrug",
+     "face": "cry",
+     "ry": 0,
+     "noblink": 1
+    },
+    {
+     "c": "mom",
+     "x": 1.15,
+     "z": 0,
+     "anim": "point",
+     "face": "shock",
+     "ry": -20,
+     "noblink": 1
+    }
+   ],
+   "objs": []
+  }
+ },
+ "music_changes": [
+  [
+   9,
+   "silly"
+  ],
+  [
+   15,
+   "chase"
+  ],
+  [
+   18,
+   "sweet"
+  ],
+  [
+   23,
+   "silly"
+  ],
+  [
+   28,
+   "sweet"
+  ],
+  [
+   33,
+   "spooky"
+  ],
+  [
+   38,
+   "silly"
+  ],
+  [
+   47,
+   "sweet"
+  ],
+  [
+   50,
+   "silly"
+  ],
+  [
+   65,
+   "spooky"
+  ],
+  [
+   68,
+   "silly"
+  ],
+  [
+   73,
+   "sweet"
+  ],
+  [
+   82,
+   "spooky"
+  ],
+  [
+   84,
+   "sweet"
+  ],
+  [
+   99,
+   "chase"
+  ],
+  [
+   100,
+   "silly"
+  ],
+  [
+   105,
+   "sweet"
+  ],
+  [
+   113,
+   "silly"
+  ],
+  [
+   117,
+   "sweet"
+  ],
+  [
+   121,
+   "spooky"
+  ],
+  [
+   127,
+   "sweet"
+  ],
+  [
+   137,
+   "spooky"
+  ],
+  [
+   148,
+   "sweet"
+  ],
+  [
+   156,
+   "spooky"
+  ],
+  [
+   159,
+   "silly"
+  ],
+  [
+   160,
+   "sweet"
+  ]
+ ],
+ "silence": [
+  4,
+  135,
+  139,
+  147,
+  157
+ ],
+ "publish_at": "2027-01-04T19:00:00Z",
+ "description": "Every night, at midnight, the whole world forgets you. Your mom. Your teachers. Your best friend. Everyone, except the dog.\n\nWhat would you do with 3,652 first days? This is the story of ten years, two thousand pancakes, one terrible drawing of a pigeon, and a girl with ink on her fingers.\n\nWho is your Mia? Tell me in the comments.\n\nChapters\n0:00 One minute to midnight\n0:32 Day one\n1:14 Day two\n1:58 Week one\n2:37 Month one\n3:30 Year one\n4:21 Year three\n5:07 Year five\n5:58 Year seven\n6:46 Year ten\n\nOriginal story and animation. Made with code and AI voices.",
+ "tags": [
+  "what if",
+  "what if you",
+  "what if everyone forgot you",
+  "animated story",
+  "animation",
+  "story",
+  "storytime",
+  "plot twist",
+  "emotional story",
+  "thought experiment",
+  "time story",
+  "best friend",
+  "funny story",
+  "cartoon",
+  "2d animation"
+ ],
+ "caption": "Every night, everyone forgets you. For ten years.",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1,
+   "voice": {
+    "voice": "am_fenrir",
+    "pitch": 1.0,
+    "speed": 1.0
+   }
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c"
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285"
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light"
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8",
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 1.0,
+    "speed": 1.0
+   }
+  },
+  "you": {
+   "skin": "white",
+   "hair": "tuft",
+   "hairColor": "#1f8a8a",
+   "shirt": "#ff8a2b",
+   "hood": 1,
+   "pants": "#3d4a78",
+   "shoes": "#e5453b",
+   "voice": {
+    "voice": "am_puck",
+    "pitch": 1.0,
+    "speed": 1.0
+   }
+  },
+  "me": {
+   "skin": "white",
+   "hair": "tuft",
+   "hairColor": "#1f8a8a",
+   "shirt": "#ff8a2b",
+   "hood": 1,
+   "pants": "#3d4a78",
+   "shoes": "#e5453b",
+   "voice": {
+    "voice": "am_puck",
+    "pitch": 1.0,
+    "speed": 1.0
+   }
+  },
+  "buffyou": {
+   "skin": "white",
+   "hair": "tuft",
+   "hairColor": "#1f8a8a",
+   "shirt": "#ff8a2b",
+   "hood": 1,
+   "pants": "#3d4a78",
+   "shoes": "#e5453b",
+   "voice": {
+    "voice": "am_puck",
+    "pitch": 1.0,
+    "speed": 1.0
+   },
+   "build": "buff",
+   "sleeveless": 1
+  },
+  "kid": {
+   "skin": "white",
+   "build": "kid",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "shirt": "#ff5fa2",
+   "pants": "#5ec8ff",
+   "lash": 1,
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 1.18,
+    "speed": 1.0
+   }
+  },
+  "friend": {
+   "skin": "brown",
+   "hair": "curly",
+   "hairColor": "#2a1c18",
+   "shirt": "#2ec4b6",
+   "pants": "#2b2f3d",
+   "shoes": "#ffffff",
+   "voice": {
+    "voice": "am_puck",
+    "pitch": 1.05,
+    "speed": 1.0
+   }
+  },
+  "prof": {
+   "skin": "light",
+   "hair": "sides",
+   "hairColor": "#e6e8f0",
+   "glasses": 1,
+   "stache": "#e6e8f0",
+   "shirt": "#8fc7ff",
+   "coat": 1,
+   "pants": "#4a4f63",
+   "shoes": "#3a2a22",
+   "voice": {
+    "voice": "am_onyx",
+    "pitch": 0.95,
+    "speed": 1.0
+   }
+  },
+  "boss": {
+   "skin": "light",
+   "hair": "bald",
+   "belly": 1,
+   "shirt": "#3a3f55",
+   "tie": "#e5453b",
+   "pants": "#2b2f3d",
+   "shoes": "#1f1a24",
+   "stache": "#4a2e1f",
+   "voice": {
+    "voice": "am_fenrir",
+    "pitch": 0.92,
+    "speed": 1.0
+   }
+  },
+  "seller": {
+   "skin": "tan",
+   "hair": "short",
+   "hairColor": "#1f1a24",
+   "shirt": "#ffcf3f",
+   "tie": "#e5453b",
+   "pants": "#5a3820",
+   "shoes": "#1f1a24",
+   "stache": "#1f1a24",
+   "voice": {
+    "voice": "am_fenrir",
+    "pitch": 1.05,
+    "speed": 1.0
+   }
+  },
+  "dog": {
+   "kind": "dog",
+   "scarf": "#e5453b",
+   "voice": {
+    "voice": "am_onyx",
+    "pitch": 0.95,
+    "speed": 1.0
+   }
+  },
+  "cat": {
+   "kind": "cat",
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 0.9,
+    "speed": 1.0
+   }
+  },
+  "cow": {
+   "kind": "cow"
+  },
+  "goose": {
+   "kind": "goose"
+  },
+  "owl": {
+   "kind": "owl"
+  },
+  "hare": {
+   "kind": "hare"
+  },
+  "pigeon": {
+   "kind": "pigeon"
+  },
+  "chicken": {
+   "kind": "chicken"
+  },
+  "mia": {
+   "ink": 1,
+   "skin": "tan",
+   "hair": "bun",
+   "hairColor": "#c4452e",
+   "shirt": "#59b56a",
+   "pants": "#3a4a78",
+   "shoes": "#ffffff",
+   "lash": 1,
+   "voice": {
+    "voice": "af_sky",
+    "pitch": 1.0,
+    "speed": 1.0
+   }
+  },
+  "hero": {
+   "skin": "white",
+   "hair": "tuft",
+   "hairColor": "#1f8a8a",
+   "shirt": "#ff8a2b",
+   "hood": 1,
+   "pants": "#3d4a78",
+   "shoes": "#e5453b",
+   "voice": {
+    "voice": "am_puck",
+    "pitch": 1.0,
+    "speed": 1.0
+   }
+  },
+  "boy": {
+   "skin": "brown",
+   "build": "kid",
+   "hair": "short",
+   "hairColor": "#2a1c18",
+   "shirt": "#4a8fe8",
+   "pants": "#5a3820",
+   "shoes": "#e5453b",
+   "voice": {
+    "voice": "am_puck",
+    "pitch": 1.18,
+    "speed": 1.0
+   }
+  },
+  "gold": {
+   "skin": "light",
+   "hair": "bun",
+   "hairColor": "#e6e8f0",
+   "glasses": 1,
+   "lash": 1,
+   "shirt": "#ff8fb0",
+   "dress": "#ff8fb0",
+   "pants": "#c8708c",
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 0.92,
+    "speed": 1.0
+   }
+  }
+ },
+ "lines": [
+  {
+   "say": "It's eleven fifty nine P.M. You're holding your best friend's hand.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -0.75,
+       "z": 0,
+       "anim": "hold",
+       "face": "sad",
+       "ry": 0
+      },
+      {
+       "c": "mia",
+       "x": 0.75,
+       "z": 0,
+       "anim": "hold",
+       "face": "sad",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "bench",
+       "x": 0,
+       "z": -1.5
+      }
+     ],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      "heartbeat"
+     ],
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "fear"
+  },
+  {
+   "say": "In sixty seconds, she will forget that you ever existed.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "love",
+        "sad"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      [
+       "riser",
+       0.6
+      ]
+     ],
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "say": "So will your mom. So will your teachers. So will everyone you've ever met.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "pull"
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": -2.2,
+       "z": 0,
+       "anim": "idle",
+       "face": "sleepy",
+       "ry": 0
+      },
+      {
+       "c": "prof",
+       "x": -0.75,
+       "z": 0,
+       "anim": "idle",
+       "face": "sleepy",
+       "ry": 0
+      },
+      {
+       "c": "baker",
+       "x": 0.75,
+       "z": 0,
+       "anim": "idle",
+       "face": "sleepy",
+       "ry": 0
+      },
+      {
+       "c": "kid",
+       "x": 2.2,
+       "z": 0,
+       "anim": "idle",
+       "face": "sleepy",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      "tick",
+      [
+       "tick",
+       1
+      ],
+      [
+       "tick",
+       2
+      ]
+     ],
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "say": "This has happened to you three thousand, six hundred and fifty one times.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "tired",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "big": {
+      "text": "3,651 TIMES",
+      "color": "#ff5d6c"
+     },
+     "sfx": [
+      "boom"
+     ],
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "tell"
+  },
+  {
+   "say": "Three. Two. One.",
+   "shots": [
+    {
+     "set": "void",
+     "cam": {
+      "p": "mid",
+      "move": "zoom"
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "clock",
+       "x": 0,
+       "z": 0,
+       "scale": 2
+      }
+     ],
+     "shake": 0.3,
+     "shakedecay": 0,
+     "sfx": [
+      "tick",
+      [
+       "tick",
+       0.7
+      ],
+      [
+       "boom",
+       1.4
+      ]
+     ],
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "fear",
+   "post": 0.3
+  },
+  {
+   "say": "Um. Sorry. Do I know you?",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": 0,
+       "z": 0,
+       "anim": "shrug",
+       "face": "neutral",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      "wah"
+     ],
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "mia",
+   "mood": "tell",
+   "post": 0.3
+  },
+  {
+   "say": "But tonight, something is different. Because her sketchbook just fell open.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -1.3,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "sad",
+        "shock"
+       ],
+       "ry": 20
+      },
+      {
+       "c": "mia",
+       "x": 1.3,
+       "z": 0,
+       "anim": "handsup",
+       "face": "shock",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "sketch",
+       "x": 0,
+       "z": 0.6,
+       "y": [
+        1.2,
+        0
+       ],
+       "rz": [
+        0,
+        200
+       ],
+       "t0": 1.6,
+       "dur": 0.5,
+       "ease": "in"
+      }
+     ],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      [
+       "thud",
+       2.1
+      ],
+      [
+       "riser",
+       0.5
+      ]
+     ],
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "fear"
+  },
+  {
+   "say": "And what's inside changes everything.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "face",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "freeze",
+       "face": "shock",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "flash": 1,
+     "sfx": [
+      "boom"
+     ],
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "fear",
+   "post": 0.3
+  },
+  {
+   "say": "But to understand it, we have to go back. Ten years. To the morning it all began.",
+   "shots": [
+    {
+     "set": "space",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 1,
+       "anim": "fall",
+       "face": "scared",
+       "ry": 0,
+       "scale": [
+        1,
+        0.35
+       ]
+      }
+     ],
+     "objs": [
+      {
+       "o": "clock",
+       "x": -1.7,
+       "z": 0,
+       "y": 1
+      },
+      {
+       "o": "calendar",
+       "x": 1.7,
+       "z": 0,
+       "y": 1
+      }
+     ],
+     "fx": "speed",
+     "sfx": [
+      "whoosh",
+      "riser"
+     ],
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "tell"
+  },
+  {
+   "say": "Day one.",
+   "shots": [
+    {
+     "set": "rays",
+     "cam": {
+      "p": "wide",
+      "move": "zoom"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -1.95,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0
+      },
+      {
+       "c": "dog",
+       "x": 1.9,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "happy",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "calendar",
+       "x": 0,
+       "z": -0.5,
+       "text": "1",
+       "scale": 1.6
+      }
+     ],
+     "setopt": {
+      "color": "#ffb44a"
+     },
+     "sfx": [
+      "boom"
+     ],
+     "flash": 1,
+     "big": {
+      "text": "DAY ONE",
+      "color": "#ffd23f",
+      "size": 150
+     },
+     "hud": {
+      "l": "DAY 1",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "pre": 0.3,
+   "post": 0.5,
+   "mood": "tell"
+  },
+  {
+   "say": "You wake up. It's a completely normal Tuesday.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "cheer",
+       "face": "sleepy",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "bed",
+       "x": 1.2,
+       "z": -1.4
+      }
+     ],
+     "time": "day",
+     "sfx": [
+      "ding"
+     ],
+     "hud": {
+      "l": "DAY 1",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ]
+  },
+  {
+   "say": "You walk into the kitchen. Good morning, Mom!",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": [
+        -2.6,
+        -1.1
+       ],
+       "z": 0,
+       "anim": "walk",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "mom",
+       "x": 1.3,
+       "z": 0,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 20
+      }
+     ],
+     "objs": [
+      {
+       "o": "pancake",
+       "x": 0.35,
+       "z": 0.2
+      }
+     ],
+     "sfx": [
+      "pop"
+     ],
+     "hud": {
+      "l": "DAY 1",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "joy"
+  },
+  {
+   "say": "Aaah! Who are you?!",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": 0,
+       "z": 0,
+       "anim": "handsup",
+       "face": "shock",
+       "ry": -10
+      }
+     ],
+     "objs": [],
+     "shake": 0.9,
+     "flash": 1,
+     "sfx": [
+      "boom",
+      "siren"
+     ],
+     "hud": {
+      "l": "DAY 1",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "mom",
+   "mood": "wow"
+  },
+  {
+   "say": "And then, your own mother throws a pancake at you.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": 1.5,
+       "z": 0,
+       "anim": "punch",
+       "face": "angry",
+       "ry": -20
+      },
+      {
+       "c": "you",
+       "x": -1.5,
+       "z": 0,
+       "anim": "handsup",
+       "face": [
+        "shock",
+        "dead"
+       ],
+       "ry": 0,
+       "faceat": 0.55
+      }
+     ],
+     "objs": [
+      {
+       "o": "pancake",
+       "x": [
+        1.1,
+        -1.4
+       ],
+       "z": 0.5,
+       "y": [
+        1.6,
+        1.9
+       ],
+       "rz": [
+        0,
+        600
+       ],
+       "t0": 0.9,
+       "dur": 0.6,
+       "ease": "lin",
+       "scale": 0.8
+      }
+     ],
+     "sfx": [
+      [
+       "whoosh",
+       0.9
+      ],
+      [
+       "thud",
+       1.5
+      ]
+     ],
+     "hud": {
+      "l": "DAY 1",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "wow"
+  },
+  {
+   "say": "You laugh. She does not laugh. She's calling the police.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -1.2,
+       "z": 0,
+       "anim": "laugh",
+       "face": [
+        "laugh",
+        "scared"
+       ],
+       "ry": 0
+      },
+      {
+       "c": "mom",
+       "x": 1.2,
+       "z": 0,
+       "anim": "phone",
+       "face": "angry",
+       "ry": -20,
+       "hold": {
+        "o": "phone",
+        "scale": 0.5
+       }
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      [
+       "siren",
+       2.0
+      ]
+     ],
+     "hud": {
+      "l": "DAY 1",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ]
+  },
+  {
+   "say": "So you run to school. But your name isn't on the list.",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "prof",
+       "x": -1.2,
+       "z": 0,
+       "anim": "hold",
+       "face": "neutral",
+       "ry": 0,
+       "hold": {
+        "o": "paper",
+        "scale": 0.55
+       }
+      },
+      {
+       "c": "you",
+       "x": [
+        2.8,
+        1.2
+       ],
+       "z": 0,
+       "anim": "run",
+       "face": "scared",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "whoosh"
+     ],
+     "hud": {
+      "l": "DAY 1",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ]
+  },
+  {
+   "say": "I have never seen this child in my entire life.",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "prof",
+       "x": 0,
+       "z": 0,
+       "anim": "shrug",
+       "face": "neutral",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "hud": {
+      "l": "DAY 1",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "prof",
+   "mood": "tell"
+  },
+  {
+   "say": "Your phone has zero contacts. And in every family photo, there's an empty space.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "phone",
+       "face": "sad",
+       "ry": 0,
+       "hold": {
+        "o": "phone",
+        "scale": 0.55,
+        "text": "0"
+       }
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "sfx": [
+      "wah"
+     ],
+     "hud": {
+      "l": "DAY 1",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    },
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": -0.9,
+       "z": 0,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "grandma",
+       "x": 1.9,
+       "z": 0,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "question",
+       "x": 0.55,
+       "z": 0
+      }
+     ],
+     "sfx": [
+      "pop"
+     ],
+     "hud": {
+      "l": "DAY 1",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "say": "By evening, you're sitting on a park bench. In the rain. Alone.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "cry",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "bench",
+       "x": 0,
+       "z": -0.3
+      }
+     ],
+     "fx": "rain",
+     "time": "storm",
+     "sfx": [
+      "wah"
+     ],
+     "hud": {
+      "l": "DAY 1",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "say": "And then, something licks your hand.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": [
+        "cry",
+        "shock"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "fx": "rain",
+     "time": "storm",
+     "sfx": [
+      [
+       "pop",
+       1.0
+      ]
+     ],
+     "hud": {
+      "l": "DAY 1",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "tell"
+  },
+  {
+   "say": "It's your dog. Biscuit. And his tail is going completely crazy!",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "dog",
+       "x": 0.9,
+       "z": 0.2,
+       "anim": "jump",
+       "face": "laugh",
+       "ry": -20
+      },
+      {
+       "c": "you",
+       "x": -0.9,
+       "z": 0,
+       "anim": "handsup",
+       "face": "love",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "fx": [
+      "rain",
+      "hearts"
+     ],
+     "time": "storm",
+     "sfx": [
+      "bark",
+      [
+       "bark",
+       0.8
+      ]
+     ],
+     "hud": {
+      "l": "DAY 1",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "joy"
+  },
+  {
+   "say": "He knows you. Out of everyone in the whole world, only the dog knows you.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "dog",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "love",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "fx": "rain",
+     "time": "storm",
+     "sfx": [
+      "sparkle"
+     ],
+     "hud": {
+      "l": "DAY 1",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "say": "But why? Keep that question in your head. You will need it later.",
+   "shots": [
+    {
+     "set": "rays",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "think",
+       "face": "think",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "question",
+       "x": 1.25,
+       "z": 0,
+       "y": 1.6,
+       "scale": 0.8
+      }
+     ],
+     "setopt": {
+      "color": "#8fa8ff"
+     },
+     "sfx": [
+      "ding"
+     ],
+     "hud": {
+      "l": "DAY 1",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sly"
+  },
+  {
+   "say": "Day two.",
+   "shots": [
+    {
+     "set": "rays",
+     "cam": {
+      "p": "wide",
+      "move": "zoom"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -1.95,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0
+      },
+      {
+       "c": "dog",
+       "x": 1.9,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "happy",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "calendar",
+       "x": 0,
+       "z": -0.5,
+       "text": "2",
+       "scale": 1.6
+      }
+     ],
+     "setopt": {
+      "color": "#6fc3ff"
+     },
+     "sfx": [
+      "boom"
+     ],
+     "flash": 1,
+     "big": {
+      "text": "DAY TWO",
+      "color": "#ffd23f",
+      "size": 150
+     },
+     "hud": {
+      "l": "DAY 2",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "pre": 0.3,
+   "post": 0.5,
+   "mood": "tell"
+  },
+  {
+   "say": "New plan. You ring your own doorbell. And you smile.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -0.8,
+       "z": 0,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "door",
+       "x": 0.9,
+       "z": -0.2,
+       "scale": 1.25
+      }
+     ],
+     "sfx": [
+      "ding",
+      [
+       "ding",
+       0.5
+      ]
+     ],
+     "hud": {
+      "l": "DAY 2",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sly"
+  },
+  {
+   "say": "Hi! I'm your new neighbor!",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "hero",
+       "x": 0,
+       "z": 0,
+       "anim": "wave",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "pop"
+     ],
+     "hud": {
+      "l": "DAY 2",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "hero",
+   "mood": "joy"
+  },
+  {
+   "say": "Oh, how lovely! Come in, come in! Do you like pancakes?",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": 0,
+       "z": 0,
+       "anim": "cheer",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "sparkle"
+     ],
+     "hud": {
+      "l": "DAY 2",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "mom",
+   "mood": "joy"
+  },
+  {
+   "say": "It works! You have breakfast with your own mother. As a stranger.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -1.1,
+       "z": 0,
+       "anim": "eat",
+       "face": "happy",
+       "ry": 0,
+       "hold": {
+        "o": "pancake",
+        "scale": 0.5
+       }
+      },
+      {
+       "c": "mom",
+       "x": 1.1,
+       "z": 0,
+       "anim": "idle",
+       "face": "happy",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "ding"
+     ],
+     "hud": {
+      "l": "DAY 2",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ]
+  },
+  {
+   "say": "And then, she looks out of the window. And says something that breaks you.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "happy",
+        "sad"
+       ],
+       "ry": 0,
+       "look": 1
+      }
+     ],
+     "objs": [],
+     "vignette": 0.35,
+     "hud": {
+      "l": "DAY 2",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "say": "You know, I always wanted to have a kid.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "face",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "vignette": 0.4,
+     "sfx": [
+      "heartbeat"
+     ],
+     "hud": {
+      "l": "DAY 2",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "mom",
+   "mood": "sad",
+   "post": 0.35
+  },
+  {
+   "say": "You want to scream, you do! It's me! But you just ask for more syrup.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "cry",
+        "happy"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "hud": {
+      "l": "DAY 2",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "say": "All day long, she likes you more and more. You cook. You laugh. You dance.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -1.1,
+       "z": 0,
+       "anim": "dance",
+       "face": "laugh",
+       "ry": 0
+      },
+      {
+       "c": "mom",
+       "x": 1.1,
+       "z": 0,
+       "anim": "dance",
+       "face": "laugh",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "fx": "hearts",
+     "sfx": [
+      "cheer"
+     ],
+     "hud": {
+      "l": "DAY 2",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "joy"
+  },
+  {
+   "say": "You feel like family.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "love",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      "sparkle"
+     ],
+     "hud": {
+      "l": "DAY 2",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "mom",
+   "mood": "warm"
+  },
+  {
+   "say": "And then, the clock strikes twelve.",
+   "shots": [
+    {
+     "set": "void",
+     "cam": {
+      "p": "mid",
+      "move": "zoom"
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "clock",
+       "x": 0,
+       "z": 0,
+       "scale": 2
+      }
+     ],
+     "sfx": [
+      "tick",
+      [
+       "tick",
+       0.5
+      ],
+      [
+       "boom",
+       1.2
+      ]
+     ],
+     "hud": {
+      "l": "DAY 2",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "fear",
+   "post": 0.2
+  },
+  {
+   "say": "Aaah! Who are you?!",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": 0,
+       "z": 0,
+       "anim": "handsup",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "shake": 0.9,
+     "flash": 1,
+     "time": "night",
+     "sfx": [
+      "boom",
+      "siren"
+     ],
+     "hud": {
+      "l": "DAY 2",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "mom",
+   "mood": "wow"
+  },
+  {
+   "say": "Pancake. Again.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "freeze",
+       "face": "dead",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "pancake",
+       "x": 0.15,
+       "z": 2,
+       "y": 3.05,
+       "scale": 0.8,
+       "bg": 1
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "thud"
+     ],
+     "hud": {
+      "l": "DAY 2",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "tell",
+   "post": 0.4
+  },
+  {
+   "say": "And now you understand the rule. Every night, at midnight, the whole world forgets you.",
+   "shots": [
+    {
+     "set": "city",
+     "cam": {
+      "p": "wide",
+      "move": "pull"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0.6,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "big": {
+      "text": "MIDNIGHT = RESET",
+      "color": "#ff5d6c"
+     },
+     "sfx": [
+      "boom"
+     ],
+     "hud": {
+      "l": "DAY 2",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "fear"
+  },
+  {
+   "say": "Everybody resets. Everybody, except you. And, for some reason, the dog.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -1,
+       "z": 0,
+       "anim": "shrug",
+       "face": "neutral",
+       "ry": 0
+      },
+      {
+       "c": "dog",
+       "x": 1.2,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "happy",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      "pop"
+     ],
+     "hud": {
+      "l": "DAY 2",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Week one.",
+   "shots": [
+    {
+     "set": "rays",
+     "cam": {
+      "p": "wide",
+      "move": "zoom"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -1.95,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0
+      },
+      {
+       "c": "dog",
+       "x": 1.9,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "happy",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "calendar",
+       "x": 0,
+       "z": -0.5,
+       "text": "7",
+       "scale": 1.6
+      }
+     ],
+     "setopt": {
+      "color": "#59c97a"
+     },
+     "sfx": [
+      "boom"
+     ],
+     "flash": 1,
+     "big": {
+      "text": "WEEK ONE",
+      "color": "#ffd23f",
+      "size": 150
+     },
+     "hud": {
+      "l": "DAY 7",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "pre": 0.3,
+   "post": 0.5,
+   "mood": "tell"
+  },
+  {
+   "say": "At first, it's a nightmare. But then, you realize something.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "think",
+       "face": [
+        "sad",
+        "smug"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      [
+       "ding",
+       2.2
+      ]
+     ],
+     "hud": {
+      "l": "DAY 7",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Nobody remembers anything you do.",
+   "shots": [
+    {
+     "set": "rays",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "pointup",
+       "face": "evil",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "setopt": {
+      "color": "#59c97a"
+     },
+     "sfx": [
+      "boom"
+     ],
+     "hud": {
+      "l": "DAY 7",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sly"
+  },
+  {
+   "say": "You sing in the middle of the street. Terribly. Gone by midnight.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0.4,
+       "anim": "dance",
+       "face": "laugh",
+       "ry": 0,
+       "hold": {
+        "o": "mic",
+        "scale": 0.5
+       }
+      },
+      {
+       "c": "grandma",
+       "x": -2.1,
+       "z": -0.5,
+       "anim": "scared",
+       "face": "shock",
+       "ry": 0
+      },
+      {
+       "c": "boss",
+       "x": 2.1,
+       "z": -0.5,
+       "anim": "scared",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "shake": 0.3,
+     "shakedecay": 0,
+     "sfx": [
+      "wah",
+      [
+       "wah",
+       0.8
+      ]
+     ],
+     "hud": {
+      "l": "DAY 7",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "joy"
+  },
+  {
+   "say": "You wear a shower cap and a cape to school. Gone by midnight!",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -0.9,
+       "z": 0,
+       "anim": "flex",
+       "face": "proud",
+       "ry": 0,
+       "look_": {
+        "cape": "#b5304a",
+        "hat": "chef"
+       }
+      },
+      {
+       "c": "prof",
+       "x": 1.2,
+       "z": 0,
+       "anim": "idle",
+       "face": "shock",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "boing"
+     ],
+     "hud": {
+      "l": "DAY 7",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "joy"
+  },
+  {
+   "say": "You ask the mayor if you can have his hat. He says no.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -1,
+       "z": 0,
+       "anim": "point",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "boss",
+       "x": 1.1,
+       "z": 0,
+       "anim": "angry",
+       "face": "angry",
+       "ry": -20,
+       "look_": {
+        "hat": "top"
+       }
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "wah"
+     ],
+     "hud": {
+      "l": "DAY 7",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The next day, you ask politely. No. With flowers. No. While juggling. No!",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -1,
+       "z": 0,
+       "anim": "hold",
+       "face": "happy",
+       "ry": 0,
+       "hold": {
+        "o": "flower",
+        "scale": 0.8
+       }
+      },
+      {
+       "c": "boss",
+       "x": 1.1,
+       "z": 0,
+       "anim": "shrug",
+       "face": "angry",
+       "ry": -20,
+       "look_": {
+        "hat": "top"
+       }
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "wah",
+      [
+       "wah",
+       1.6
+      ],
+      [
+       "wah",
+       2.9
+      ]
+     ],
+     "big": {
+      "text": "NO. NO. NO.",
+      "color": "#ff5d6c"
+     },
+     "hud": {
+      "l": "DAY 7",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ]
+  },
+  {
+   "say": "On day six, you tell him it's the most beautiful hat in the world. And you get the hat.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -1,
+       "z": 0,
+       "anim": "cheer",
+       "face": "proud",
+       "ry": 0,
+       "look_": {
+        "hat": "top"
+       }
+      },
+      {
+       "c": "boss",
+       "x": 1.1,
+       "z": 0,
+       "anim": "idle",
+       "face": "love",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "fx": "confetti",
+     "sfx": [
+      "cheer",
+      "ding"
+     ],
+     "hud": {
+      "l": "DAY 7",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "joy"
+  },
+  {
+   "say": "You're not being forgotten, you think. You have infinite second chances.",
+   "shots": [
+    {
+     "set": "sky",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "fly",
+       "face": "laugh",
+       "ry": 0,
+       "y": 0.4,
+       "look_": {
+        "hat": "top"
+       }
+      }
+     ],
+     "objs": [],
+     "fx": "speed",
+     "big": {
+      "text": "INFINITE RETRIES",
+      "color": "#59e08a"
+     },
+     "sfx": [
+      "whoosh",
+      "sparkle"
+     ],
+     "hud": {
+      "l": "DAY 7",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "wow"
+  },
+  {
+   "say": "But there's a price. You can't have a job. Because tomorrow, your boss won't know you.",
+   "shots": [
+    {
+     "set": "office",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "boss",
+       "x": 1.1,
+       "z": 0,
+       "anim": "shrug",
+       "face": "neutral",
+       "ry": -20
+      },
+      {
+       "c": "you",
+       "x": -1.1,
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "wah"
+     ],
+     "hud": {
+      "l": "DAY 7",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "tell"
+  },
+  {
+   "say": "You can't have a home. Because every door is a stranger's door.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": [
+        -1.4,
+        1.2
+       ],
+       "z": 0.5,
+       "anim": "walk",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "door",
+       "x": -1.8,
+       "z": -0.4
+      },
+      {
+       "o": "door",
+       "x": 0,
+       "z": -0.4,
+       "color": "#4a8fe8"
+      },
+      {
+       "o": "door",
+       "x": 1.8,
+       "z": -0.4,
+       "color": "#59b56a"
+      }
+     ],
+     "time": "sunset",
+     "hud": {
+      "l": "DAY 7",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "say": "So you sleep in an old tent, behind the park. Just you, and Biscuit.",
+   "shots": [
+    {
+     "set": "forest",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -0.9,
+       "z": 0.3,
+       "anim": "sit",
+       "face": "tired",
+       "ry": 0
+      },
+      {
+       "c": "dog",
+       "x": 0.6,
+       "z": 0.5,
+       "anim": "sit",
+       "face": "sleepy",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "tent",
+       "x": 1.5,
+       "z": -1.2,
+       "scale": 1.3
+      },
+      {
+       "o": "fire",
+       "x": -2.2,
+       "z": 0.3,
+       "scale": 0.8
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "sparkle"
+     ],
+     "hud": {
+      "l": "DAY 7",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "say": "Month one.",
+   "shots": [
+    {
+     "set": "rays",
+     "cam": {
+      "p": "wide",
+      "move": "zoom"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -1.95,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0
+      },
+      {
+       "c": "dog",
+       "x": 1.9,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "happy",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "calendar",
+       "x": 0,
+       "z": -0.5,
+       "text": "31",
+       "scale": 1.6
+      }
+     ],
+     "setopt": {
+      "color": "#ff8fb0"
+     },
+     "sfx": [
+      "boom"
+     ],
+     "flash": 1,
+     "big": {
+      "text": "MONTH ONE",
+      "color": "#ffd23f",
+      "size": 150
+     },
+     "hud": {
+      "l": "DAY 31",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "pre": 0.3,
+   "post": 0.5,
+   "mood": "tell"
+  },
+  {
+   "say": "And then, you meet her. She's sitting in the park. Drawing a pigeon.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": -0.9,
+       "z": 0.1,
+       "anim": "sit",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "pigeon",
+       "x": 1.3,
+       "z": 0.4,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "bench",
+       "x": -0.9,
+       "z": -0.5
+      }
+     ],
+     "sfx": [
+      "sparkle"
+     ],
+     "hud": {
+      "l": "DAY 31",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "say": "The pigeon looks like a potato.",
+   "shots": [
+    {
+     "set": "plain",
+     "cam": {
+      "p": "mid",
+      "move": "zoom"
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "sketch",
+       "x": 0,
+       "z": 0,
+       "what": "potato",
+       "scale": 2.4,
+       "ow": 70
+      }
+     ],
+     "setopt": {
+      "color": "#ffe9c8"
+     },
+     "sfx": [
+      "pop"
+     ],
+     "hud": {
+      "l": "DAY 31",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sly",
+   "post": 0.35
+  },
+  {
+   "say": "Nice potato!",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "hero",
+       "x": 0,
+       "z": 0,
+       "anim": "point",
+       "face": "laugh",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "ding"
+     ],
+     "hud": {
+      "l": "DAY 31",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "hero",
+   "mood": "joy"
+  },
+  {
+   "say": "It's. A. Pigeon.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": 0,
+       "z": 0,
+       "anim": "angry",
+       "face": "angry",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "shake": 0.4,
+     "sfx": [
+      "boom"
+     ],
+     "hud": {
+      "l": "DAY 31",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "mia",
+   "mood": "angry",
+   "post": 0.3
+  },
+  {
+   "say": "Terrible start. But luckily, tomorrow, that never happened.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "shrug",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "whoosh"
+     ],
+     "hud": {
+      "l": "DAY 31",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sly"
+  },
+  {
+   "say": "The next day, you say, wow, what a beautiful pigeon!",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -1,
+       "z": 0,
+       "anim": "cheer",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "mia",
+       "x": 1.1,
+       "z": 0,
+       "anim": "hold",
+       "face": "neutral",
+       "ry": -20,
+       "hold": {
+        "o": "sketch",
+        "what": "potato",
+        "scale": 0.6
+       }
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "ding"
+     ],
+     "hud": {
+      "l": "DAY 31",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "joy"
+  },
+  {
+   "say": "It's a potato.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": 0,
+       "z": 0,
+       "anim": "shrug",
+       "face": "neutral",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "wah"
+     ],
+     "hud": {
+      "l": "DAY 31",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "mia",
+   "mood": "tell",
+   "post": 0.5
+  },
+  {
+   "say": "On day thirty five, you don't say anything. You just sit down, and draw too. Badly.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -0.85,
+       "z": 0.1,
+       "anim": "sit",
+       "face": "think",
+       "ry": 0
+      },
+      {
+       "c": "mia",
+       "x": 0.85,
+       "z": 0.1,
+       "anim": "sit",
+       "face": "think",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "bench",
+       "x": 0,
+       "z": -0.5
+      }
+     ],
+     "hud": {
+      "l": "DAY 31",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ]
+  },
+  {
+   "say": "She looks at your drawing. And she laughs so hard that she cries.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": 0,
+       "z": 0,
+       "anim": "laugh",
+       "face": "laugh",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "fx": "sparkle",
+     "sfx": [
+      "cheer"
+     ],
+     "hud": {
+      "l": "DAY 31",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "joy"
+  },
+  {
+   "say": "You're weird. I like you. What's your name?",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "sparkle"
+     ],
+     "hud": {
+      "l": "DAY 31",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "mia",
+   "mood": "warm"
+  },
+  {
+   "say": "You tell her. And then, she says something strange.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "happy",
+        "neutral"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "hud": {
+      "l": "DAY 31",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "tell"
+  },
+  {
+   "say": "That's funny. I feel like I should know that.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": 0,
+       "z": 0,
+       "anim": "think",
+       "face": "think",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "vignette": 0.25,
+     "sfx": [
+      "riser"
+     ],
+     "hud": {
+      "l": "DAY 31",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "mia",
+   "mood": "tell",
+   "post": 0.3
+  },
+  {
+   "say": "From that day on, every single morning, you meet Mia for the very first time.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -1.1,
+       "z": 0,
+       "anim": "wave",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "mia",
+       "x": 1.1,
+       "z": 0,
+       "anim": "wave",
+       "face": "happy",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "ding"
+     ],
+     "big": {
+      "text": "HI, I'M MIA!",
+      "color": "#59e08a"
+     },
+     "hud": {
+      "l": "DAY 31",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "say": "You learn that she hates raisins. That she's scared of elevators. That she hums when she's happy.",
+   "shots": [
+    {
+     "set": "city",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": -1.2,
+       "z": 0,
+       "anim": "scared",
+       "face": "scared",
+       "ry": 0
+      },
+      {
+       "c": "you",
+       "x": -2.6,
+       "z": 0.1,
+       "anim": "laugh",
+       "face": "laugh",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "elevator",
+       "x": 1.4,
+       "z": -0.4
+      }
+     ],
+     "sfx": [
+      "ding"
+     ],
+     "hud": {
+      "l": "DAY 31",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ]
+  },
+  {
+   "say": "And you notice one more thing. There's always ink on her fingers.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": 0,
+       "z": 0,
+       "anim": "handsup",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "vignette": 0.3,
+     "sfx": [
+      "ding"
+     ],
+     "big": {
+      "text": "INK?",
+      "color": "#8fd0ff"
+     },
+     "hud": {
+      "l": "DAY 31",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "tell"
+  },
+  {
+   "say": "Even early in the morning. Before she has drawn anything at all.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "sleepy",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "vignette": 0.35,
+     "sfx": [
+      "riser"
+     ],
+     "hud": {
+      "l": "DAY 31",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "fear"
+  },
+  {
+   "say": "You never ask her why. You really should have asked.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "think",
+       "face": "think",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "vignette": 0.4,
+     "sfx": [
+      "heartbeat"
+     ],
+     "hud": {
+      "l": "DAY 31",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "fear",
+   "post": 0.3
+  },
+  {
+   "say": "Year one.",
+   "shots": [
+    {
+     "set": "rays",
+     "cam": {
+      "p": "wide",
+      "move": "zoom"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -1.95,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0
+      },
+      {
+       "c": "dog",
+       "x": 1.9,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "happy",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "calendar",
+       "x": 0,
+       "z": -0.5,
+       "text": "365",
+       "scale": 1.6
+      }
+     ],
+     "setopt": {
+      "color": "#b98aff"
+     },
+     "sfx": [
+      "boom"
+     ],
+     "flash": 1,
+     "big": {
+      "text": "YEAR ONE",
+      "color": "#ffd23f",
+      "size": 150
+     },
+     "hud": {
+      "l": "DAY 365",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "pre": 0.3,
+   "post": 0.5,
+   "mood": "tell"
+  },
+  {
+   "say": "After one year, you know this town better than it knows itself.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": [
+        -1.3,
+        1.2
+       ],
+       "z": 0.5,
+       "anim": "walk",
+       "face": "smug",
+       "ry": 0
+      },
+      {
+       "c": "dog",
+       "x": [
+        -2.7,
+        -0.2
+       ],
+       "z": 0.6,
+       "anim": "walk",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "whoosh"
+     ],
+     "hud": {
+      "l": "DAY 365",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sly"
+  },
+  {
+   "say": "You know that the mayor sings in his car. Love songs.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "boss",
+       "x": 0,
+       "z": -0.4,
+       "anim": "dance",
+       "face": "love",
+       "ry": 0,
+       "y": 0.5
+      }
+     ],
+     "objs": [
+      {
+       "o": "car",
+       "x": 0,
+       "z": 0.2,
+       "scale": 1.4
+      }
+     ],
+     "fx": "hearts",
+     "sfx": [
+      "wah"
+     ],
+     "hud": {
+      "l": "DAY 365",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sly"
+  },
+  {
+   "say": "You know that Mrs. Gold's cat isn't lost. He just likes the neighbors more.",
+   "shots": [
+    {
+     "set": "yard",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "cat",
+       "x": -0.9,
+       "z": 0.3,
+       "anim": "sit",
+       "face": "smug",
+       "ry": 0
+      },
+      {
+       "c": "gold",
+       "x": 1.2,
+       "z": 0,
+       "anim": "handsup",
+       "face": "cry",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "wah"
+     ],
+     "hud": {
+      "l": "DAY 365",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Because people tell strangers things, that they would never tell a friend.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.3,
+     "hud": {
+      "l": "DAY 365",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "say": "And you? You are always a stranger.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "sad",
+        "think"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      "heartbeat"
+     ],
+     "hud": {
+      "l": "DAY 365",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "say": "So you start to use it. Not for yourself. For them.",
+   "shots": [
+    {
+     "set": "rays",
+     "cam": {
+      "p": "mid",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "pointup",
+       "face": "proud",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "setopt": {
+      "color": "#ffcf3f"
+     },
+     "sfx": [
+      "boom",
+      "sparkle"
+     ],
+     "hud": {
+      "l": "DAY 365",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "joy"
+  },
+  {
+   "say": "The baker is lonely. And Mrs. Gold always bakes too much cake.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": -1.2,
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 0
+      },
+      {
+       "c": "gold",
+       "x": 1.2,
+       "z": 0,
+       "anim": "hold",
+       "face": "sad",
+       "ry": -20,
+       "hold": {
+        "o": "cake",
+        "scale": 0.6
+       }
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "pop"
+     ],
+     "hud": {
+      "l": "DAY 365",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ]
+  },
+  {
+   "say": "You introduce them. Three weeks later, they run the bakery together.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": -1.1,
+       "z": 0.4,
+       "anim": "cheer",
+       "face": "love",
+       "ry": 0
+      },
+      {
+       "c": "gold",
+       "x": 1.1,
+       "z": 0.4,
+       "anim": "cheer",
+       "face": "love",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "shop",
+       "x": 0,
+       "z": -1.2,
+       "text": "GOLD'S",
+       "scale": 1.3
+      }
+     ],
+     "fx": "hearts",
+     "sfx": [
+      "cheer"
+     ],
+     "hud": {
+      "l": "DAY 365",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "joy"
+  },
+  {
+   "say": "They have no idea that you did it.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "proud",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "hud": {
+      "l": "DAY 365",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "say": "Then there's a little boy, who can't ride a bike. On the first day, he falls.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "boy",
+       "x": 0.2,
+       "z": 0.4,
+       "anim": "sit",
+       "face": "cry",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "bike",
+       "x": -1.3,
+       "z": 0,
+       "rz": 70
+      }
+     ],
+     "sfx": [
+      "thud",
+      "wah"
+     ],
+     "hud": {
+      "l": "DAY 365",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "say": "You come back every day. For two weeks. And every day, he asks who you are.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "boy",
+       "x": 0.1,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "scared",
+       "ry": 0,
+       "y": 0.55
+      },
+      {
+       "c": "you",
+       "x": -1.4,
+       "z": 0.1,
+       "anim": "strain",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "bike",
+       "x": 0.1,
+       "z": 0
+      }
+     ],
+     "sfx": [
+      "pop"
+     ],
+     "hud": {
+      "l": "DAY 365",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ]
+  },
+  {
+   "say": "And then, he rides!",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "boy",
+       "x": [
+        -2.2,
+        2.2
+       ],
+       "z": 0.2,
+       "anim": "sit",
+       "face": "laugh",
+       "ry": 0,
+       "y": 0.55,
+       "ease": "lin"
+      }
+     ],
+     "objs": [
+      {
+       "o": "bike",
+       "x": [
+        -2.2,
+        2.2
+       ],
+       "z": 0,
+       "ease": "lin"
+      }
+     ],
+     "fx": "confetti",
+     "sfx": [
+      "cheer",
+      "whoosh"
+     ],
+     "hud": {
+      "l": "DAY 365",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "wow"
+  },
+  {
+   "say": "He doesn't remember you. But his legs remember.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "happy",
+        "shock"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "big": {
+      "text": "HIS LEGS REMEMBER",
+      "color": "#ffd23f"
+     },
+     "sfx": [
+      "boom"
+     ],
+     "hud": {
+      "l": "DAY 365",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "wow"
+  },
+  {
+   "say": "Wait. People forget who you are. But they don't forget what you changed.",
+   "shots": [
+    {
+     "set": "forest",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "think",
+       "face": "think",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      "riser",
+      "ding"
+     ],
+     "hud": {
+      "l": "DAY 365",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "fear"
+  },
+  {
+   "say": "That thought keeps you awake all night.",
+   "shots": [
+    {
+     "set": "forest",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -0.7,
+       "z": 0.3,
+       "anim": "sit",
+       "face": "shock",
+       "ry": 0
+      },
+      {
+       "c": "dog",
+       "x": 1,
+       "z": 0.4,
+       "anim": "lie",
+       "face": "sleepy",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "tent",
+       "x": 1.7,
+       "z": -1.2,
+       "scale": 1.3
+      }
+     ],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      "heartbeat"
+     ],
+     "hud": {
+      "l": "DAY 365",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Year three.",
+   "shots": [
+    {
+     "set": "rays",
+     "cam": {
+      "p": "wide",
+      "move": "zoom"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -1.95,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0
+      },
+      {
+       "c": "dog",
+       "x": 1.9,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "happy",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "calendar",
+       "x": 0,
+       "z": -0.5,
+       "text": "1095",
+       "scale": 1.6
+      }
+     ],
+     "setopt": {
+      "color": "#7d8fd0"
+     },
+     "sfx": [
+      "boom"
+     ],
+     "flash": 1,
+     "big": {
+      "text": "YEAR THREE",
+      "color": "#ffd23f",
+      "size": 150
+     },
+     "hud": {
+      "l": "DAY 1,095",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "pre": 0.3,
+   "post": 0.5,
+   "mood": "tell"
+  },
+  {
+   "say": "It's your mom's birthday. She's eating dinner alone.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "table",
+       "x": 1.3,
+       "z": 0.1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      "wah"
+     ],
+     "hud": {
+      "l": "DAY 1,095",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "say": "You ring the bell. Hi. Wrong address, I think. But, I have a cake.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -0.9,
+       "z": 0,
+       "anim": "hold",
+       "face": "happy",
+       "ry": 0,
+       "hold": {
+        "o": "cake",
+        "scale": 0.7
+       }
+      }
+     ],
+     "objs": [
+      {
+       "o": "door",
+       "x": 1,
+       "z": -0.2,
+       "scale": 1.25
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "ding"
+     ],
+     "hud": {
+      "l": "DAY 1,095",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "say": "For me? How did you know it's my birthday?",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": 0,
+       "z": 0,
+       "anim": "scared",
+       "face": [
+        "shock",
+        "love"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      "sparkle"
+     ],
+     "hud": {
+      "l": "DAY 1,095",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "mom",
+   "mood": "wow"
+  },
+  {
+   "say": "Lucky guess.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "hero",
+       "x": 0,
+       "z": 0,
+       "anim": "shrug",
+       "face": "cry",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "hud": {
+      "l": "DAY 1,095",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "hero",
+   "mood": "sad",
+   "post": 0.3
+  },
+  {
+   "say": "She hugs you. And for one second, she holds on a little too long.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": -0.72,
+       "z": 0,
+       "anim": "hug",
+       "face": "love",
+       "ry": 0
+      },
+      {
+       "c": "you",
+       "x": 0.72,
+       "z": 0,
+       "anim": "hug",
+       "face": "cry",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "fx": "hearts",
+     "sfx": [
+      "heartbeat"
+     ],
+     "hud": {
+      "l": "DAY 1,095",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "say": "I'm sorry. I don't know why I did that.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "cry",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "hud": {
+      "l": "DAY 1,095",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "mom",
+   "mood": "sad",
+   "post": 0.35
+  },
+  {
+   "say": "That night, you can't do it anymore.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "cry",
+       "face": "cry",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "fx": "rain",
+     "time": "storm",
+     "sfx": [
+      "wah"
+     ],
+     "hud": {
+      "l": "DAY 1,095",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "say": "If nobody remembers you, then nobody can miss you. Right?",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "fx": "rain",
+     "time": "storm",
+     "vignette": 0.4,
+     "hud": {
+      "l": "DAY 1,095",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "say": "So you take Biscuit. And you get on a bus. And you leave.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": [
+        -3.3,
+        -2.6
+       ],
+       "z": 0.9,
+       "anim": "walk",
+       "face": "sad",
+       "ry": 0
+      },
+      {
+       "c": "dog",
+       "x": [
+        -4.6,
+        -3.7
+       ],
+       "z": 1,
+       "anim": "walk",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0.6,
+       "z": -0.4
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "whoosh"
+     ],
+     "hud": {
+      "l": "DAY 1,095",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "say": "In the new city, you don't talk to anyone. For one whole month.",
+   "shots": [
+    {
+     "set": "city",
+     "cam": {
+      "p": "wide",
+      "move": "pull"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": [
+        -1.5,
+        1.4
+       ],
+       "z": 0.5,
+       "anim": "walk",
+       "face": "tired",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "storm",
+     "fx": "rain",
+     "hud": {
+      "l": "DAY 1,126",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ]
+  },
+  {
+   "say": "It's quiet. It's easy. And it's the worst month of your life.",
+   "shots": [
+    {
+     "set": "city",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "tired",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "storm",
+     "fx": "rain",
+     "sfx": [
+      "heartbeat"
+     ],
+     "hud": {
+      "l": "DAY 1,126",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "say": "Then one morning, Biscuit refuses to eat. He just sits there, and stares down the road.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "dog",
+       "x": -0.5,
+       "z": 0.4,
+       "anim": "sit",
+       "face": "sad",
+       "ry": 0,
+       "look": 1
+      },
+      {
+       "c": "you",
+       "x": -2.1,
+       "z": 0.1,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "pizza",
+       "x": 1.3,
+       "z": 0.5,
+       "scale": 0.8
+      }
+     ],
+     "time": "sunset",
+     "sfx": [
+      "wah"
+     ],
+     "hud": {
+      "l": "DAY 1,126",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "say": "Toward home.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "dog",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "sad",
+       "ry": 0,
+       "look": 1
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "vignette": 0.35,
+     "sfx": [
+      "sparkle"
+     ],
+     "hud": {
+      "l": "DAY 1,126",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "warm",
+   "post": 0.4
+  },
+  {
+   "say": "He doesn't understand curses. But he knows where you belong.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -0.75,
+       "z": 0,
+       "anim": "hug",
+       "face": "cry",
+       "ry": 0
+      },
+      {
+       "c": "dog",
+       "x": 0.95,
+       "z": 0.1,
+       "anim": "sit",
+       "face": "love",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "fx": "hearts",
+     "hud": {
+      "l": "DAY 1,126",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "say": "So you go back.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": [
+        -2.4,
+        1.6
+       ],
+       "z": 0.5,
+       "anim": "run",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "dog",
+       "x": [
+        -0.9,
+        3.1
+       ],
+       "z": 0.7,
+       "anim": "run",
+       "face": "laugh",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "fx": "speed",
+     "sfx": [
+      "whoosh",
+      "cheer"
+     ],
+     "hud": {
+      "l": "DAY 1,126",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "joy"
+  },
+  {
+   "say": "Year five.",
+   "shots": [
+    {
+     "set": "rays",
+     "cam": {
+      "p": "wide",
+      "move": "zoom"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -1.95,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0
+      },
+      {
+       "c": "dog",
+       "x": 1.9,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "happy",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "calendar",
+       "x": 0,
+       "z": -0.5,
+       "text": "1826",
+       "scale": 1.6
+      }
+     ],
+     "setopt": {
+      "color": "#ff9a5c"
+     },
+     "sfx": [
+      "boom"
+     ],
+     "flash": 1,
+     "big": {
+      "text": "YEAR FIVE",
+      "color": "#ffd23f",
+      "size": 150
+     },
+     "hud": {
+      "l": "DAY 1,826",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "pre": 0.3,
+   "post": 0.5,
+   "mood": "tell"
+  },
+  {
+   "say": "Now, it's your full time job. The secret helper, that nobody knows.",
+   "shots": [
+    {
+     "set": "city",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "flex",
+       "face": "proud",
+       "ry": 0,
+       "look_": {
+        "cape": "#e5453b"
+       }
+      }
+     ],
+     "objs": [],
+     "fx": "speed",
+     "sfx": [
+      "boom"
+     ],
+     "big": {
+      "text": "SECRET HELPER",
+      "color": "#ffd23f"
+     },
+     "hud": {
+      "l": "DAY 1,826",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "joy"
+  },
+  {
+   "say": "You return lost wallets. You fix the broken swing. You carry the heavy bags.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "gold",
+       "x": 1.3,
+       "z": 0,
+       "anim": "cheer",
+       "face": "love",
+       "ry": -20
+      },
+      {
+       "c": "you",
+       "x": -1,
+       "z": 0,
+       "anim": "lift",
+       "face": "happy",
+       "ry": 0,
+       "hold": {
+        "o": "box",
+        "scale": 1
+       }
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "ding",
+      [
+       "ding",
+       1.3
+      ],
+      [
+       "ding",
+       2.7
+      ]
+     ],
+     "hud": {
+      "l": "DAY 1,826",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ]
+  },
+  {
+   "say": "You tell the mayor that his joke was funny. It was not funny.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -1.1,
+       "z": 0,
+       "anim": "laugh",
+       "face": "laugh",
+       "ry": 0
+      },
+      {
+       "c": "boss",
+       "x": 1.1,
+       "z": 0,
+       "anim": "idle",
+       "face": "love",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "cheer"
+     ],
+     "hud": {
+      "l": "DAY 1,826",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sly"
+  },
+  {
+   "say": "It cost you nothing. And he smiled for the entire day.",
+   "shots": [
+    {
+     "set": "townhall",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "boss",
+       "x": 0,
+       "z": 0,
+       "anim": "dance",
+       "face": "laugh",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "fx": "sparkle",
+     "sfx": [
+      "sparkle"
+     ],
+     "hud": {
+      "l": "DAY 1,826",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "say": "And Mia? By now, she has told you the same secret more than a hundred times.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -0.85,
+       "z": 0.1,
+       "anim": "sit",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "mia",
+       "x": 0.85,
+       "z": 0.1,
+       "anim": "sit",
+       "face": "sad",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "bench",
+       "x": 0,
+       "z": -0.5
+      }
+     ],
+     "time": "sunset",
+     "hud": {
+      "l": "DAY 1,826",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "say": "I want to be an artist. But I'm too scared to show anyone.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "sad",
+       "ry": 0,
+       "hold": {
+        "o": "sketch",
+        "what": "potato",
+        "scale": 0.6
+       }
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "hud": {
+      "l": "DAY 1,826",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "mia",
+   "mood": "sad"
+  },
+  {
+   "say": "You have tried everything. You're so talented! Nope. Just be brave! Nope.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -1,
+       "z": 0,
+       "anim": "cheer",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "mia",
+       "x": 1.1,
+       "z": 0,
+       "anim": "shrug",
+       "face": "sad",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      [
+       "wah",
+       1.9
+      ],
+      [
+       "wah",
+       3.6
+      ]
+     ],
+     "big": {
+      "text": "NOPE.",
+      "color": "#ff5d6c",
+      "t": 1.8
+     },
+     "hud": {
+      "l": "DAY 1,826",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Then one day, you ask a different question. How much for the potato?",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "think",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "ding"
+     ],
+     "hud": {
+      "l": "DAY 1,826",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sly"
+  },
+  {
+   "say": "One dollar? You want to pay me? For this?",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": 0,
+       "z": 0,
+       "anim": "scared",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "boom"
+     ],
+     "hud": {
+      "l": "DAY 1,826",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "mia",
+   "mood": "wow"
+  },
+  {
+   "say": "You give her the dollar. At midnight, she forgets you. Like always.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -1,
+       "z": 0,
+       "anim": "point",
+       "face": "love",
+       "ry": 0,
+       "hold": {
+        "o": "coin",
+        "scale": 0.5
+       }
+      },
+      {
+       "c": "mia",
+       "x": 1.2,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "love",
+        "neutral"
+       ],
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      [
+       "boom",
+       2.2
+      ]
+     ],
+     "hud": {
+      "l": "DAY 1,826",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "say": "But the next morning, there's a dollar bill, taped to her wall.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": -1.2,
+       "z": 0,
+       "anim": "think",
+       "face": "think",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "sketch",
+       "x": 1.1,
+       "z": -0.3,
+       "y": 1.5,
+       "what": "coin",
+       "ws": 0.9,
+       "scale": 1.2
+      }
+     ],
+     "sfx": [
+      "sparkle"
+     ],
+     "hud": {
+      "l": "DAY 1,826",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "wow"
+  },
+  {
+   "say": "I don't know where I got it. But it makes me feel brave.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "proud",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "sparkle"
+     ],
+     "hud": {
+      "l": "DAY 1,826",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "mia",
+   "mood": "warm",
+   "post": 0.3
+  },
+  {
+   "say": "Year seven.",
+   "shots": [
+    {
+     "set": "rays",
+     "cam": {
+      "p": "wide",
+      "move": "zoom"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -1.95,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0
+      },
+      {
+       "c": "dog",
+       "x": 1.9,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "happy",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "calendar",
+       "x": 0,
+       "z": -0.5,
+       "text": "2555",
+       "scale": 1.6
+      }
+     ],
+     "setopt": {
+      "color": "#e06bb0"
+     },
+     "sfx": [
+      "boom"
+     ],
+     "flash": 1,
+     "big": {
+      "text": "YEAR SEVEN",
+      "color": "#ffd23f",
+      "size": 150
+     },
+     "hud": {
+      "l": "DAY 2,555",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "pre": 0.3,
+   "post": 0.5,
+   "mood": "tell"
+  },
+  {
+   "say": "Mia opens her first art show. The whole town is there.",
+   "shots": [
+    {
+     "set": "stage",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": 0,
+       "z": 0,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": 0
+      },
+      {
+       "c": "boss",
+       "x": -2.6,
+       "z": 0.6,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "gold",
+       "x": 2.6,
+       "z": 0.6,
+       "anim": "cheer",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "sketch",
+       "x": -1.35,
+       "z": -0.6,
+       "y": 0.9,
+       "what": "potato",
+       "scale": 1.1
+      },
+      {
+       "o": "sketch",
+       "x": 1.35,
+       "z": -0.6,
+       "y": 0.9,
+       "what": "flower",
+       "ws": 0.7,
+       "scale": 1.1
+      }
+     ],
+     "fx": "confetti",
+     "sfx": [
+      "cheer"
+     ],
+     "hud": {
+      "l": "DAY 2,555",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "joy"
+  },
+  {
+   "say": "You're standing in the very back. Next to the snacks.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -0.6,
+       "z": 0,
+       "anim": "eat",
+       "face": "happy",
+       "ry": 0,
+       "hold": {
+        "o": "pizza",
+        "scale": 0.45
+       }
+      }
+     ],
+     "objs": [
+      {
+       "o": "table",
+       "x": 1.2,
+       "z": 0
+      },
+      {
+       "o": "cake",
+       "x": 1.2,
+       "z": 0.1,
+       "y": 0.95,
+       "scale": 0.7
+      }
+     ],
+     "sfx": [
+      "pop"
+     ],
+     "hud": {
+      "l": "DAY 2,555",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sly"
+  },
+  {
+   "say": "I want to thank my family. And my teachers. And...",
+   "shots": [
+    {
+     "set": "stage",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "happy",
+        "think"
+       ],
+       "ry": 0,
+       "hold": {
+        "o": "mic",
+        "scale": 0.5
+       }
+      }
+     ],
+     "objs": [],
+     "hud": {
+      "l": "DAY 2,555",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "mia",
+   "mood": "joy",
+   "post": 0.2
+  },
+  {
+   "say": "She stops. She looks into the crowd.",
+   "shots": [
+    {
+     "set": "stage",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": 0,
+       "z": 0,
+       "anim": "freeze",
+       "face": "think",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "vignette": 0.4,
+     "sfx": [
+      "heartbeat"
+     ],
+     "hud": {
+      "l": "DAY 2,555",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "fear"
+  },
+  {
+   "say": "I feel like I'm forgetting someone.",
+   "shots": [
+    {
+     "set": "stage",
+     "cam": {
+      "p": "face",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "vignette": 0.45,
+     "sfx": [
+      "heartbeat"
+     ],
+     "hud": {
+      "l": "DAY 2,555",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "mia",
+   "mood": "sad",
+   "post": 0.5
+  },
+  {
+   "say": "You clap. You clap louder than anybody else.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "cheer",
+       "face": "cry",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "fx": "sparkle",
+     "sfx": [
+      "cheer"
+     ],
+     "hud": {
+      "l": "DAY 2,555",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "say": "It's the happiest night of your life. And the saddest. At the same time.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "happy",
+        "sad"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "hud": {
+      "l": "DAY 2,555",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sad"
+  },
+  {
+   "say": "Back in your tent, you finally ask the question again. Why does the dog remember?",
+   "shots": [
+    {
+     "set": "forest",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -0.9,
+       "z": 0.2,
+       "anim": "think",
+       "face": "think",
+       "ry": 0
+      },
+      {
+       "c": "dog",
+       "x": 1.1,
+       "z": 0.3,
+       "anim": "sit",
+       "face": "happy",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "question",
+       "x": 0.1,
+       "z": -0.4,
+       "y": 1.5,
+       "scale": 0.8
+      }
+     ],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      "riser"
+     ],
+     "hud": {
+      "l": "DAY 2,555",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "fear"
+  },
+  {
+   "say": "Is it your smell? You take a bath. He knows you. Is it your voice? You don't speak for a week. He knows you.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -1.1,
+       "z": 0,
+       "anim": "shrug",
+       "face": "tired",
+       "ry": 0
+      },
+      {
+       "c": "dog",
+       "x": 1.1,
+       "z": 0.2,
+       "anim": "jump",
+       "face": "laugh",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "bark",
+      [
+       "bark",
+       2.4
+      ],
+      [
+       "bark",
+       4.6
+      ]
+     ],
+     "hud": {
+      "l": "DAY 2,555",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ]
+  },
+  {
+   "say": "And then, a little girl walks by. And she solves it in five seconds.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "kid",
+       "x": [
+        2.4,
+        0.2
+       ],
+       "z": 0.2,
+       "anim": "walk",
+       "face": "smug",
+       "ry": -20
+      },
+      {
+       "c": "you",
+       "x": -1.5,
+       "z": 0,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "ding"
+     ],
+     "hud": {
+      "l": "DAY 2,555",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "sly"
+  },
+  {
+   "say": "Dogs don't care what your name is. He just knows that you're his.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "kid",
+       "x": 0,
+       "z": 0,
+       "anim": "pointup",
+       "face": "proud",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "sfx": [
+      "sparkle"
+     ],
+     "hud": {
+      "l": "DAY 2,555",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "kid",
+   "mood": "warm"
+  },
+  {
+   "say": "Names live in your head. And your head gets wiped. But the boy's legs. Your mom's hug. The dollar on the wall.",
+   "shots": [
+    {
+     "set": "rays",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "freeze",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "setopt": {
+      "color": "#8f7bff"
+     },
+     "sfx": [
+      "ding",
+      [
+       "ding",
+       2.6
+      ],
+      [
+       "ding",
+       3.9
+      ],
+      [
+       "ding",
+       5.0
+      ]
+     ],
+     "big": {
+      "text": "NOT JUST THE HEAD",
+      "color": "#ffd23f"
+     },
+     "hud": {
+      "l": "DAY 2,555",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "wow"
+  },
+  {
+   "say": "What if they're all still in there? Somewhere?",
+   "shots": [
+    {
+     "set": "city",
+     "cam": {
+      "p": "face",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      "riser"
+     ],
+     "hud": {
+      "l": "DAY 2,555",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "fear",
+   "post": 0.3
+  },
+  {
+   "say": "Year ten.",
+   "shots": [
+    {
+     "set": "rays",
+     "cam": {
+      "p": "wide",
+      "move": "zoom"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -1.95,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0
+      },
+      {
+       "c": "dog",
+       "x": 1.9,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "happy",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "calendar",
+       "x": 0,
+       "z": -0.5,
+       "text": "3652",
+       "scale": 1.6
+      }
+     ],
+     "setopt": {
+      "color": "#ffcf3f"
+     },
+     "sfx": [
+      "boom"
+     ],
+     "flash": 1,
+     "big": {
+      "text": "YEAR TEN",
+      "color": "#ffd23f",
+      "size": 150
+     },
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "pre": 0.3,
+   "post": 0.5,
+   "mood": "tell"
+  },
+  {
+   "say": "It's the last night of the tenth year. You and Mia are sitting under the stars.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "wide",
+      "move": "pull"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -0.85,
+       "z": 0.1,
+       "anim": "sit",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "mia",
+       "x": 0.85,
+       "z": 0.1,
+       "anim": "sit",
+       "face": "happy",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "bench",
+       "x": 0,
+       "z": -0.5
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "sparkle"
+     ],
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "say": "And you decide to tell her everything. The pancakes. The hat. The ten years.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "say": "So at midnight, I'm going to forget you?",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": 0,
+       "z": 0,
+       "anim": "scared",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      "heartbeat"
+     ],
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "mia",
+   "mood": "sad"
+  },
+  {
+   "say": "Yes. Like always.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "hero",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "hero",
+   "mood": "sad"
+  },
+  {
+   "say": "Then why do you keep coming back?",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "face",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "cry",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "mia",
+   "mood": "sad",
+   "post": 0.3
+  },
+  {
+   "say": "Because every single day, I get to meet my best friend.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "face",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "hero",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "sad",
+        "love"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      "sparkle"
+     ],
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "hero",
+   "mood": "warm",
+   "post": 0.5
+  },
+  {
+   "say": "She takes your hand. It's eleven fifty nine.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -0.75,
+       "z": 0,
+       "anim": "hold",
+       "face": "sad",
+       "ry": 0
+      },
+      {
+       "c": "mia",
+       "x": 0.75,
+       "z": 0,
+       "anim": "hold",
+       "face": "sad",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "bench",
+       "x": 0,
+       "z": -1.5
+      }
+     ],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      "heartbeat",
+      [
+       "heartbeat",
+       1.2
+      ]
+     ],
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "fear"
+  },
+  {
+   "say": "Three. Two. One.",
+   "shots": [
+    {
+     "set": "void",
+     "cam": {
+      "p": "mid",
+      "move": "zoom"
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "clock",
+       "x": 0,
+       "z": 0,
+       "scale": 2
+      }
+     ],
+     "shake": 0.3,
+     "shakedecay": 0,
+     "sfx": [
+      "tick",
+      [
+       "tick",
+       0.7
+      ],
+      [
+       "boom",
+       1.4
+      ]
+     ],
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "fear",
+   "post": 0.3
+  },
+  {
+   "say": "Um. Sorry. Do I know you?",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": 0,
+       "z": 0,
+       "anim": "shrug",
+       "face": "neutral",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      "wah"
+     ],
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "mia",
+   "mood": "tell",
+   "post": 0.35
+  },
+  {
+   "say": "And her sketchbook falls open.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -1.3,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "sad",
+        "shock"
+       ],
+       "ry": 0
+      },
+      {
+       "c": "mia",
+       "x": 1.3,
+       "z": 0,
+       "anim": "handsup",
+       "face": "shock",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "sketch",
+       "x": 0,
+       "z": 0.6,
+       "y": [
+        1.2,
+        0
+       ],
+       "rz": [
+        0,
+        200
+       ],
+       "t0": 0.5,
+       "dur": 0.5,
+       "ease": "in"
+      }
+     ],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      [
+       "thud",
+       1.0
+      ]
+     ],
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "fear",
+   "post": 0.3
+  },
+  {
+   "say": "It's a drawing of a face. A round head. Messy hair. An orange hoodie.",
+   "shots": [
+    {
+     "set": "plain",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "portrait",
+       "x": 0,
+       "z": 0,
+       "scale": 2.2,
+       "ow": 70
+      }
+     ],
+     "setopt": {
+      "color": "#e8ddf8"
+     },
+     "vignette": 0.35,
+     "sfx": [
+      "riser"
+     ],
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "fear"
+  },
+  {
+   "say": "It's you.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "face",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "freeze",
+       "face": "shock",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "flash": 1,
+     "shake": 0.5,
+     "sfx": [
+      "boom"
+     ],
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "wow",
+   "post": 0.6
+  },
+  {
+   "say": "You turn the page. You again. And again. And again.",
+   "shots": [
+    {
+     "set": "plain",
+     "cam": {
+      "p": "wide",
+      "move": "left"
+     },
+     "actors": [],
+     "objs": [
+      {
+       "o": "portrait",
+       "x": -1.5,
+       "z": 0,
+       "scale": 1.5,
+       "face": "laugh",
+       "ow": 60
+      },
+      {
+       "o": "portrait",
+       "x": 0,
+       "z": 0,
+       "scale": 1.5,
+       "face": "sad",
+       "ow": 60
+      },
+      {
+       "o": "portrait",
+       "x": 1.5,
+       "z": 0,
+       "scale": 1.5,
+       "face": "smug",
+       "ow": 60
+      }
+     ],
+     "setopt": {
+      "color": "#e8ddf8"
+     },
+     "vignette": 0.35,
+     "sfx": [
+      "whoosh",
+      [
+       "whoosh",
+       1.2
+      ],
+      [
+       "whoosh",
+       2.0
+      ],
+      [
+       "whoosh",
+       2.8
+      ]
+     ],
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "wow"
+  },
+  {
+   "say": "I draw him every night. Right after midnight. I don't know who he is. My hand just knows.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      "heartbeat"
+     ],
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "mia",
+   "mood": "sad",
+   "post": 0.4
+  },
+  {
+   "say": "The ink. That's why there was always ink on her fingers.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": [
+        "shock",
+        "cry"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "big": {
+      "text": "THE INK!",
+      "color": "#8fd0ff"
+     },
+     "sfx": [
+      "ding",
+      "boom"
+     ],
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "wow"
+  },
+  {
+   "say": "She takes you to her studio. And she turns on the light.",
+   "shots": [
+    {
+     "set": "cellar",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": 0.9,
+       "z": 0,
+       "anim": "point",
+       "face": "scared",
+       "ry": -20
+      },
+      {
+       "c": "you",
+       "x": -1,
+       "z": 0,
+       "anim": "idle",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "sfx": [
+      "door",
+      [
+       "click",
+       2.3
+      ]
+     ],
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "fear",
+   "post": 0.2
+  },
+  {
+   "say": "Three thousand drawings. Every wall. Every one of them is you.",
+   "shots": [
+    {
+     "set": "plain",
+     "cam": {
+      "p": "wide",
+      "move": "pull"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 1.2,
+       "anim": "handsup",
+       "face": "shock",
+       "ry": 0,
+       "scale": 0.9
+      }
+     ],
+     "objs": [
+      {
+       "o": "gallery",
+       "x": 0,
+       "z": -0.6,
+       "bg": 1
+      }
+     ],
+     "setopt": {
+      "color": "#ffe3b0"
+     },
+     "flash": 1,
+     "sfx": [
+      "boom",
+      "sparkle"
+     ],
+     "big": {
+      "text": "3,000 DRAWINGS",
+      "color": "#ffd23f"
+     },
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "wow",
+   "post": 0.4
+  },
+  {
+   "say": "Her head forgot you every night. But her hands never did.",
+   "shots": [
+    {
+     "set": "plain",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "cry",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "gallery",
+       "x": 0,
+       "z": -0.6,
+       "bg": 1
+      }
+     ],
+     "setopt": {
+      "color": "#ffe3b0"
+     },
+     "fx": "hearts",
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "warm",
+   "post": 0.3
+  },
+  {
+   "say": "She looks at you. She looks at the wall. And then she whispers two words.",
+   "shots": [
+    {
+     "set": "plain",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": 0,
+       "z": 0,
+       "anim": "scared",
+       "face": [
+        "shock",
+        "love"
+       ],
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "gallery",
+       "x": 0,
+       "z": -0.6,
+       "bg": 1
+      }
+     ],
+     "setopt": {
+      "color": "#ffe3b0"
+     },
+     "sfx": [
+      "heartbeat",
+      [
+       "heartbeat",
+       1.4
+      ]
+     ],
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "mood": "fear",
+   "post": 0.3
+  },
+  {
+   "say": "Nice potato.",
+   "shots": [
+    {
+     "set": "plain",
+     "cam": {
+      "p": "face",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "love",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "gallery",
+       "x": 0,
+       "z": -0.6,
+       "bg": 1
+      }
+     ],
+     "setopt": {
+      "color": "#ffe3b0"
+     },
+     "sfx": [
+      "sparkle"
+     ],
+     "hud": {
+      "l": "DAY 3,652",
+      "r": 0,
+      "rt": "REMEMBER YOU:",
+      "rc": "#ff5d6c"
+     }
+    }
+   ],
+   "who": "mia",
+   "mood": "warm",
+   "post": 0.9
+  },
+  {
+   "say": "She remembers.",
+   "shots": [
+    {
+     "set": "plain",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": -0.74,
+       "z": 0,
+       "anim": "hug",
+       "face": "love",
+       "ry": 0
+      },
+      {
+       "c": "you",
+       "x": 0.74,
+       "z": 0,
+       "anim": "hug",
+       "face": "cry",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "gallery",
+       "x": 0,
+       "z": -0.6,
+       "bg": 1
+      }
+     ],
+     "setopt": {
+      "color": "#ffe3b0"
+     },
+     "fx": [
+      "hearts",
+      "confetti"
+     ],
+     "flash": 1,
+     "sfx": [
+      "cheer",
+      "boom"
+     ],
+     "big": {
+      "text": "SHE REMEMBERS!",
+      "color": "#59e08a"
+     },
+     "hud": {
+      "l": "DAY 3,653",
+      "r": 1,
+      "rt": "REMEMBER YOU:",
+      "rc": "#59e08a"
+     }
+    }
+   ],
+   "mood": "wow",
+   "post": 0.5
+  },
+  {
+   "say": "And then, there's a knock at the door. It's the boy with the bike.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "boy",
+       "x": -0.6,
+       "z": 0.2,
+       "anim": "wave",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "bike",
+       "x": -1.9,
+       "z": 0
+      },
+      {
+       "o": "door",
+       "x": 1.2,
+       "z": -0.2,
+       "scale": 1.2
+      }
+     ],
+     "time": "night",
+     "sfx": [
+      "door"
+     ],
+     "hud": {
+      "l": "DAY 3,653",
+      "r": 1,
+      "rt": "REMEMBER YOU:",
+      "rc": "#59e08a"
+     }
+    }
+   ]
+  },
+  {
+   "say": "I don't know you. But my legs brought me here.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "boy",
+       "x": 0,
+       "z": 0,
+       "anim": "shrug",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      "sparkle"
+     ],
+     "hud": {
+      "l": "DAY 3,653",
+      "r": 1,
+      "rt": "REMEMBER YOU:",
+      "rc": "#59e08a"
+     }
+    }
+   ],
+   "who": "boy",
+   "mood": "warm"
+  },
+  {
+   "say": "The baker, with fresh bread. Mrs. Gold, with the cat. The mayor. Still without his hat.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "baker",
+       "x": -2.3,
+       "z": 0,
+       "anim": "cheer",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "gold",
+       "x": -0.8,
+       "z": 0,
+       "anim": "cheer",
+       "face": "love",
+       "ry": 0
+      },
+      {
+       "c": "boss",
+       "x": 0.8,
+       "z": 0,
+       "anim": "wave",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "cat",
+       "x": 2.3,
+       "z": 0.2,
+       "anim": "sit",
+       "face": "smug",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "fx": "confetti",
+     "sfx": [
+      "cheer"
+     ],
+     "hud": {
+      "l": "DAY 3,653",
+      "r": 5,
+      "rt": "REMEMBER YOU:",
+      "rc": "#59e08a"
+     }
+    }
+   ],
+   "mood": "joy"
+  },
+  {
+   "say": "Nobody can explain it. They all just had this feeling. That they had to come here.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "prof",
+       "x": -1.9,
+       "z": 0,
+       "anim": "shrug",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "kid",
+       "x": 0,
+       "z": 0.2,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": 0
+      },
+      {
+       "c": "grandma",
+       "x": 1.9,
+       "z": 0,
+       "anim": "cheer",
+       "face": "love",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      "sparkle"
+     ],
+     "hud": {
+      "l": "DAY 3,653",
+      "r": 5,
+      "rt": "REMEMBER YOU:",
+      "rc": "#59e08a"
+     }
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "say": "And at the very end of the line, there's your mom. With a plate of pancakes.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": 0.9,
+       "z": 0,
+       "anim": "hold",
+       "face": "sad",
+       "ry": -20,
+       "hold": {
+        "o": "pancake",
+        "scale": 0.7
+       }
+      },
+      {
+       "c": "you",
+       "x": -1.1,
+       "z": 0,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "sfx": [
+      "heartbeat"
+     ],
+     "hud": {
+      "l": "DAY 3,653",
+      "r": 5,
+      "rt": "REMEMBER YOU:",
+      "rc": "#59e08a"
+     }
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "say": "I always make too many. Every morning. For ten years. I think they were for you.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "cry",
+       "ry": 0,
+       "hold": {
+        "o": "pancake",
+        "scale": 0.6
+       }
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "hud": {
+      "l": "DAY 3,653",
+      "r": 5,
+      "rt": "REMEMBER YOU:",
+      "rc": "#59e08a"
+     }
+    }
+   ],
+   "who": "mom",
+   "mood": "warm",
+   "post": 0.5
+  },
+  {
+   "say": "This time, she doesn't throw them.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": -0.74,
+       "z": 0,
+       "anim": "hug",
+       "face": "love",
+       "ry": 0
+      },
+      {
+       "c": "you",
+       "x": 0.74,
+       "z": 0,
+       "anim": "hug",
+       "face": "love",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "fx": "hearts",
+     "sfx": [
+      "sparkle",
+      "cheer"
+     ],
+     "hud": {
+      "l": "DAY 3,653",
+      "r": 5,
+      "rt": "REMEMBER YOU:",
+      "rc": "#59e08a"
+     }
+    }
+   ],
+   "mood": "warm",
+   "post": 0.5
+  },
+  {
+   "say": "But is the curse really broken? The next night, you wait. All together. Eleven fifty nine.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mia",
+       "x": -2,
+       "z": 0,
+       "anim": "scared",
+       "face": "scared",
+       "ry": 0
+      },
+      {
+       "c": "you",
+       "x": -0.6,
+       "z": 0.1,
+       "anim": "scared",
+       "face": "scared",
+       "ry": 0
+      },
+      {
+       "c": "mom",
+       "x": 0.9,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0
+      },
+      {
+       "c": "dog",
+       "x": 2.4,
+       "z": 0.3,
+       "anim": "sit",
+       "face": "happy",
+       "ry": -20
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      "tick",
+      [
+       "tick",
+       1
+      ],
+      [
+       "tick",
+       2
+      ],
+      [
+       "riser",
+       2.4
+      ]
+     ],
+     "hud": {
+      "l": "DAY 3,653",
+      "r": 5,
+      "rt": "REMEMBER YOU:",
+      "rc": "#59e08a"
+     }
+    }
+   ],
+   "mood": "fear"
+  },
+  {
+   "say": "The clock strikes twelve. You close your eyes.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "scared",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      "boom"
+     ],
+     "hud": {
+      "l": "DAY 3,653",
+      "r": 5,
+      "rt": "REMEMBER YOU:",
+      "rc": "#59e08a"
+     }
+    }
+   ],
+   "mood": "fear",
+   "post": 0.6
+  },
+  {
+   "say": "Aaah! Who are you?!",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": 0,
+       "z": 0,
+       "anim": "handsup",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "shake": 0.9,
+     "flash": 1,
+     "time": "night",
+     "sfx": [
+      "boom",
+      "siren"
+     ],
+     "hud": {
+      "l": "DAY 3,653",
+      "r": 5,
+      "rt": "REMEMBER YOU:",
+      "rc": "#59e08a"
+     }
+    }
+   ],
+   "who": "mom",
+   "mood": "wow",
+   "post": 0.7
+  },
+  {
+   "say": "Just kidding!",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": 0,
+       "z": 0,
+       "anim": "laugh",
+       "face": "laugh",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "sfx": [
+      "cheer",
+      "ding"
+     ],
+     "hud": {
+      "l": "DAY 3,653",
+      "r": 5,
+      "rt": "REMEMBER YOU:",
+      "rc": "#59e08a"
+     }
+    }
+   ],
+   "who": "mom",
+   "mood": "joy",
+   "post": 0.5
+  },
+  {
+   "say": "People can forget your name. But what you did for them stays. Even if they never find out that it was you.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "wide",
+      "move": "pull"
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": -1.6,
+       "z": 0,
+       "anim": "wave",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "mia",
+       "x": 0,
+       "z": 0,
+       "anim": "wave",
+       "face": "happy",
+       "ry": 0
+      },
+      {
+       "c": "mom",
+       "x": 1.6,
+       "z": 0,
+       "anim": "wave",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "fx": "sparkle",
+     "sfx": [
+      "sparkle"
+     ],
+     "hud": {
+      "l": "DAY 3,653",
+      "r": 5,
+      "rt": "REMEMBER YOU:",
+      "rc": "#59e08a"
+     }
+    }
+   ],
+   "mood": "warm",
+   "post": 0.3
+  },
+  {
+   "say": "So who is your Mia? Someone changed your life, and has no idea. Tell them. Before midnight.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "you",
+       "x": 0,
+       "z": 0,
+       "anim": "point",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "big": {
+      "text": "WHO IS YOUR MIA?",
+      "color": "#ffd23f"
+     },
+     "sfx": [
+      "ding"
+     ],
+     "hud": {
+      "l": "DAY 3,653",
+      "r": 5,
+      "rt": "REMEMBER YOU:",
+      "rc": "#59e08a"
+     }
+    }
+   ],
+   "mood": "warm",
+   "post": 0.3
+  },
+  {
+   "say": "And Biscuit? Biscuit knew the whole time.",
+   "shots": [
+    {
+     "set": "park",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "dog",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "sfx": [
+      "bark"
+     ],
+     "hud": {
+      "l": "DAY 3,653",
+      "r": 5,
+      "rt": "REMEMBER YOU:",
+      "rc": "#59e08a"
+     }
+    }
+   ],
+   "mood": "sly",
+   "post": 1.3
+  }
+ ]
+}

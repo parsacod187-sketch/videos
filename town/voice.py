@@ -23,7 +23,9 @@ def engine():
     _T = s.OfflineTts(s.OfflineTtsConfig(model=s.OfflineTtsModelConfig(pocket=p, num_threads=2))); return _T
 def heard(x, text):
     global _R; import librosa; _R = _R or C.model(); st = _R.create_stream(); st.accept_waveform(16000, librosa.resample(x, orig_sr=SR, target_sr=16000)); _R.decode_stream(st)
-    return difflib.SequenceMatcher(None, C.norm(text), C.norm(st.result.text), autojunk=False).ratio()
+    a, b = C.norm(text), C.norm(st.result.text)
+    if len(a) <= 3: return 1.0 if difflib.SequenceMatcher(None, ''.join(a), ''.join(b)).ratio() >= .6 and len(x) / SR < .5 + .45 * len(a) else 0.0 # kurze Ausrufe: lautlich vergleichen
+    return difflib.SequenceMatcher(None, a, b, autojunk=False).ratio()
 FACE = dict(happy='joy', laugh='joy', love='warm', sad='sad', cry='sad', scared='fear', frozen='fear', evil='fear', smug='sly', angry='angry', neutral='tell', sleepy='tell')
 def mood_of(l, i, n):
     """Stimmung einer Zeile: Feld mood in der Zeile, sonst aus Gesicht und Szene der ersten Einstellung."""
@@ -66,6 +68,9 @@ def perform(text, voice, mood, pitch=1.0, takes=5):
     y = y / np.sqrt((y[np.abs(y) > .02] ** 2).mean()) * .13 * gain; y[:240] *= np.linspace(0, 1, 240); y[-480:] *= np.linspace(1, 0, 480); np.save(key, y); return y, q, k + 1
 def say(text, voice, speed, pitch, mood):
     """Wie audio.say, aber die ganze Zeile am Stueck und in der Stimmung der Szene. Notfalls alte Stimme."""
+    import hashlib; mk = f"{os.environ.get('TTS_CACHE', '/tmp/tts_cache')}/alt_{hashlib.md5(repr((text, voice, mood, pitch)).encode()).hexdigest()}"
+    if os.path.exists(mk): return A.say(text, voice, speed, pitch)
     y, q, k = perform(text, voice, mood, pitch)
-    if y is None: print('HINWEIS alte Stimme fuer:', text[:50]); return A.say(text, voice, speed, pitch)
+    if y is None: # einmal gescheitert: Entscheidung merken, sonst aendert sich der Ton bei jedem Neustart und alles rendert neu
+        import hashlib; open(f"{os.environ.get('TTS_CACHE', '/tmp/tts_cache')}/alt_{hashlib.md5(repr((text, voice, mood, pitch)).encode()).hexdigest()}", 'w').close(); print('HINWEIS alte Stimme fuer:', text[:50]); return A.say(text, voice, speed, pitch)
     return y, split(y, [x.strip() for x in re.findall(r'[^.!?]+[.!?]+["\']?|[^.!?]+$', text) if re.search(r'\w', x)])
