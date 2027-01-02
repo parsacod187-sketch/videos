@@ -203,6 +203,12 @@
       "pending": 3,
       "uploaded": 0,
       "failed": 0
+    },
+    {
+      "t": "2027-01-02T14:39:09Z",
+      "pending": 5,
+      "uploaded": 0,
+      "failed": 0
     }
   ],
   "events": [
@@ -593,6 +599,11 @@
     },
     {
       "t": "2027-01-02T11:11:11Z",
+      "level": "info",
+      "msg": "Tageslimit erreicht"
+    },
+    {
+      "t": "2027-01-02T14:39:09Z",
       "level": "info",
       "msg": "Tageslimit erreicht"
     }
