@@ -45,9 +45,10 @@ def check(st, names):
     return e, h
 def build(st, work):
     t = .12; parts = []; shots = []; words = []; fx = []; cols = {'me': '#ffffff'}
-    for l in st['lines']:
+    V = None if os.environ.get('TOWN_VOICE') == 'alt' else __import__('voice')
+    for li, l in enumerate(st['lines']):
         who = l.get('who', 'me'); v = {**NAR, **st.get('narrator', {})} if who == 'me' else {'voice': 'am_michael', 'pitch': 1, 'speed': 1.1, **st['cast'][who].get('voice', {})}
-        cols.setdefault(who, PALC[(len(cols) - 1) % 4]); x, sen = A.say(l.get('spoken', l['say']), v['voice'], l.get('speed', v['speed']), v['pitch']); x = x * l.get('gain', 1); pre = l.get('pre', 0); d = len(x) / A.SR; t0 = t; ts = t + pre; parts.append((ts, x)); end = ts + d + l.get('post', .1)
+        cols.setdefault(who, PALC[(len(cols) - 1) % 4]); tx = l.get('spoken', l['say']); sp_ = l.get('speed', v['speed']); x, sen = V.say(tx, v['voice'], sp_, v['pitch'], V.mood_of(l, li, len(st['lines']))) if V else A.say(tx, v['voice'], sp_, v['pitch']); x = x * l.get('gain', 1); pre = l.get('pre', 0); d = len(x) / A.SR; t0 = t; ts = t + pre; parts.append((ts, x)); end = ts + d + l.get('post', .1)
         sp = [q.strip() for q in re.findall(r'[^.!?]+[.!?]+["\']?|[^.!?]+$', l['say']) if re.search(r'\w', q)]; seg = [(a, b, q) for (a, b, _), q in zip(sen, sp)] if len(sp) == len(sen) else [(0, d, l['say'])]
         for a, b, q in seg: # Untertitel je Satz genau auf den Ton gelegt
             ws = A.split_words(q.upper()); wt = np.array([len(w) + 1.5 + (1 if w[-1] in '.,!?' else 0) for w in ws], float); c = np.concatenate([[0], np.cumsum(wt)]) / wt.sum()
