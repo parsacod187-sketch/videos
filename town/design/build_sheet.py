@@ -75,5 +75,12 @@ window.__sheet = async (k, W = 2400, Hh = 900, shot = 'line') => {
 };
 window.__cast = null;
 '''
+blk = HEADBLOCK
+a = "c = hc, r = .1) => head.add(at(box(w, h, dd, c, r), x, y, z));"; assert a in blk
+blk = blk.replace(a, "c = hc, r = K.hairR ?? .1) => head.add(at(box(w, h, dd, c, r), x, y, z));")
+b = "const hair = d.hair || 'short';"; assert b in blk
+blk = blk.replace(b, "const hair = K.noHair ? 'bald' : (d.hair || 'short');")
+kits = open(H + '/kits.js.txt').read().replace('__HEADBLOCK__', blk)
+draft = draft.replace("const mkStyle = (d, k) => STYLES[k] ? personV(d, STYLES[k]) : person(d);", kits + "\nconst mkStyle = (d, k) => KITS[k] ? personK(d, KITS[k]) : STYLES[k] ? personV(d, STYLES[k]) : person(d);")
 out = src.replace("window.NAMES =", draft + "\nwindow.NAMES =", 1)
 open(H + '/../dtown.js', 'w').write(out); print('dtown.js', len(out))

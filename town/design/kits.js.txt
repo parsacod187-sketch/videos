@@ -1,0 +1,78 @@
+// ================= 10 STIL-KITS (personK)
+const CM = {}; const mm = (k, f) => CM[k] ||= f();
+const lamF = c => mm('f' + c, () => new T.MeshLambertMaterial({ color: c, flatShading: true }));
+const phG = (c, s = 90, sp = '#ffffff') => mm('p' + c + s + sp, () => new T.MeshPhongMaterial({ color: c, shininess: s, specular: sp }));
+const jel = c => mm('j' + c, () => new T.MeshPhongMaterial({ color: c, transparent: true, opacity: .8, shininess: 160, specular: '#ffffff' }));
+const toonM = c => mm('t' + c, () => new T.MeshToonMaterial({ color: c }));
+const ell = (rx, ry, rz, c, m) => { const b = ball(.5, c, m); b.scale.set(rx, ry, rz); return b; };
+const cap = (w, h, c, m) => { const r = w / 2, hh = Math.max(h - w, .02), g = new T.Group(); g.add(cyl(r, r, hh, c, 14, m), at(ball(r, c, m), 0, hh / 2, 0), at(ball(r, c, m), 0, -hh / 2, 0)); return g; };
+const MB = new T.MeshBasicMaterial({ color: '#8fe3ff' });
+const lowp = (geo, c) => { const m = new T.Mesh(geo, lamF(c)); m.castShadow = m.receiveShadow = true; return m; };
+function outline(g, col, s) { const ms = []; g.traverse(m => { if (m.isMesh && m.geometry.type !== 'PlaneGeometry' && !m.userData.noOutline) ms.push(m); }); ms.forEach(m => { const o = new T.Mesh(m.geometry, new T.MeshBasicMaterial({ color: col, side: T.BackSide })); o.scale.setScalar(s); o.userData.noOutline = 1; o.castShadow = false; m.add(o); }); }
+const KITS = {
+  K1: { name: '1  VOXEL-KLOETZCHEN (harte Kanten, Pixel-Raster)', P: { head: 1, leg: 1, torsoH: 1.2, torsoW: 1.2, torsoD: .7, limb: .5, arm: 1.15, shoeH: .3, handH: .4 }, hairR: 0, faceZ: .537,
+    torso: (c, W, H, D) => box(W, H, D, c, 0), seg: (w, h, c) => box(w, h, w * 1.02, c, 0), hand: (w, h, sk) => box(w * 1.05, h, w * 1.05, sk, 0), foot: (w, h, s) => at(box(w * 1.1, h, w * 1.6, s, 0), 0, 0, .12),
+    head: (hd, sk) => { hd.add(at(box(1.16, 1.08, 1.06, sk, 0), 0, .56, 0)); },
+    post: g => g.traverse(m => { if (m.isMesh && m.geometry.type === 'BoxGeometry') m.add(new T.LineSegments(new T.EdgesGeometry(m.geometry), new T.LineBasicMaterial({ color: '#000000', transparent: true, opacity: .4 }))); }) },
+  K2: { name: '2  KNETFIGUR (Knetgummi, Birnenkoerper, dicke Nase)', P: { head: 1.3, leg: .7, torsoH: 1.15, torsoW: 1.2, torsoD: .95, limb: .44, arm: .85, shoeH: .34, handH: .38 }, faceZ: .585, hairR: .3,
+    torso: (c, W, H, D) => ell(W * 1.02, H * 1.05, D * 1.05, c), seg: (w, h, c) => cap(w, h, c), hand: (w, h, sk) => { const g = new T.Group(); g.add(ball(w * .75, sk), at(ball(w * .3, sk), w * .62, -h * .1, w * .3)); return g; }, foot: (w, h, s) => at(ell(w * 1.5, h * 1.35, w * 2.1, s), 0, 0, .18),
+    head: (hd, sk) => { hd.add(at(ell(1.28, 1.2, 1.14, sk), 0, .56, 0), at(ball(.17, sk === SKIN.light ? '#eba58a' : sk), 0, .43, .6), at(ball(.2, sk), -.66, .5, 0), at(ball(.2, sk), .66, .5, 0)); } },
+  K3: { name: '3  PAPIER-AUFSTELLER (flache Pappfiguren mit weissem Rand)', P: { head: 1, leg: 1, torsoH: 1.15, torsoW: 1.1, torsoD: .09, limb: .4, arm: 1.1, shoeH: .28, handH: .4 }, faceZ: .537, hairR: .04, flatHead: .12,
+    torso: (c, W, H, D) => box(W, H, .09, c, .05), seg: (w, h, c) => box(w, h, .08, c, .04), hand: (w, h, sk) => box(w * 1.05, h, .08, sk, .05), foot: (w, h, s) => at(box(w * 1.5, h, .08, s, .05), 0, 0, .04),
+    head: (hd, sk) => { hd.add(at(box(1.16, 1.08, 1.06, sk, .12), 0, .56, 0)); },
+    post: g => outline(g, '#ffffff', 1.12) },
+  K4: { name: '4  ROBOTER (Metall, Visier, Antenne, Gelenkkugeln)', P: { head: 1.05, leg: .9, torsoH: 1.25, torsoW: 1.1, torsoD: .8, limb: .3, arm: 1.05, shoeH: .3, handH: .3, neck: .1 }, faceZ: .55, noHair: 1,
+    torso: (c, W, H, D) => { const g = new T.Group(); g.add(box(W, H, D, '#c4ccd8', .1, phG('#c4ccd8', 100)), at(box(W * .72, H * .5, .06, c, .04, phG(c, 60)), 0, .08, D / 2 + .02)); ['#ff4d4d', '#ffd23f', '#4dff88'].forEach((k, i) => g.add(at(ball(.06, k), (i - 1) * .22, -H * .3, D / 2 + .04))); return g; },
+    seg: (w, h, c) => cyl(w * .5, w * .5, h, c, 14, phG(c, 80)), hand: (w, h) => { const g = new T.Group(); g.add(ball(w * .5, '#4a5162', phG('#4a5162', 60)), at(box(w * .22, h * .6, w * .3, '#4a5162', .03, phG('#4a5162', 60)), -w * .22, -h * .3, .05), at(box(w * .22, h * .6, w * .3, '#4a5162', .03, phG('#4a5162', 60)), w * .22, -h * .3, .05)); return g; },
+    foot: (w, h, s) => { const g = new T.Group(); g.add(box(w * 1.2, h, w * 1.7, '#4a5162', .06, phG('#4a5162', 60)), at(box(w * 1.22, h * .3, w * 1.72, s, .03, phG(s, 60)), 0, h * .3, 0)); g.position.z = .1; return g; },
+    joint: w => ball(w * .58, '#4a5162', phG('#4a5162', 60)),
+    head: hd => { hd.add(at(box(1.16, 1.0, 1.0, '#c4ccd8', .12, phG('#c4ccd8', 100)), 0, .52, 0), at(box(1.0, .62, .05, '#8fe3ff', .08, MB), 0, .55, .51), at(cyl(.03, .03, .34, '#4a5162', 8), 0, 1.2, 0), at(ball(.1, '#ff4d4d'), 0, 1.42, 0)); [-1, 1].forEach(s => { const b = at(cyl(.1, .1, .18, '#4a5162', 12), s * .62, .5, 0); b.rotation.z = Math.PI / 2; hd.add(b); }); } },
+  K5: { name: '5  LOW-POLY KRISTALL (Facetten, Sechskant-Koerper)', P: { head: 1.05, leg: 1, torsoH: 1.2, torsoW: 1.1, torsoD: .8, limb: .46, arm: 1.15, shoeH: .3, handH: .4 }, faceZ: .56, hairR: 0,
+    torso: (c, W, H, D) => { const m = lowp(new T.CylinderGeometry(W * .62, W * .5, H, 6), c); m.scale.z = D / W; return m; }, seg: (w, h, c) => lowp(new T.CylinderGeometry(w * .5, w * .38, h, 5), c),
+    hand: (w, h, sk) => lowp(new T.OctahedronGeometry(w * .58, 0), sk), foot: (w, h, s) => { const m = lowp(new T.CylinderGeometry(w * .5, w * .72, h, 4), s); m.rotation.y = Math.PI / 4; m.scale.z = 1.7; m.position.z = .14; return m; },
+    head: (hd, sk) => { const m = lowp(new T.IcosahedronGeometry(.66, 1), sk); m.scale.set(.92, .88, .82); m.position.y = .56; hd.add(m); [-1, 1].forEach(s => { const e = lowp(new T.TetrahedronGeometry(.16, 0), sk); e.position.set(s * .62, .5, 0); hd.add(e); }); } },
+  K6: { name: '6  GUMMISCHLAUCH-CARTOON (duenne Schlauchglieder, Riesenhandschuhe)', P: { head: 1.3, leg: 1.1, torsoH: .85, torsoW: .85, torsoD: .7, limb: .16, arm: 1.5, shoeH: .36, handH: .5 }, faceZ: .55, hairR: .2, armOff: 1.2,
+    torso: (c, W, H, D) => ell(W * 1.1, H * 1.1, D * 1.1, c), seg: (w, h, c) => cyl(w * .5, w * .5, h, c, 10), hand: w => { const g = new T.Group(); g.add(ball(w * 2.0, '#ffffff'), at(ball(w * .85, '#ffffff'), w * 1.8, -w * .5, w * .5)); return g; }, foot: (w, h, s) => at(ell(w * 3.4, h * 1.1, w * 5.2, '#3a2a22'), 0, 0, .3),
+    head: (hd, sk) => { hd.add(at(ell(1.22, 1.16, 1.1, sk), 0, .56, 0), at(ball(.13, sk), 0, .42, .58)); } },
+  K7: { name: '7  HOLZ-STECKFIGUR (Ei-Koerper, Stummelarme, rote Bäckchen)', P: { head: 1.15, leg: .5, torsoH: 1.6, torsoW: 1.3, torsoD: 1.15, limb: .3, arm: .6, shoeH: .1, handH: .2, shY: 1.55 }, faceZ: .56, hairR: .3, armOff: .75,
+    torso: (c, W, H, D, pa) => { const g = new T.Group(); g.add(ell(W, H, D, c, phG(c, 40, '#888888')), at(cyl(W * .5, W * .5, .18, pa, 24, phG(pa, 40, '#888888')), 0, -H * .05, 0)); return g; },
+    seg: (w, h, c) => cap(w, h, c, phG(c, 40, '#888888')), hand: (w, h, sk) => ball(w * .9, sk, phG(sk, 40, '#888888')), foot: (w, h, s) => at(ell(w * 1.6, h * 2, w * 2.2, '#8a4b2a', phG('#8a4b2a', 30, '#888888')), 0, -.02, .1),
+    head: (hd, sk) => { hd.add(at(ell(1.2, 1.16, 1.12, sk, phG(sk, 50, '#999999')), 0, .56, 0)); [-1, 1].forEach(s => { const c = at(cyl(.11, .11, .02, '#ff6b6b', 14), s * .34, .36, .56); c.rotation.x = Math.PI / 2; hd.add(c); }); } },
+  K8: { name: '8  GELEE (durchscheinend, glaenzend, leuchtender Kern)', P: { head: 1.25, leg: .8, torsoH: 1.0, torsoW: 1.1, torsoD: .85, limb: .44, arm: .95, shoeH: .3, handH: .4 }, faceZ: .545, hairR: .3,
+    torso: (c, W, H, D) => { const g = new T.Group(); g.add(box(W, H, D, c, .4, jel(c)), at(ball(.22, '#ff4d8d', new T.MeshBasicMaterial({ color: '#ff4d8d' })), 0, 0, 0)); return g; },
+    seg: (w, h, c) => cap(w, h, c, jel(c)), hand: (w, h, sk) => ball(w * .68, sk, jel(sk)), foot: (w, h, s) => at(ell(w * 1.4, h * 1.2, w * 1.9, s, jel(s)), 0, 0, .12),
+    head: (hd, sk) => { hd.add(at(box(1.16, 1.08, 1.06, sk, .5, jel(sk)), 0, .56, 0)); } },
+  K9: { name: '9  BALLON-FIGUR (aufgeblasen, Knoten, Hochglanz)', P: { head: 1.2, leg: .9, torsoH: 1.2, torsoW: 1.05, torsoD: .85, limb: .42, arm: 1.0, shoeH: .3, handH: .4 }, faceZ: .55, hairR: .3,
+    torso: (c, W, H, D) => { const g = new T.Group(), m = phG(c, 200); g.add(at(ell(W * 1.02, H * .58, D * 1.02, c, m), 0, H * .24, 0), at(ell(W * 1.02, H * .58, D * 1.02, c, m), 0, -H * .24, 0), at(cyl(0, .12, .2, c, 8, m), 0, -H * .52, 0)); return g; },
+    seg: (w, h, c) => cap(w, h, c, phG(c, 200)), hand: (w, h, sk) => { const g = new T.Group(); [[0, 0, 0], [-.3, .05, .1], [.3, .05, .1]].forEach(([x, y, z]) => g.add(at(ball(w * .4, sk, phG(sk, 200)), x * w, y, z * w))); return g; }, foot: (w, h, s) => at(ell(w * 1.4, h * 1.2, w * 2.2, s, phG(s, 200)), 0, 0, .15),
+    head: (hd, sk) => { hd.add(at(ell(1.22, 1.16, 1.1, sk, phG(sk, 200)), 0, .56, 0), at(cyl(0, .1, .14, sk, 8, phG(sk, 200)), 0, .02, 0)); } },
+  K10: { name: '10  COMIC-TOON (schwarze Konturen, Cel-Shading, lang)', P: { head: .9, leg: 1.35, torsoH: 1.15, torsoW: 1.0, torsoD: .55, limb: .34, arm: 1.3, shoeH: .3, handH: .38 }, faceZ: .537, hairR: .1,
+    torso: (c, W, H, D) => box(W, H, D, c, .12, toonM(c)), seg: (w, h, c) => box(w, h, w, c, .1, toonM(c)), hand: (w, h, sk) => box(w * 1.1, h, w * 1.05, sk, .14, toonM(sk)), foot: (w, h, s) => at(box(w * 1.1, h, w * 1.6, s, .12, toonM(s)), 0, 0, .12),
+    head: (hd, sk) => { hd.add(at(box(1.16, 1.08, 1.06, sk, .28, toonM(sk)), 0, .56, 0), at(box(.14, .3, .2, sk, .06, toonM(sk)), -.6, .5, 0), at(box(.14, .3, .2, sk, .06, toonM(sk)), .6, .5, 0)); },
+    post: g => outline(g, '#0b0b10', 1.07) },
+};
+function personK(d, K) {
+  const P = K.P, g = new T.Group(), sk = SKIN[d.skin] || d.skin || SKIN.light, sh = d.shirt || '#3aa0ff', pa = d.pants || '#33415c', shoe = d.shoes || '#f4f4f4', hc = d.hairColor || '#4a2e1f';
+  const body = new T.Group(); g.add(body);
+  const L = P.leg, TH = P.torsoH, TW = P.torsoW, TD = P.torsoD, LW = P.limb, AL = P.arm, torsoY = L + TH / 2 - .06, shY = P.shY ?? (L + TH - .16);
+  const torso = K.torso(sh, TW, TH, TD, pa, d); torso.position.set(0, torsoY, 0); body.add(torso);
+  const limb = (x, y, w, h, top, leg) => { const tipH = leg ? P.shoeH : P.handH, u = h * .5, lo = h - tipH - u, p = at(new T.Group(), x, y, 0), j = at(new T.Group(), 0, -u, 0);
+    p.add(at(K.seg(w, u + .1, top), 0, -u / 2, 0), j); j.add(at(K.seg(w * .985, lo + .14, top), 0, -lo / 2 + .02, 0));
+    const tip = leg ? K.foot(w, tipH, shoe, pa) : K.hand(w, tipH, sk, top); tip.position.y += -lo - tipH / 2; if (leg) tip.position.z += .06; j.add(tip);
+    if (K.joint) { p.add(K.joint(w)); j.add(K.joint(w)); } p.userData.j = j; body.add(p); return p; };
+  const ax = TW / 2 + LW * .5 * (K.armOff ?? 1) + .02, lx = TW * .26;
+  const legs = [limb(-lx, L, LW * 1.05, L, pa, true), limb(lx, L, LW * 1.05, L, pa, true)], arms = [limb(-ax, shY, LW * .9, AL, d.sleeve || sh, false), limb(ax, shY, LW * .9, AL, d.sleeve || sh, false)];
+  const hs = P.head, headY = L + TH - .02 + (P.neck || 0), head = at(new T.Group(), 0, headY, 0); head.scale.set(hs, hs, hs * (K.flatHead || 1)); body.add(head); K.head(head, sk, d);
+  const fopt = { lash: d.lash, beard: d.beard, stache: d.stache, glasses: d.glasses, mask: d.mask, skin: sk, brow: d.hairColor };
+  const fm = new T.MeshBasicMaterial({ transparent: true, toneMapped: false }); const face = at(new T.Mesh(new T.PlaneGeometry(1.0, 1.0), fm), 0, .53, K.faceZ ?? .537); face.userData.noOutline = 1; head.add(face);
+  __HEADBLOCK__
+  if (d.tie) body.add(at(box(.18, TH * .6, .06, d.tie, .03), 0, torsoY + .05, TD / 2 + .03));
+  if (d.badge) body.add(at(box(.2, .22, .06, '#ffd54a', .04), -TW * .26, torsoY + TH * .28, TD / 2 + .03));
+  if (d.apron) body.add(at(box(TW * .8, TH * 1.0, .08, d.apron, .04), 0, torsoY - .08, TD / 2 + .03));
+  if (d.stripes) for (let i = 0; i < 3; i++) body.add(at(box(TW * 1.02, .15, TD * 1.02, d.stripes, .03), 0, L + .1 + i * TH * .3, 0));
+  if (d.logo) { const lg = at(textPlane(d.logo, .46, { fg: '#fff', stroke: null, pad: 6 }), 0, torsoY + TH * .05, TD / 2 + (K.logoZ ?? .02)); lg.userData.noOutline = 1; body.add(lg); }
+  if (d.belly) torso.scale.set(1.18, 1.05, 1.4);
+  if (d.dress) { const sk2 = at(cyl(TW * .5, TW * .8, L * .8, d.dress, 4), 0, L - .05, 0); sk2.rotation.y = Math.PI / 4; body.add(sk2); }
+  g.userData = { body, head, legs, arms, face, fm, fopt, d, h: headY + 1.7 * hs, kind: 'person' };
+  if (K.post) K.post(g); return g;
+}

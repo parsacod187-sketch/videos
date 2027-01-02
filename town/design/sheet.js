@@ -1,6 +1,6 @@
 // node sheet.js <outdir> [styles...]  rendert Vergleichsbilder der Figuren
 const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path');
-const root = path.join(__dirname, '..'), outd = process.argv[2], styles = process.argv.slice(3).length ? process.argv.slice(3) : ['cur', 'A', 'B', 'C', 'D'];
+const root = path.join(__dirname, '..'), outd = process.argv[2], styles = process.argv.slice(3).length ? process.argv.slice(3) : ['K1','K2','K3','K4','K5','K6','K7','K8','K9','K10'];
 fs.mkdirSync(outd, { recursive: true });
 const cast = JSON.parse(fs.readFileSync(root + '/cast.json'));
 const list = [['me', { shirt: '#ffcf3f', logo: 'S', hair: 'spiky', hairColor: '#3a2415', skin: 'tan', pants: '#2f6fd6', shoes: '#ffffff' }], ...Object.entries(cast).filter(([k]) => k !== 'mom'),
