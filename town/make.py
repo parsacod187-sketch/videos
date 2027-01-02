@@ -71,7 +71,7 @@ def main():
     if err: sys.exit('STORY FEHLER\n' + '\n'.join(err))
     total = build(st, work); print(f'STORY OK, {total:.1f} s, {len(st["lines"])} Zeilen')
     if '{CHAPTERS}' in st['description']: # Kapitelmarken aus den echten Zeiten
-        M = [(0, 'The rule I broke')] + [(l['_t'][0], l['say'].rstrip('.')) for l in st['lines'] if re.match(r'Night \w+\.$', l['say'])]; raw = json.load(open(p)); raw['description'] = st['description'].replace('{CHAPTERS}', 'Chapters\n' + '\n'.join(f'{int(t) // 60}:{int(t) % 60:02d} {n}' for t, n in M)); json.dump(raw, open(p, 'w'), indent=1, ensure_ascii=False)
+        M = [(0, st.get('chapter0', 'The rule I broke'))] + [(l['_t'][0], l['say'].rstrip('.')) for l in st['lines'] if re.match(r'(Night|Stop) \w+\.$', l['say'])]; raw = json.load(open(p)); raw['description'] = st['description'].replace('{CHAPTERS}', 'Chapters\n' + '\n'.join(f'{int(t) // 60}:{int(t) % 60:02d} {n}' for t, n in M)); json.dump(raw, open(p, 'w'), indent=1, ensure_ascii=False)
     lo, hi = {'long': (300, 1400), 'meme': (18, 58)}.get(st.get('format'), (20, 75))
     if not lo <= total <= hi: sys.exit(f'LAENGE {total:.0f}s (Ziel {lo}-{hi}): Zeilen ergaenzen oder kuerzen')
     au = json.loads(subprocess.run(node + ['audit'], capture_output=True, text=True, check=True).stdout.strip().splitlines()[-1]); ln = []; [ln.extend([i] * len(l['shots'])) for i, l in enumerate(st['lines'])]

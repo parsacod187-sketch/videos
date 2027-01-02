@@ -1,0 +1,3882 @@
+{
+ "format": "long",
+ "narrator": {
+  "speed": 1.05
+ },
+ "chapter0": "Rule eight",
+ "title": "Part 2: I Rode The Bus Of Lost Things (Rule Eight)",
+ "topic": "Long part 2: Sam rides the hare's bus and returns five lost things from his childhood (mitten, tooth, balloon, voice, watch); the last lost thing is himself asleep in bed; he rings the bell for himself and wakes; a tiny top hat with Rule nine is on his pillow",
+ "mood": "spooky",
+ "twist": 71,
+ "music_changes": [
+  [
+   1,
+   "spooky"
+  ],
+  [
+   9,
+   "spooky"
+  ],
+  [
+   14,
+   "sweet"
+  ],
+  [
+   21,
+   "silly"
+  ],
+  [
+   23,
+   "sweet"
+  ],
+  [
+   32,
+   "silly"
+  ],
+  [
+   34,
+   "silly"
+  ],
+  [
+   39,
+   "sweet"
+  ],
+  [
+   44,
+   "spooky"
+  ],
+  [
+   48,
+   "sweet"
+  ],
+  [
+   54,
+   "silly"
+  ],
+  [
+   56,
+   "sweet"
+  ],
+  [
+   66,
+   "silly"
+  ],
+  [
+   67,
+   "spooky"
+  ],
+  [
+   78,
+   "sweet"
+  ],
+  [
+   80,
+   "silly"
+  ],
+  [
+   85,
+   "spooky"
+  ]
+ ],
+ "silence": [
+  71,
+  80
+ ],
+ "publish_at": "2027-01-03T19:00:00Z",
+ "description": "Last time, Sam boarded the hare's bus and found Rule 8. This time, we find out what the bus is really for.\n\nRule eight: ring the bell for anything lost, and carry it home. But what happens when the last thing on the bus is you?\n\nDid you watch Part 1? Start there: \"I Survived 7 Nights In A Town Where Animals Make The Rules\".\n\nWhat should Sam do next: A, read rule nine, or B, throw the hat away? Your comments decide part three.\n\nChapters\n0:00 Rule eight\n0:54 Stop one\n1:35 Stop two\n2:17 Stop three\n2:53 Stop four\n3:43 Stop five\n4:26 Stop six\n\nOriginal fictional story. Blocky 3D animation and voices made with AI and code.",
+ "tags": [
+  "in this town",
+  "part 2",
+  "rule eight",
+  "the bus of lost things",
+  "scary story",
+  "heartwarming story",
+  "animated story",
+  "storytime",
+  "3d animation",
+  "blocky animation",
+  "cartoon story",
+  "plot twist",
+  "talking animals",
+  "animation",
+  "story with a twist"
+ ],
+ "caption": "Rule eight: ring the bell for anything lost.",
+ "cast": {
+  "baker": {
+   "shirt": "#ffffff",
+   "apron": "#ff8fb0",
+   "pants": "#5a6a8a",
+   "hat": "chef",
+   "stache": "#5a3a22",
+   "skin": "light",
+   "belly": 1
+  },
+  "teacher": {
+   "shirt": "#7b5cff",
+   "hair": "bun",
+   "hairColor": "#7a3b22",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3a2f5c"
+  },
+  "runner": {
+   "shirt": "#19c37d",
+   "stripes": "#ffffff",
+   "hat": "cap",
+   "hatColor": "#ff7a1a",
+   "skin": "dark",
+   "pants": "#1f2430"
+  },
+  "girl": {
+   "shirt": "#ff5fa2",
+   "hair": "pigtails",
+   "hairColor": "#e8a33d",
+   "lash": 1,
+   "skin": "light",
+   "pants": "#5ec8ff"
+  },
+  "bully": {
+   "shirt": "#23262f",
+   "logo": "X",
+   "hair": "spiky",
+   "hairColor": "#d8402c",
+   "skin": "light",
+   "pants": "#6b7285"
+  },
+  "grandma": {
+   "shirt": "#c78bff",
+   "dress": "#c78bff",
+   "hair": "bun",
+   "hairColor": "#dfe3ea",
+   "glasses": 1,
+   "lash": 1,
+   "skin": "light"
+  },
+  "mom": {
+   "shirt": "#ff8a4c",
+   "hair": "long",
+   "hairColor": "#4a2e1f",
+   "lash": 1,
+   "skin": "tan",
+   "pants": "#3f5fa8",
+   "voice": {
+    "voice": "af_bella",
+    "pitch": 1.0,
+    "speed": 1.05
+   }
+  },
+  "me": {
+   "shirt": "#ffcf3f",
+   "logo": "S",
+   "hair": "short",
+   "hairColor": "#5a3320",
+   "skin": "tan",
+   "pants": "#2f6fd6",
+   "shoes": "#ffffff"
+  },
+  "dog": {
+   "kind": "dog",
+   "color": "#8a5a34",
+   "scarf": "#d62839",
+   "voice": {
+    "voice": "am_fenrir",
+    "pitch": 0.9,
+    "speed": 0.95
+   }
+  },
+  "dogn": {
+   "kind": "dog",
+   "color": "#8a5a34",
+   "voice": {
+    "voice": "am_fenrir",
+    "pitch": 0.9,
+    "speed": 0.95
+   }
+  },
+  "d2": {
+   "kind": "dog"
+  },
+  "d3": {
+   "kind": "dog",
+   "color": "#5c6070"
+  },
+  "d4": {
+   "kind": "dog",
+   "color": "#f0e6d6",
+   "color2": "#c9b79c"
+  },
+  "cat": {
+   "kind": "cat",
+   "color": "#3a3f4c",
+   "color2": "#c9ced8",
+   "voice": {
+    "voice": "am_onyx",
+    "pitch": 0.95,
+    "speed": 0.95
+   }
+  },
+  "goose": {
+   "kind": "goose",
+   "hat": "top"
+  },
+  "goosen": {
+   "kind": "goose"
+  },
+  "gaunt": {
+   "kind": "goose",
+   "hat": "top",
+   "glasses": 1,
+   "scarf": "#d62839"
+  },
+  "p1": {
+   "kind": "pigeon"
+  },
+  "p2": {
+   "kind": "pigeon",
+   "color": "#a7afc2"
+  },
+  "hare": {
+   "kind": "hare",
+   "hat": "top",
+   "voice": {
+    "voice": "am_puck",
+    "pitch": 1.08,
+    "speed": 1.05
+   }
+  },
+  "owl": {
+   "kind": "owl",
+   "voice": {
+    "voice": "am_onyx",
+    "pitch": 0.85,
+    "speed": 0.85
+   }
+  },
+  "cow": {
+   "kind": "cow"
+  },
+  "aunt": {
+   "shirt": "#5b3f8c",
+   "pants": "#3a2f5c",
+   "dress": "#5b3f8c",
+   "hair": "long",
+   "hairColor": "#dfe3ea",
+   "skin": "light",
+   "lash": 1,
+   "hat": "top",
+   "glasses": 1,
+   "tie": "#d62839"
+  },
+  "aunt0": {
+   "shirt": "#5b3f8c",
+   "pants": "#3a2f5c",
+   "dress": "#5b3f8c",
+   "hair": "long",
+   "hairColor": "#dfe3ea",
+   "skin": "light",
+   "lash": 1
+  },
+  "olive": {
+   "shirt": "#ff8fb6",
+   "pants": "#ff8fb6",
+   "dress": "#ff8fb6",
+   "hair": "long",
+   "hairColor": "#dfe3ea",
+   "skin": "light",
+   "lash": 1,
+   "voice": {
+    "voice": "bf_emma",
+    "pitch": 1.0,
+    "speed": 1.0
+   }
+  },
+  "a1": {
+   "shirt": "#5b3f8c",
+   "pants": "#3a2f5c",
+   "dress": "#5b3f8c",
+   "hair": "long",
+   "hairColor": "#7a3b22",
+   "skin": "tan",
+   "lash": 1,
+   "hat": "top",
+   "glasses": 1,
+   "tie": "#d62839"
+  },
+  "a2": {
+   "shirt": "#5b3f8c",
+   "pants": "#3a2f5c",
+   "dress": "#5b3f8c",
+   "hair": "long",
+   "hairColor": "#2a1c18",
+   "skin": "dark",
+   "lash": 1,
+   "hat": "top",
+   "glasses": 1,
+   "tie": "#d62839"
+  },
+  "a3": {
+   "shirt": "#5b3f8c",
+   "pants": "#3a2f5c",
+   "dress": "#5b3f8c",
+   "hair": "bun",
+   "hairColor": "#e8a33d",
+   "skin": "light",
+   "lash": 1,
+   "hat": "top",
+   "glasses": 1,
+   "tie": "#d62839"
+  },
+  "me2": {
+   "shirt": "#ffcf3f",
+   "logo": "S",
+   "hair": "short",
+   "hairColor": "#5a3320",
+   "skin": "tan",
+   "pants": "#2f6fd6",
+   "shoes": "#ffffff"
+  },
+  "grandpa": {
+   "shirt": "#8a6a4a",
+   "pants": "#4a4a5a",
+   "hair": "bald",
+   "beard": "#dcdcdc",
+   "stache": "#dcdcdc",
+   "glasses": 1,
+   "skin": "light",
+   "voice": {
+    "voice": "am_michael",
+    "pitch": 0.85,
+    "speed": 0.9
+   }
+  }
+ },
+ "lines": [
+  {
+   "say": "In this town, the bus never stops. Unless somebody rings the bell. And tonight, that somebody is me!",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "wide",
+      "move": "zoom"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.3,
+       "z": 1.4,
+       "anim": "hold",
+       "face": "scared",
+       "ry": 30,
+       "hold": {
+        "o": "key",
+        "scale": 0.5,
+        "y": 1.4,
+        "z": 1.1
+       }
+      },
+      {
+       "c": "hare",
+       "x": 1.4,
+       "z": -0.4,
+       "anim": "sit",
+       "face": "evil",
+       "ry": -30
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.3,
+     "shake": 0.5,
+     "sfx": [
+      "boom",
+      "whoosh"
+     ],
+     "big": {
+      "text": "DING!"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Last time, I climbed onto that bus. The hare was driving. And his smile was way too big.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "hare",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "evil",
+       "ry": 20,
+       "noblink": 1
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      "riser"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Rule number eight, he said. Do not get off. Not until the very last stop.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "hare",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      "ding"
+     ]
+    }
+   ],
+   "who": "hare"
+  },
+  {
+   "say": "Ring the bell for anything lost. And carry it home.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "neutral",
+       "ry": 0,
+       "hold": {
+        "o": "paper",
+        "text": "RULE 8",
+        "ink": "#b3202a",
+        "scale": 0.52,
+        "y": 1.62,
+        "z": 1.15
+       }
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.3,
+     "sfx": [
+      "tick"
+     ],
+     "big": {
+      "text": "RING FOR THE LOST",
+      "size": 80,
+      "y": 120,
+      "color": "#ffd23f"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Lost? I looked at the seats. Every single seat was full. Of animals.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "wide",
+      "move": "left"
+     },
+     "actors": [
+      {
+       "c": "p1",
+       "x": -3,
+       "z": 0,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": 30
+      },
+      {
+       "c": "owl",
+       "x": -1,
+       "z": -0.4,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": 10
+      },
+      {
+       "c": "goosen",
+       "x": 1,
+       "z": -0.4,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": -10
+      },
+      {
+       "c": "cat",
+       "x": 3,
+       "z": 0,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": -30
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.3,
+     "sfx": [
+      [
+       "riser",
+       0.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "A pigeon with a mitten. An owl with a tooth. A goose with a balloon. A cat with a microphone. A dog with a watch.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "p1",
+       "x": -3,
+       "z": 0,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": 30
+      },
+      {
+       "c": "owl",
+       "x": -1,
+       "z": -0.4,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": 10
+      },
+      {
+       "c": "goosen",
+       "x": 1,
+       "z": -0.4,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": -10
+      },
+      {
+       "c": "cat",
+       "x": 3,
+       "z": 0,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": -30
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      },
+      {
+       "o": "scarf",
+       "x": -3.2,
+       "z": 0.9,
+       "y": 0.7,
+       "scale": 0.55
+      },
+      {
+       "o": "coin",
+       "x": -1.2,
+       "z": 0.9,
+       "y": 0.7,
+       "scale": 0.55
+      },
+      {
+       "o": "balloon",
+       "x": 0.8,
+       "z": 0.9,
+       "y": 0.7,
+       "scale": 0.55
+      },
+      {
+       "o": "mic",
+       "x": 2.8,
+       "z": 0.9,
+       "y": 0.7,
+       "scale": 0.55
+      }
+     ],
+     "time": "night",
+     "vignette": 0.3,
+     "sfx": [
+      "pop",
+      [
+       "pop",
+       0.7
+      ],
+      [
+       "pop",
+       1.4
+      ],
+      [
+       "pop",
+       2.1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And one empty seat at the very back. With a little sign. It said: Sam.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0.8,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 40
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      },
+      {
+       "o": "chair",
+       "x": 1.4,
+       "z": -0.6,
+       "color": "#3f8f5a"
+      },
+      {
+       "o": "paper",
+       "x": 1.4,
+       "z": -0.2,
+       "text": "SAM",
+       "y": 1.2,
+       "scale": 0.5
+      }
+     ],
+     "time": "night",
+     "vignette": 0.3,
+     "sfx": [
+      "boom"
+     ]
+    }
+   ],
+   "post": 0.3
+  },
+  {
+   "say": "My name was on a seat. On a bus. In a town I'd known for exactly one week.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.45,
+     "sfx": [
+      "heartbeat"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I remembered what Mom had said. I can hear you. Snoring. Upstairs.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": 0,
+       "z": 0,
+       "anim": "phone",
+       "face": "scared",
+       "ry": 0,
+       "hold": {
+        "o": "phone",
+        "scale": 0.4,
+        "x": 0.5,
+        "y": 2.3,
+        "z": 0.95
+       }
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.5
+    }
+   ],
+   "who": "mom"
+  },
+  {
+   "say": "Was I asleep? Or was this real? The hare tipped his hat.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.2,
+       "z": 0.6,
+       "anim": "idle",
+       "face": "scared",
+       "ry": 40
+      },
+      {
+       "c": "hare",
+       "x": 1.3,
+       "z": 0,
+       "anim": "sit",
+       "face": "smug",
+       "ry": -35
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.3,
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The bus smelled like pancakes and old books. Weird. Warm. Like a place I had been before.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0,
+       "look": [
+        0.4,
+        0
+       ]
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.3,
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Above the mirror hung a sign. Lost and Found. No refunds. No questions. Good luck.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "hare",
+       "x": 1.3,
+       "z": 0,
+       "anim": "sit",
+       "face": "smug",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      },
+      {
+       "o": "paper",
+       "x": -2.2,
+       "z": 0.6,
+       "text": "LOST & FOUND",
+       "y": 1.6,
+       "scale": 0.6
+      }
+     ],
+     "time": "night",
+     "vignette": 0.3,
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Next stop, the lost and found. Hold on tight!",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "hare",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "evil",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.3,
+     "sfx": [
+      "whoosh",
+      "boom"
+     ],
+     "flash": 1
+    }
+   ],
+   "who": "hare",
+   "post": 0.3
+  },
+  {
+   "say": "Stop one.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "far",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 2.4,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 180
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -1.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.55,
+     "sfx": [
+      "boom"
+     ],
+     "big": {
+      "text": "STOP 1",
+      "color": "#ffd23f",
+      "size": 210,
+      "y": 300
+     }
+    }
+   ],
+   "pre": 0.35,
+   "post": 0.55
+  },
+  {
+   "say": "The bus squealed to a halt in a snowy street. Big flakes. Total silence.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 2.4,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 180
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -1.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "fx": "snow",
+     "time": "night",
+     "vignette": 0.3,
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The pigeon climbed down. He was holding something tiny. And red.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "p1",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "scarf",
+       "x": 0.3,
+       "z": 0.9,
+       "y": 0.6,
+       "scale": 0.4
+      }
+     ],
+     "fx": "snow",
+     "time": "night",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "A mitten. I knew this mitten. I was six. I lost it in the snow.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "shock",
+       "ry": 0,
+       "hold": {
+        "o": "scarf",
+        "scale": 0.5,
+        "y": 1.2,
+        "z": 1.15
+       }
+      }
+     ],
+     "objs": [],
+     "fx": "snow",
+     "time": "night",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I cried for an hour. Until Dad gave me his glove. It was way too big.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0,
+       "anim": "cry",
+       "face": "cry",
+       "ry": 40
+      },
+      {
+       "c": "baker",
+       "x": 1.2,
+       "z": 0,
+       "anim": "idle",
+       "face": "happy",
+       "ry": -40
+      }
+     ],
+     "objs": [],
+     "fx": "snow",
+     "time": "night",
+     "sfx": [
+      [
+       "wah",
+       0.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Somebody kept it safe for six years. The pigeon cooed. And he bowed.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "p1",
+       "x": 1.2,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "happy",
+       "ry": -40
+      },
+      {
+       "c": "me",
+       "x": -1.1,
+       "z": 0,
+       "anim": "hold",
+       "face": "love",
+       "ry": 40,
+       "hold": {
+        "o": "scarf",
+        "scale": 0.5,
+        "y": 1.2,
+        "z": 1.1
+       }
+      }
+     ],
+     "objs": [],
+     "fx": "snow",
+     "time": "night",
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Snow crunched behind me. I turned. Tiny footprints. Size six. Mine, I realized.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 20
+      }
+     ],
+     "objs": [],
+     "fx": "snow",
+     "time": "night",
+     "sfx": [
+      "tick",
+      [
+       "tick",
+       0.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Thank you, I said. It sounded so small. But the pigeon cooed like it was the nicest thing anyone had ever said.",
+   "shots": [
+    {
+     "set": "street",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.1,
+       "z": 0,
+       "anim": "wave",
+       "face": "happy",
+       "ry": 40
+      },
+      {
+       "c": "p1",
+       "x": 1.2,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "love",
+       "ry": -40
+      }
+     ],
+     "objs": [],
+     "fx": "snow",
+     "time": "night",
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I pulled the cord. Ding! The mitten was way too small. But it was warm.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "happy",
+       "ry": 0,
+       "hold": {
+        "o": "scarf",
+        "scale": 0.5,
+        "y": 1.2,
+        "z": 1.15
+       }
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.3,
+     "sfx": [
+      "ding",
+      "sparkle"
+     ],
+     "fx": "hearts"
+    }
+   ]
+  },
+  {
+   "say": "I looked for the pigeon. His seat was empty. Just a feather. And it was warm too.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.3,
+       "z": 0.6,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 40
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      },
+      {
+       "o": "chair",
+       "x": 1.3,
+       "z": -0.6,
+       "color": "#3f8f5a"
+      }
+     ],
+     "time": "night",
+     "vignette": 0.3,
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Stop two.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "far",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 2.4,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 180
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -1.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.55,
+     "sfx": [
+      "boom"
+     ],
+     "big": {
+      "text": "STOP 2",
+      "color": "#ffd23f",
+      "size": 210,
+      "y": 300
+     }
+    }
+   ],
+   "pre": 0.35,
+   "post": 0.55
+  },
+  {
+   "say": "The second stop was a bedroom. A tiny one. With a pillow and a lamp.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 2.4,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 180
+      }
+     ],
+     "objs": [
+      {
+       "o": "bed",
+       "x": 0,
+       "z": -1.2
+      }
+     ],
+     "time": "inside",
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The owl flew in. He dropped a tooth in my hand. A baby tooth.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "owl",
+       "x": 1.3,
+       "z": 0,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": -40
+      },
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0,
+       "anim": "hold",
+       "face": "shock",
+       "ry": 40,
+       "hold": {
+        "o": "coin",
+        "scale": 0.4,
+        "y": 1.2,
+        "z": 1.1
+       }
+      }
+     ],
+     "objs": [
+      {
+       "o": "bed",
+       "x": -2.4,
+       "z": -1.4
+      }
+     ],
+     "time": "inside",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I'd put that under my pillow, when I was seven. And nothing ever came.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      [
+       "wah",
+       0.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I waited all night. I cried. I told myself the tooth fairy hated me.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0.2,
+       "anim": "cry",
+       "face": "cry",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "bed",
+       "x": -2.2,
+       "z": -1.2
+      }
+     ],
+     "time": "night",
+     "vignette": 0.4
+    }
+   ]
+  },
+  {
+   "say": "The owl cleared his throat. She overslept, he said. Ten years. She's very sorry.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "owl",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ],
+   "post": 0.2
+  },
+  {
+   "say": "The owl pulled out a tiny notebook. Lost teeth, one thousand four hundred. Yours was number one.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "owl",
+       "x": 1,
+       "z": 0,
+       "anim": "idle",
+       "face": "smug",
+       "ry": -30
+      },
+      {
+       "c": "me",
+       "x": -1.2,
+       "z": 0,
+       "anim": "idle",
+       "face": "laugh",
+       "ry": 40
+      }
+     ],
+     "objs": [
+      {
+       "o": "bed",
+       "x": -2.4,
+       "z": -1.4
+      }
+     ],
+     "time": "inside",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "She's been crying on a cloud for ten years, he said. Very dramatic. Lots of thunder.",
+   "shots": [
+    {
+     "set": "sky",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "owl",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "storm",
+     "sfx": [
+      "boom"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I forgive her, I said. The owl wrote it down. In ink. Very, very carefully.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "owl",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I burst out laughing. The owl laughed. The whole bus laughed.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.2,
+       "anim": "laugh",
+       "face": "laugh",
+       "ry": 0
+      },
+      {
+       "c": "owl",
+       "x": -2,
+       "z": -0.4,
+       "anim": "sit",
+       "face": "laugh",
+       "ry": 20
+      },
+      {
+       "c": "goosen",
+       "x": 2,
+       "z": -0.4,
+       "anim": "sit",
+       "face": "laugh",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.3,
+     "fx": "confetti",
+     "sfx": [
+      "cheer",
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I pulled the cord. Ding! And the tooth turned into a shiny gold coin.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "happy",
+       "ry": 0,
+       "hold": {
+        "o": "coin",
+        "scale": 0.5,
+        "y": 1.2,
+        "z": 1.15
+       }
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.3,
+     "fx": "sparkle",
+     "sfx": [
+      "ding",
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Stop three.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "far",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 2.4,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 180
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -1.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.55,
+     "sfx": [
+      "boom"
+     ],
+     "big": {
+      "text": "STOP 3",
+      "color": "#ffd23f",
+      "size": 210,
+      "y": 300
+     }
+    }
+   ],
+   "pre": 0.35,
+   "post": 0.55
+  },
+  {
+   "say": "Stop three was a windy beach. And a goose. Running after a balloon.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "goosen",
+       "x": [
+        -2,
+        1.5
+       ],
+       "z": 0.6,
+       "anim": "run",
+       "face": "angry",
+       "ry": 90
+      }
+     ],
+     "objs": [
+      {
+       "o": "balloon",
+       "x": 1.8,
+       "z": -1,
+       "y": [
+        1.6,
+        2.4
+       ],
+       "scale": 0.9
+      }
+     ],
+     "time": "day",
+     "sfx": [
+      "whoosh",
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "A red balloon. I remembered. I was eight. It slipped out of my hand.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0,
+       "anim": "handsup",
+       "face": "sad",
+       "ry": 40
+      }
+     ],
+     "objs": [
+      {
+       "o": "balloon",
+       "x": 1.4,
+       "z": -0.6,
+       "y": [
+        1.2,
+        3.4
+       ],
+       "scale": 0.9
+      }
+     ],
+     "time": "day",
+     "sfx": [
+      [
+       "wah",
+       0.6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I cried so loud, the whole beach turned around. I was so embarrassed.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.4,
+       "anim": "cry",
+       "face": "cry",
+       "ry": 0
+      },
+      {
+       "c": "girl",
+       "x": -2.2,
+       "z": -0.6,
+       "anim": "laugh",
+       "face": "laugh",
+       "ry": 30
+      },
+      {
+       "c": "runner",
+       "x": 2.2,
+       "z": -0.6,
+       "anim": "laugh",
+       "face": "laugh",
+       "ry": -30
+      }
+     ],
+     "objs": [],
+     "time": "day"
+    }
+   ]
+  },
+  {
+   "say": "But the goose caught it. Every year on my birthday, she kept chasing it.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "goosen",
+       "x": 0,
+       "z": 0,
+       "anim": "jump",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "balloon",
+       "x": 1.5,
+       "z": -0.6,
+       "y": 1.6,
+       "scale": 0.9
+      }
+     ],
+     "time": "day",
+     "sfx": [
+      "boing",
+      [
+       "boing",
+       0.8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "She flew all the way to the moon and back. Honk.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "goosen",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "She handed me the string. The balloon was a little saggy now. Like a tired old friend.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "goosen",
+       "x": 1.2,
+       "z": 0.2,
+       "anim": "idle",
+       "face": "happy",
+       "ry": -40
+      },
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0,
+       "anim": "hold",
+       "face": "love",
+       "ry": 40,
+       "hold": {
+        "o": "balloon",
+        "scale": 0.6,
+        "y": 1.2,
+        "z": 1.1
+       }
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I tied it to my wrist. Just in case. Nobody was flying away this time.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "happy",
+       "ry": 0,
+       "hold": {
+        "o": "balloon",
+        "scale": 0.5,
+        "y": 1.1,
+        "z": 1.15
+       }
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "fx": "sparkle",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The goose honked. In goose, that means: you're welcome. Or: give me a snack. Hard to tell.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "goosen",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I pulled the cord. Ding! Somebody kept trying, for me. That felt like a hug.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0.6,
+       "anim": "hug",
+       "face": "love",
+       "ry": 80
+      },
+      {
+       "c": "goosen",
+       "x": 1,
+       "z": 0,
+       "anim": "sit",
+       "face": "love",
+       "ry": -70
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.3,
+     "fx": "hearts",
+     "sfx": [
+      "ding",
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Stop four.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "far",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 2.4,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 180
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -1.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.55,
+     "sfx": [
+      "boom"
+     ],
+     "big": {
+      "text": "STOP 4",
+      "color": "#ffd23f",
+      "size": 210,
+      "y": 300
+     }
+    }
+   ],
+   "pre": 0.35,
+   "post": 0.55
+  },
+  {
+   "say": "The fourth stop was a school stage. Curtains. One spotlight. Me, age nine.",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.2,
+       "anim": "freeze",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "vignette": 0.4,
+     "sfx": [
+      "whoosh",
+      "tick"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The school play. I had one line. I opened my mouth. And nothing came out.",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "freeze",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "vignette": 0.5,
+     "sfx": [
+      "heartbeat"
+     ]
+    }
+   ],
+   "post": 0.3
+  },
+  {
+   "say": "Everybody stared. Somebody giggled. I ran off the stage. And never sang again.",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": [
+        -1,
+        2
+       ],
+       "z": 1,
+       "anim": "run",
+       "face": "cry",
+       "ry": 90
+      },
+      {
+       "c": "girl",
+       "x": -2,
+       "z": -0.6,
+       "anim": "laugh",
+       "face": "laugh",
+       "ry": 30
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "sfx": [
+      "whoosh",
+      [
+       "wah",
+       0.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The cat walked into the spotlight. He had a tiny microphone. It glowed.",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "cat",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "mic",
+       "x": 0.6,
+       "z": 0.9,
+       "y": 0.6,
+       "scale": 0.6
+      }
+     ],
+     "time": "inside",
+     "vignette": 0.4,
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Nobody remembers who giggled, the cat purred. But everybody remembers who sang.",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "cat",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "vignette": 0.3,
+     "sfx": [
+      "ding"
+     ]
+    }
+   ],
+   "who": "cat"
+  },
+  {
+   "say": "Your voice, Sam. It ran away that day. I kept it warm.",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "cat",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "vignette": 0.3,
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ],
+   "who": "cat"
+  },
+  {
+   "say": "I took the microphone. My hands were shaking. I opened my mouth. And I sang.",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "neutral",
+       "ry": 0,
+       "hold": {
+        "o": "mic",
+        "scale": 0.5,
+        "y": 1.2,
+        "z": 1.1
+       }
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "vignette": 0.3,
+     "sfx": [
+      "riser"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "My voice cracked. Then it wobbled. Then it found its note. It was a song about a goose.",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "happy",
+       "ry": 0,
+       "hold": {
+        "o": "mic",
+        "scale": 0.5,
+        "y": 1.1,
+        "z": 1.15
+       }
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I made it up on the spot. The goose in the third row cried. Happy crying.",
+   "shots": [
+    {
+     "set": "class",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "goosen",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "love",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "fx": "hearts",
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Badly. Terribly badly. The bus cheered so hard, the windows rattled.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.2,
+       "anim": "dance",
+       "face": "laugh",
+       "ry": 0
+      },
+      {
+       "c": "cat",
+       "x": -2,
+       "z": -0.4,
+       "anim": "dance",
+       "face": "laugh",
+       "ry": 20
+      },
+      {
+       "c": "owl",
+       "x": 2,
+       "z": -0.4,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": -20
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.3,
+     "fx": "confetti",
+     "shake": 0.4,
+     "sfx": [
+      "cheer",
+      "boom"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I rang the bell. Ding! The hare glanced back at me. And he looked... proud.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.2,
+       "z": 0.6,
+       "anim": "cheer",
+       "face": "happy",
+       "ry": 40
+      },
+      {
+       "c": "hare",
+       "x": 1.3,
+       "z": 0,
+       "anim": "sit",
+       "face": "happy",
+       "ry": -35
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.3,
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Stop five.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "far",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 2.4,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 180
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -1.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.55,
+     "sfx": [
+      "boom"
+     ],
+     "big": {
+      "text": "STOP 5",
+      "color": "#ffd23f",
+      "size": 210,
+      "y": 300
+     }
+    }
+   ],
+   "pre": 0.35,
+   "post": 0.55
+  },
+  {
+   "say": "Stop five was a quiet lake. With an old wooden dock. And a very old dog.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "dogn",
+       "x": 0,
+       "z": 0.6,
+       "anim": "sit",
+       "face": "sad",
+       "ry": 20
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "vignette": 0.3,
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "He held out a wristwatch. Gold. Scratched. With the strap chewed up.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "dogn",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "neutral",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "watch",
+       "x": 0.6,
+       "z": 0.9,
+       "y": 0.5,
+       "scale": 0.5
+      }
+     ],
+     "time": "sunset",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Grandpa's watch. He dropped it here. Five summers ago. And he never found it.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0,
+       "anim": "hold",
+       "face": "shock",
+       "ry": 40,
+       "hold": {
+        "o": "watch",
+        "scale": 0.45,
+        "y": 1.2,
+        "z": 1.1
+       }
+      },
+      {
+       "c": "grandpa",
+       "x": 1.3,
+       "z": 0,
+       "anim": "sad",
+       "face": "sad",
+       "ry": -40
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "sfx": [
+      "wah"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "He looked for it every summer. He searched the whole bottom of the lake.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "grandpa",
+       "x": [
+        -1.5,
+        1.5
+       ],
+       "z": 0.8,
+       "anim": "creep",
+       "face": "sad",
+       "ry": 90
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "vignette": 0.3
+    }
+   ]
+  },
+  {
+   "say": "The dog found it the next day. But by then, Grandpa had stopped coming.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "dogn",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "vignette": 0.4,
+     "sfx": [
+      [
+       "wah",
+       0.4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "For five years he waited on that dock. Guarding a watch for a man who forgot.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "dogn",
+       "x": 0,
+       "z": 0.4,
+       "anim": "sit",
+       "face": "sad",
+       "ry": 20
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      "heartbeat"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I looked into his eyes. He wasn't angry. He just missed him. That was all.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "dogn",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "vignette": 0.3,
+     "sfx": [
+      [
+       "wah",
+       0.4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Grandpa was probably on his porch right now. Staring at the lake. Thinking about his watch.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "grandpa",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "sad",
+       "ry": 20
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "vignette": 0.3
+    }
+   ]
+  },
+  {
+   "say": "I knelt. I put my hand on his head. I'll take it to him, I whispered. Today.",
+   "shots": [
+    {
+     "set": "lake",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0,
+       "anim": "hug",
+       "face": "love",
+       "ry": 80
+      },
+      {
+       "c": "dogn",
+       "x": 0.9,
+       "z": 0.1,
+       "anim": "sit",
+       "face": "happy",
+       "ry": -70
+      }
+     ],
+     "objs": [],
+     "time": "sunset",
+     "fx": "hearts",
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Ding! His tail went crazy. He barked. And the whole bus barked back.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "dogn",
+       "x": 0,
+       "z": 1,
+       "anim": "jump",
+       "face": "laugh",
+       "ry": 0
+      },
+      {
+       "c": "me",
+       "x": -2,
+       "z": 0.2,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": 30
+      },
+      {
+       "c": "owl",
+       "x": 2,
+       "z": -0.4,
+       "anim": "cheer",
+       "face": "laugh",
+       "ry": -30
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.3,
+     "fx": "confetti",
+     "sfx": [
+      "bark",
+      "cheer"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Stop six.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "far",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 2.4,
+       "anim": "idle",
+       "face": "neutral",
+       "ry": 180
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -1.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.55,
+     "sfx": [
+      "boom"
+     ],
+     "big": {
+      "text": "STOP 6",
+      "color": "#ffd23f",
+      "size": 210,
+      "y": 300
+     }
+    }
+   ],
+   "pre": 0.35,
+   "post": 0.55
+  },
+  {
+   "say": "The bus rolled to a stop. The doors opened. And nobody got on. Not one animal.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.6,
+       "anim": "idle",
+       "face": "scared",
+       "ry": 180
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      "door"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Every seat was empty. Except the one with my name on it.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.2,
+       "z": 0.8,
+       "anim": "idle",
+       "face": "scared",
+       "ry": 40
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      },
+      {
+       "o": "chair",
+       "x": 1.4,
+       "z": -0.6,
+       "color": "#3f8f5a"
+      },
+      {
+       "o": "paper",
+       "x": 1.4,
+       "z": -0.2,
+       "text": "SAM",
+       "y": 1.2,
+       "scale": 0.5
+      }
+     ],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      "heartbeat"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And somebody was sitting in it. A boy. Asleep. With his head against the window.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1.5,
+       "z": 0.8,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 50
+      },
+      {
+       "c": "me2",
+       "x": 1.4,
+       "z": -0.2,
+       "anim": "sit",
+       "face": "sleepy",
+       "ry": -40
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      },
+      {
+       "o": "chair",
+       "x": 1.4,
+       "z": -0.6,
+       "color": "#3f8f5a"
+      }
+     ],
+     "time": "night",
+     "vignette": 0.6,
+     "sfx": [
+      "riser"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "It was me.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "face",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "freeze",
+       "face": "shock",
+       "ry": 0,
+       "noblink": 1
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.7,
+     "flash": 1,
+     "shake": 0.5,
+     "sfx": [
+      "boom"
+     ],
+     "big": {
+      "text": "IT WAS ME",
+      "size": 130
+     }
+    }
+   ],
+   "post": 0.4
+  },
+  {
+   "say": "He looked so small. Muddy sneakers. Messy hair. Breathing slowly.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me2",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "sleepy",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      },
+      {
+       "o": "chair",
+       "x": 0,
+       "z": -0.6,
+       "color": "#3f8f5a"
+      }
+     ],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      "heartbeat"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And he was smiling in his sleep. Just a little. Like he knew somebody would come.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me2",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "happy",
+       "ry": 10
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      },
+      {
+       "o": "chair",
+       "x": 0,
+       "z": -0.6,
+       "color": "#3f8f5a"
+      }
+     ],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Oh no. The mitten. The tooth. The balloon. The voice. The watch. All mine.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "shock",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      "tick",
+      [
+       "tick",
+       0.5
+      ],
+      [
+       "tick",
+       1.0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Everything I ever lost. It had all been waiting here. And so had I.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "wide",
+      "move": "pull"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 1.4,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.5,
+     "sfx": [
+      [
+       "wah",
+       0.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The hare took off his hat. Sam, he said. Somebody has to carry you home.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "hare",
+       "x": 0,
+       "z": 0,
+       "anim": "sit",
+       "face": "sad",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.35,
+     "sfx": [
+      "ding"
+     ]
+    }
+   ],
+   "who": "hare"
+  },
+  {
+   "say": "You've been lost the longest. You stopped believing anyone was looking for you.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "hare",
+       "x": 1.2,
+       "z": 0,
+       "anim": "sit",
+       "face": "sad",
+       "ry": -35
+      },
+      {
+       "c": "me",
+       "x": -1.2,
+       "z": 0.6,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 40
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.35
+    }
+   ],
+   "who": "hare"
+  },
+  {
+   "say": "Mom was looking. Dad was looking. Even a goose was looking.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": -1.4,
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": 30
+      },
+      {
+       "c": "baker",
+       "x": 1.4,
+       "z": 0,
+       "anim": "idle",
+       "face": "sad",
+       "ry": -30
+      }
+     ],
+     "objs": [],
+     "time": "night",
+     "vignette": 0.4,
+     "sfx": [
+      [
+       "wah",
+       0.4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "I reached up. I grabbed the bell cord. And I pulled it for myself.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "pointup",
+       "face": "neutral",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.3,
+     "sfx": [
+      "riser"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Ding.",
+   "shots": [
+    {
+     "set": "road",
+     "cam": {
+      "p": "face",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "bus",
+       "x": 0,
+       "z": -3.4,
+       "bg": 1,
+       "nocol": 1
+      }
+     ],
+     "time": "night",
+     "vignette": 0.2,
+     "flash": 1,
+     "sfx": [
+      "ding",
+      "sparkle"
+     ]
+    }
+   ],
+   "post": 0.6
+  },
+  {
+   "say": "I woke up in my own bed. My room. My pillow. Sunlight everywhere.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -0.4,
+       "z": -0.2,
+       "anim": "sit",
+       "face": "sleepy",
+       "ry": 20,
+       "y": 0.75
+      }
+     ],
+     "objs": [
+      {
+       "o": "bed",
+       "x": 0,
+       "z": 0.4
+      }
+     ],
+     "time": "day",
+     "flash": 1,
+     "sfx": [
+      "pop",
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The house smelled like pancakes. Just like the bus. Mom's kitchen had been driving me home the whole time.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "wide",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": 0,
+       "z": 0,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 0
+      }
+     ],
+     "objs": [
+      {
+       "o": "table",
+       "x": 1.8,
+       "z": -0.4
+      }
+     ],
+     "time": "inside",
+     "fx": "sparkle",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Mom! Breakfast! she called. And I cried. And ran down the stairs. Fast.",
+   "shots": [
+    {
+     "set": "kitchen",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "mom",
+       "x": -1,
+       "z": 0,
+       "anim": "idle",
+       "face": "happy",
+       "ry": 40
+      },
+      {
+       "c": "me",
+       "x": 1.2,
+       "z": 0,
+       "anim": "hug",
+       "face": "love",
+       "ry": -60
+      }
+     ],
+     "objs": [],
+     "time": "inside",
+     "fx": "hearts",
+     "sfx": [
+      "sparkle"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Later, I checked my pockets. A red mitten. A gold coin. A balloon string.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "shock",
+       "ry": 0,
+       "hold": {
+        "o": "coin",
+        "scale": 0.5,
+        "y": 1.2,
+        "z": 1.15
+       }
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "sfx": [
+      "ding"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "And on the pillow, a tiny top hat. With a little note.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push"
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": -1,
+       "z": 0,
+       "anim": "idle",
+       "face": "scared",
+       "ry": 40
+      }
+     ],
+     "objs": [
+      {
+       "o": "tophat",
+       "x": 1.3,
+       "z": 0.6,
+       "scale": 0.6,
+       "y": 0.6
+      }
+     ],
+     "time": "spooky",
+     "vignette": 0.4,
+     "sfx": [
+      "boom"
+     ]
+    }
+   ]
+  },
+  {
+   "say": "It said: Rule nine.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "zoom",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "hold",
+       "face": "scared",
+       "ry": 0,
+       "hold": {
+        "o": "paper",
+        "text": "RULE 9",
+        "ink": "#b3202a",
+        "scale": 0.52,
+        "y": 1.62,
+        "z": 1.15
+       }
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.55,
+     "sfx": [
+      "heartbeat",
+      "riser"
+     ],
+     "big": {
+      "text": "RULE 9",
+      "size": 150
+     }
+    }
+   ]
+  },
+  {
+   "say": "So what do I do? A, read rule nine? Or B, throw the hat away?",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "mid",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "shrug",
+       "face": "scared",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "spooky",
+     "vignette": 0.4,
+     "sfx": [
+      "tick",
+      [
+       "tick",
+       0.6
+      ],
+      [
+       "tick",
+       1.2
+      ]
+     ],
+     "big": {
+      "text": "A or B?",
+      "color": "#ffd23f",
+      "size": 130
+     }
+    }
+   ]
+  },
+  {
+   "say": "Tell me in the comments. Your answer decides part three.",
+   "shots": [
+    {
+     "set": "room",
+     "cam": {
+      "p": "close",
+      "move": "push",
+      "on": 0
+     },
+     "actors": [
+      {
+       "c": "me",
+       "x": 0,
+       "z": 0,
+       "anim": "point",
+       "face": "smug",
+       "ry": 0
+      }
+     ],
+     "objs": [],
+     "time": "day",
+     "sfx": [
+      "ding"
+     ],
+     "big": {
+      "text": "PART 3?",
+      "color": "#ffd23f",
+      "size": 130
+     }
+    }
+   ],
+   "post": 1.2
+  }
+ ]
+}
