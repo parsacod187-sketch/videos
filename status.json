@@ -185,6 +185,12 @@
       "pending": 3,
       "uploaded": 3,
       "failed": 0
+    },
+    {
+      "t": "2027-01-02T09:21:46Z",
+      "pending": 5,
+      "uploaded": 3,
+      "failed": 0
     }
   ],
   "events": [
@@ -542,6 +548,26 @@
       "t": "2027-01-02T07:57:54Z",
       "level": "ok",
       "msg": "hochgeladen: media/2027-01-01_2027-01-02_town_m.mp4 -> 5LK4k7Ix80Y"
+    },
+    {
+      "t": "2027-01-02T09:21:46Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2027-01-02_2027-01-03_town_a.mp4 -> R_xzgntmiGw"
+    },
+    {
+      "t": "2027-01-02T09:21:46Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2027-01-02_2027-01-03_town_b.mp4 -> MEmTPpAJ41g"
+    },
+    {
+      "t": "2027-01-02T09:21:46Z",
+      "level": "ok",
+      "msg": "hochgeladen: media/2027-01-02_2027-01-03_town_c.mp4 -> 1ba9JQwIHuY"
+    },
+    {
+      "t": "2027-01-02T09:21:46Z",
+      "level": "info",
+      "msg": "Tageslimit erreicht"
     }
   ]
 }
