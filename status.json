@@ -191,6 +191,12 @@
       "pending": 5,
       "uploaded": 3,
       "failed": 0
+    },
+    {
+      "t": "2027-01-02T10:49:01Z",
+      "pending": 3,
+      "uploaded": 0,
+      "failed": 0
     }
   ],
   "events": [
@@ -573,6 +579,11 @@
       "t": "2027-01-02T09:32:06+00:00",
       "level": "ok",
       "msg": "2027-01-02 Lauf: 4 Shorts + Meme + langes Video Teil 2 fuer 2027-01-03 erzeugt, QC OK, in Queue"
+    },
+    {
+      "t": "2027-01-02T10:49:01Z",
+      "level": "info",
+      "msg": "Tageslimit erreicht"
     }
   ]
 }
